@@ -1,0 +1,30 @@
+{
+  "feature": "pdr/ai-generated-content-labels",
+  "platform": "ios",
+  "title": "AI-Generated Content Labels",
+  "version": 1,
+  "approved_at": "2026-12-30T04:12:25.823Z",
+  "draft": "20261230-115747",
+  "draft_src": "f877a9204aea82c8",
+  "spec_folder": "specs/2026-12-30",
+  "spec_files": [
+    {
+      "name": "PM-Labels.txt",
+      "sha256": "b37146abfb07f810f89a4c40772a7428a86d7d1d8c88eb4d91b598a587bead34",
+      "bytes": 3362
+    }
+  ],
+  "spec_set_sha256": "b850efe453e139574a89ca3e96342b7948148496486c7aefe076e087d522c6ac",
+  "cases": 116,
+  "history": [
+    {
+      "version": 1,
+      "approved_at": "2026-12-30T04:12:25.823Z",
+      "spec_set_sha256": "b850efe453e139574a89ca3e96342b7948148496486c7aefe076e087d522c6ac",
+      "draft": "20261230-115747",
+      "cases": 116,
+      "csv": "cases.csv",
+      "requirements": "requirements.md"
+    }
+  ]
+}

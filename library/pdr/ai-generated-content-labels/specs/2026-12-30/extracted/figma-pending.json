@@ -1,0 +1,13 @@
+{
+  "since": "2026-12-30",
+  "reason": "User requested external browser. Visible rules and board examples read in Edge. PM MCP cannot access file. No machine inventory.",
+  "links": {
+    "pm": "https://www.figma.com/design/7UkHNI0vefNhNLuwyGhy0G/AI-Generated-Content-Labels?node-id=87-7364",
+    "mx": null,
+    "design": null
+  },
+  "owed": [
+    "step 8",
+    "step 10"
+  ]
+}
