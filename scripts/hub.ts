@@ -59,6 +59,7 @@
 // On the hub:
 //   node scripts/hub.ts saves restore <id>      put a save's files back as saved there, after a push replaced them
 //                                               (`node scripts/hub.ts` names the ones a push put back to before)
+import './lib/hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { ROOT, arg } from './lib/library.ts';
 import { DEFAULT_PORT, PUSH_KEY, SYNCED, freeSpace, hubAddress, hubFile, hubFolder, hubPort, hubSetting, hubSsh, installPushKey, isOwnAddress, lastPull, newPushKey, pushKeyInstalled, pushKeyPrint, lastPush, mergeState, ownAddress, pullLine, pullOnce, pushLine, pushMarks, pushOnce,
   recordPull, recordPush, setHub, fetchHubAnswers, setupHubFolder, hubPackages, listLines, size, tidy, writeHubAddress, SEND_MODES, sendLine, sendMode, setSendMode, type SendMode } from './lib/hub.ts';

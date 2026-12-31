@@ -138,9 +138,19 @@ export function testedVersion(feature: string, platform: string): string {
   return found.sort((a, b) => verKey(a).localeCompare(verKey(b))).at(-1) ?? '';
 }
 
+/** A table kept apart from every version (user, 2026-12-29: 「把這個測試獨立出來，不要掛在任何版本底下」): its
+ *  platform's entry in `release.json` is `{ "standalone": true, "note": "…" }`. The Dashboard lists it in a section of
+ *  its own above the versions, whatever version is chosen, never under the version its runs or TR name; `autoLink`
+ *  never writes a version over it and the link check does not ask for one. */
+export function standalone(feature: string, platform: string): boolean {
+  const file = join(LIBRARY, feature, 'release.json');
+  return (byFile(file, () => JSON.parse(readFileSync(file, 'utf8')), 'release:') as Record<string, any> | undefined)?.[platform]?.standalone === true;
+}
+
 /** Where the Kanban roadmap puts the feature on this platform (`release.json` in the feature folder; user, 2026-11-26):
  *  the app version the Dashboard lists it under, and the roadmap items it covers. */
 export function planned(feature: string, platform: string): { version: string; items: string[] } | null {
+  if (standalone(feature, platform)) return null;
   const file = join(LIBRARY, feature, 'release.json');
   const v = (byFile(file, () => JSON.parse(readFileSync(file, 'utf8')), 'release:') as Record<string, any> | undefined)?.[platform];
   // the roadmap's own reading of a version (lib/roadmap.ts versionOf; user, 2026-12-29): 17.2 → 17.2.0, a fourth part kept (25.0.10.4)
@@ -421,12 +431,12 @@ function listBoardsNow() {
     const platforms = PLATFORMS.filter(p => existsSync(tableDir(id, p))).flatMap(platform => { try {
       const m = readManifest(id, platform), drafts = openDrafts(id, platform), plan = newestPlan(id, platform), last = lastRun(id, platform);
       title ||= m?.title ?? json(join(draftsDir(id, platform), drafts.at(-1) ?? '', 'spec.json'))?.title ?? '';
-      const n = m ? caseCounts(id, platform) : null, plannedFor = planned(id, platform), ran = testedVersion(id, platform);
+      const n = m ? caseCounts(id, platform) : null, plannedFor = planned(id, platform), ran = testedVersion(id, platform), apart = standalone(id, platform);
       // a table not saved yet that has been run (2026-12-30): its results against the newest draft's rows, kept apart
       // from `latest` so no total, summary or version figure counts a table nobody has reviewed
       const draftResults = !m && drafts.length ? latestTally(id, platform, undefined, drafts.at(-1)) : null;
       return [{ platform, version: m?.version ?? null, cases: n?.cases ?? m?.cases ?? null, mui_cases: n?.mui ?? 0, ran_cases: m ? ranCases(id, platform) : 0, approved_at: m?.approved_at ?? null, drafts, plan: !!(plan.md && plan.draft), runs: runCount(id, platform), last, latest: m ? latestTally(id, platform) : null, ...(m && last?.live ? { running: latestTally(id, platform, last.id) } : {}),
-        ...(draftResults ? { draft_results: draftResults, draft_cases: draftCases(id, platform, drafts.at(-1)!) } : {}), waiting: waiting(id, platform, m ? undefined : drafts.at(-1)), app: plannedFor?.version || ran, ran, items: plannedFor?.items ?? [], tested: lastTested(id, platform), at: readRegression(id)[platform] ?? null, ...atOf(id, platform),
+        ...(draftResults ? { draft_results: draftResults, draft_cases: draftCases(id, platform, drafts.at(-1)!) } : {}), waiting: waiting(id, platform, m ? undefined : drafts.at(-1)), app: apart ? '' : plannedFor?.version || ran, ...(apart ? { standalone: true } : {}), ran, items: plannedFor?.items ?? [], tested: lastTested(id, platform), at: readRegression(id)[platform] ?? null, ...atOf(id, platform),
         // a table the at-conversion skill has converted (at/<platform>/<product>/<feature>/conversion.json, scripts/at.ts): listed under Regression (AT)
         // as waiting to be confirmed until its AT mark is set (user, 2026-12-01)
         conversion: json(join(atDir(id, platform), 'conversion.json')) ?? null,

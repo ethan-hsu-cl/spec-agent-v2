@@ -1,6 +1,6 @@
 ---
 name: qa-report
-description: Write and file the QA Report (QR) for a CyberLink Testing Request after verifying its eBugs — OK / Fail per bug (anything not fully verified is left off), readable Test Result Details naming the phone's signed-in account, each bug's screenshots and logs uploaded to that eBug and named in its Reason (no ZIP), a review page the tester approves, then the IF3 「Create QA Report」 form (Standard Report) filled, saved once and read back. Use when the user asks to create, write, draft or file a QR / QA Report for a TR, or to report verification results on a TR. Includes verifying the tester's bugs on the TR's build first when no verdicts exist yet: one ordered journey that checks every bug where the flow reaches it, not a fresh start per bug.
+description: Write and file the QA Report (QR) for a CyberLink Testing Request after verifying its eBugs — OK / Fail per bug (anything not fully verified is left off), readable Test Result Details naming the phone's signed-in account, each bug's screenshots and logs uploaded to that eBug and named in its Reason (no ZIP), a review page the tester approves, then the IF3 「Create QA Report」 form (Standard Report) filled, saved once and read back. Also files the round's Final Report (By lead): the TR's Short Description + " - Final Report", the Test Scope, and a QA Lead Note "Failed with new issue / known issue (S1…S4 counts)". Use when the user asks to create, write, draft or file a QR / QA Report for a TR, to report verification results on a TR, or to file a Final Report (one TR or a range of rounds, 「發 Final Report」「開到 R9」). Includes verifying the tester's bugs on the TR's build first when no verdicts exist yet: one ordered journey that checks every bug where the flow reaches it, not a fresh start per bug.
 ---
 
 # QA Report for a Testing Request
@@ -19,10 +19,15 @@ one sanctioned way to report results on existing eBugs, and only when the user a
 comments, reopen tickets or edit a QR to "fix" something after saving on your own; a correction is made only when the
 user asks for it (`references/form.md` › *Correcting a filed QR*).
 
+**Final Report (By lead)** is the other QR this skill files: the round's closing report, with no bug rows. When the
+user asks for a Final Report, follow `references/final-report.md` alone (no verify run, draft or review page); the
+rest of this page is the Standard Report.
+
 **After a verification on a device (2026-12-10).** Once the TR's bugs were verified on a phone (and again once the
 QA Report is filed), the last step is the `whats-next` refresh of that product and platform's 「To do」 summary (one
 fresh subagent briefed "Refresh the To do summary of <product> <platform> per the whats-next skill"), as after every
 test on a device.
+
 ## Read first
 
 **The product's own rules:** `node scripts/profile.ts <product> qa-report`. A product's team may have its own QR
@@ -129,6 +134,7 @@ Unless the product profile gives a team template:
 | `references/verify.md` | Verifying the bugs first: one journey, RD's notes (root cause first), side effects of a fix, judging against today's spec |
 | `references/evidence.md` | Uploading each bug's screenshots and logs to that eBug; text-only QRs |
 | `references/form.md` | The IF3 Create form: URL, fields, bug rows, what saving does |
+| `references/final-report.md` | The Final Report (By lead): fields, S1–S4 counts, Test Scope, filing one TR or a range of rounds |
 | `HISTORY.md` | Why a rule exists: the requests and incidents behind them (not needed to file) |
 
 Paths are relative to this skill's folder (`.claude/skills/qa-report/`, Codex: `.codex/skills/qa-report/`).

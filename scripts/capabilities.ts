@@ -10,6 +10,7 @@
 // What each capability needs from the person (files, decisions, sign-ins) is in .claude/skills/capabilities/SKILL.md;
 // this script only answers "is this computer ready". Installing the software a capability lacks is scripts/install.ts,
 // which reads the checks from here and CAPS from lib/capabilities.ts (user, 2026-12-24).
+import './lib/hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { STATE_HOME } from './lib/legacy-names.ts';
 import { CAPS, connectedIphones, readiness, type Check } from './lib/capabilities.ts';
 import { platformName } from './lib/library.ts';

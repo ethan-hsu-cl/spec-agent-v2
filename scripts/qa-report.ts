@@ -17,6 +17,7 @@
 // and its Reason names them like a description (`{file.png}`); no ZIP goes on the QR. `"attachToBugs": false` keeps
 // the old ZIP format for drafts filed before (QR261103-0042, QR261105-0035). Uploads cannot be removed,
 // so names must be the build's and the bug's (`<version.build>_<BugCode>_…`) and the review page shows them first.
+import './lib/hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { readFileSync, writeFileSync, existsSync, mkdirSync, copyFileSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, basename, resolve } from 'node:path';
@@ -274,7 +275,7 @@ function render(d: Draft, draftPath: string) {
   const base = dirname(draftPath);
   const data = {
     tr: d.tr, build: full(d), tester: d.tester, template: d.template, shortDescription: shortDescription(d),
-    testResult: testResult(d), details: details(d), evidence: d.evidence ?? null, perBug: perBug(d), errors: check(d, base),
+    testResult: testResult(d), details: details(d), evidence: d.evidence ?? null, perBug: perBug(d), textOnly: !!d.textOnly, errors: check(d, base),
     rows: d.rows.map(r => ({ ...r, reason: r.result === 'Hold' ? '' : reason(d, r),
       inline: r.images.map(f => inline(join(base, f))) })),
   };
@@ -282,7 +283,7 @@ function render(d: Draft, draftPath: string) {
   if (missing.length) console.error(`✗ images not found (shown as broken on the page): ${missing.join(', ')}`);
   const json = JSON.stringify(data).replace(/</g, '\\u003c');
   const html = readFileSync(join(import.meta.dirname, 'qa-report-page.tpl'), 'utf8')
-    .replace('/*__DATA__*/null', json).replaceAll('__TITLE__', esc(`${d.tr} QA Report`));
+    .replace('/*__DATA__*/null', () => json).replaceAll('__TITLE__', esc(`${d.tr} QA Report`));
   const out = join(base, 'qr-review.html');
   writeFileSync(out, html);
   console.log(out);

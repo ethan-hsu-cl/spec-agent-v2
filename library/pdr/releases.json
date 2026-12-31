@@ -2922,6 +2922,11 @@
     },
     {
      "priority": "2",
+     "category": "Engine",
+     "title": "Upgrade the Auto Cutout engine for images from \"perseg\" to \"SOD v2\""
+    },
+    {
+     "priority": "2",
      "category": "Others",
      "title": "Mariana Project: Peek-Message Refine (Phase 2)"
     },

@@ -76,7 +76,10 @@
         "name": "20.19.0",
         "start": "2027-03-18"
       }
-    }
+    },
+    "short_prefix": "PHD-i",
+    "qr_template_id": 15678,
+    "qr_prefix": "PHD-i"
   },
   "android": {
     "kc_project": "photodirector_mobile",
@@ -84,6 +87,7 @@
     "ecl_product": "PhotoDirector Mobile for Android",
     "short_prefix": "PHD-A",
     "qr_template_id": 14830,
+    "final_template_id": 1655,
     "qr_style": "phd-a",
     "ecl_report": {
       "start_s1_s2": 30,
@@ -319,6 +323,11 @@
     "sources": [
       { "sheet_id": "1mU3Py2uR3scQZ9k2vvJm-QKIQy-NA5BnRqAElIU4J7E", "tab": "PhD PC_Mac", "gid": "1652885173", "platforms": ["pc", "mac"] }
     ]
+  },
+  "ebug": {
+    "_note": "Per-product eBug tag rules (user, 2026-12-17), read by check_ebug_format.py and verify_ebug_drafts.py. ui_tag: this product never uses [UI]; a finding that would be [UI] is tagged [UX], and [UI] is an error. agent_ux_any_owner: [AIAgent][UX] is an ordinary spec-driven tag (any owner, RD usually), not the PM-decision tag (overlay rule 5 applies unchanged where this block is absent).",
+    "ui_tag": "UX",
+    "agent_ux_any_owner": true
   },
   "cs": {
     "_note": "Customer support on the Dashboard's Released versions tab (user, 2026-12-21). reports: the weekly reports the customer-support team mails, found by subject and read by an agent (cs-report skill, scripts/cs.ts); unit is what the report counts. suggestions: the team's suggestion sheet, shared by link and read by scripts/cs.ts <product> sheet.",

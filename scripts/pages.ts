@@ -39,6 +39,7 @@
 // the passcode session where one is set, the size limits. A write from another computer is recorded under the name
 // its reader typed, never the owner's (lib/local.ts › writerName). 「This computer」 (`here`) still decides what only
 // the owner may do: delete any To do comment or wish, hand over a run plan, skip the passcode.
+import './lib/hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { spawn, spawnSync, type ChildProcess } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, realpathSync, statSync, watch } from 'node:fs';

@@ -87,6 +87,9 @@ language, English or Traditional Chinese.
 | Runs on a phone | Run a table on the QA iPhone | `spec-agent-v2` (run) | `run-ios` |
 | Runs on a phone | Recheck the open questions a run left not reached (only their rows; a Figma reading question is read in Figma) | `spec-agent-v2` (run) | `run-android` / `run-ios` |
 | Runs on a phone | MUI phase: translations and truncation per language | `spec-agent-v2` (MUI) | `mui` |
+| Runs on a phone | Event tracking (Mixpanel, UMA…): check the events the app sends against the product's tracking sheet | `qa_log_check` | `tracking` |
+| Runs on a phone | Push notification campaign: send each language from the MSR's 「QA Test Push」 to the phone and check text and deep link | `push-notification` | `push` |
+| Runs on a phone | Try every new template / style / preset of an AI feature (or every sticker of a pack) on an Android phone, check each result, resume after an account switch | `new_ai_content_testing` | `ai-content` |
 | Run analysis and optimization | Inspect usage, time, waits and outcomes, or review tool calls in Claude transcripts | `scripts/run-compare.ts`, `scripts/run-log.ts`, `scripts/run-calls.ts` | `run-analysis` |
 | Run analysis and optimization | Preview routes to replay and check what carrying known failures forward could miss | `scripts/replay.ts`, `scripts/carry-check.ts` | `replay` |
 | Run analysis and optimization | Estimate the in-app credits needed for remaining cases or one segment | `scripts/credits.ts` | `credits` |
@@ -224,6 +227,37 @@ When a goal could belong to two capabilities, this is how they divide. The full 
 - Bring: the languages implemented and the translation sheet (else the run lists doubtful translations for you).
 - Use the phone setup for the selected platform. For Android translations alone, see `mui-strings`.
 - Say: "Run the MUI phase for <feature> on Android."
+
+**Event tracking** (`qa_log_check`)
+- Bring: the tracking sheet (a Google Sheet link, or the Excel file) and the platform; the build under test.
+- Access: the Google Drive connector to export the sheet (else send the .xlsx); the phone on USB for the log capture
+  (Android today; on iOS the way to read the events is found the first time and kept in the product's profile).
+- Stays yours: the sheet's QA ticks, answers to the sheet's own issues, and every purchase the product's rules allow
+  (item and price told to you first).
+- Makes: `library/<product>/<feature>/specs/<date>/extracted/events.json`, the platform's plan and journey table,
+  and per run `log-check/summary.md` and `coverage.csv`.
+- Say: "Test the Mixpanel / UMA events in <sheet link> on Android."
+
+**Push notification test** (`push-notification`)
+- Bring: the campaign's MSR link, or the platform's TR (its 「Issues」 names the MSR); a new one for every campaign.
+- Access: eCL signed in, in the browser (the MSR page and its 「QA Test Push」 panel); the phone on USB, with the app
+  installed (Android: the Registration ID file; iOS: the debug dialog's device token, APNs environment as the profile says).
+- Stays yours: the QA Report's text before it is filed, and any eBug.
+- Makes: `library/<product>/push-notification/<platform>/runs/<date>_<MSR id>/` with `msr.json`, `sends.csv`,
+  `results.csv` and the screenshots per language.
+- Say: "Test the push in <MSR or TR link> on Android."
+
+**Every new AI template or sticker, one by one** (`new_ai_content_testing`, Android)
+- Bring: the feature and which templates (all of them, unless you cut the list); for a sticker pack, the TR and its
+  sheet link; the source photo if you want a particular one; which phone if several are connected.
+- Access: the phone on USB with USB debugging; the app signed in; the credits each generation needs. Paywall checks
+  use an unsubscribed account, and a paywall is only ever closed, never bought through.
+- Equipment and time: one Android phone; a Mac or a Windows PC with Python 3 and Pillow; hours for a few hundred
+  items. Progress is kept on disk, so a new session or another account can pick the run up.
+- Stays yours: cutting the list down; whether to keep spending credits when the same failure keeps coming back.
+- Makes: a `test_data_<date>` folder (under `~/ai_test` on a Mac, `D:/ai_test` on Windows) with screenshots, batch
+  logs, `RESUME.md` and `result.json`.
+- Say: "Generate one of every <feature> style on the Android phone and check each."
 
 **eBug drafts and filing** (`ebug-draft-generator`, then `ebug-tr-filer`)
 - Bring: the run (or findings) to draft from; the TR to file on and its build.

@@ -39,6 +39,7 @@
 // buttons」; until then from this computer only). A reader who is not at this computer is recorded under the name the
 // page sends (x-spec-agent-v2-by), never as the owner; on the hub pages.ts journals the files the save changed and the
 // working computers fetch them (lib/hub-saves.ts).
+import './lib/hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { spawnSync } from 'node:child_process';
 import { existsSync, openSync, readdirSync, readFileSync, readSync, closeSync, statSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';

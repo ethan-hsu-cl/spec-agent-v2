@@ -1,0 +1,17 @@
+{
+ "tr": "TR261216-0065",
+ "build": "202612161943",
+ "lede": "Run R1 on the Galaxy S23 (20.20.0, versionCode 90202000). Changed 2026-12-29: ISS-AFR-01 and -08 moved to the TR261223-0009 batch with newer evidence; ISS-AFR-04, -06, -07 and -10 withdrawn, each covered by a ticket filed that day.",
+ "why": {
+  "ISS-AFR-02": "R-019 (Q-4 answer): with a change, ask to discard first. No dialog, change dropped.",
+  "ISS-AFR-03": "Flow arrow 3422:627 draws ‹ back to the chat; the room has none. PM to confirm ✕ is the way back.",
+  "ISS-AFR-05": "D2-12: chips differ only by section title. A room chip sat inside the GAI section (O-13).",
+  "ISS-AFR-09": "R-025 (D1-05): Agent returns to the original chat. A new chat opened after another room (O-15).",
+  "ISS-AFR-11": "Q-14 open: Edit Room discard goes to the chat; table assumed the Launcher. PM decides.",
+  "ISS-AFR-12": "R-045 / Q-7: tracking to watch conversion; no events named and none sent. PM names them.",
+  "ISS-AFR-14": "Refund rule: a failed request costs nothing. 7 charged twice, no refund; the failure itself is PHA262026-0422 (re-check of the ledger not possible now).",
+  "ISS-AFR-15": "Q-9: room chips on about 1 result in 5; 8 rooms never offered. PM to say how QA forces them.",
+  "ISS-AFR-16": "O-8: a newly attached photo was ignored; the previous result was edited.",
+  "ISS-AFR-17": "O-16: turn complete in the log, chat stuck on Thinking... for 10+ min."
+ }
+}

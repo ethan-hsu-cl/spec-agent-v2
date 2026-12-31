@@ -32,6 +32,7 @@
 //     time is later than its last commit replaces a copy on the hub only when that copy is an earlier committed
 //     version of the file; any other copy is work git never had: it stays, and the push's line names the file.
 // SPEC_AGENT_V2_HUB_FILE overrides hub.json's path (tests); the setting follows SPEC_AGENT_V2_SETTINGS.
+import './hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { STATE_HOME } from './legacy-names.ts';
 import { ROOT } from './library.ts';
 import { settingsFile } from './settings.ts';

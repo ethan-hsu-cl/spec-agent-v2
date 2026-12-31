@@ -305,12 +305,23 @@ Leave the shared server running. **Never uninstall WDA or its trust anchor** fro
 | `APPIUM_URL` | Shared iOS Appium server | `http://127.0.0.1:4723` |
 | `SPEC_AGENT_V2_APP_BUNDLE` | Bundle ID of the app under test | from the product's `product.json` |
 | `SPEC_AGENT_V2_APP_NAME` | The app name TestFlight lists (`app-setup.ts reinstall`) | from `product.json` |
+| `SPEC_AGENT_V2_WDA_PORT` | WDA port for a second phone run at the same time (e.g. `8101`); remembered in `.wda-port` | Appium's 8100 |
 
 ```bash
 export SPEC_AGENT_V2_UDID="<your phone UDID>"
 ```
 
 The run folder remembers the UDID in `.udid`. The older `PDR_*` spellings still work.
+
+**Two iPhones at once** (one run, for example one agent session, per phone, both on the same Appium server): give
+the second phone its own WDA port with `SPEC_AGENT_V2_WDA_PORT` when you start it. The screenshot stream uses the port
+plus 1000 and WDA builds in its own DerivedData folder (`WebDriverAgent-port<port>`), so the two never collide. The
+run folder remembers the port in `.wda-port`, so later commands in that run need no variable. Leave it unset for the
+first phone (Appium's 8100).
+
+```bash
+SPEC_AGENT_V2_WDA_PORT=8101 node scripts/device.ts <run dir> start <second phone UDID>
+```
 
 ### 4b. Android phone (for Android runs)
 
@@ -527,6 +538,8 @@ For machine readiness, name a workflow or request a full setup check.
 | Verify bugs and write a QR | `/qa-report <TR>` |
 | Convert a table to AT | "Convert Video Enhance Android to AT, P1" |
 | Run the MUI test | "Run the MUI phase for …" (only on request, never part of a full run) |
+| Test event tracking (Mixpanel, UMA) | "Test the Mixpanel / UMA events in <sheet link>" (`qa_log_check`: the sheet becomes expectations, the app's log is scored against them) |
+| Test a push notification campaign | "Test the push in <MSR or TR link> on Android" (`push-notification`: each language sent from the MSR's QA Test Push, text and deep link checked on the phone, then the QR) |
 | Review Android translations offline (`mui-strings`) | "Check this APK for missing translations and changed placeholders." |
 | Check the app against the Design | "Check this iOS build against the Design link, even without a test table." |
 | Refresh the GAI engines (`gai`) | "Update the GAI engines using the original Excel file from Microsoft 365 MCP." |
@@ -1057,9 +1070,12 @@ current list.
 | `qa-report` | Verify a TR's bugs on its build and file the QA Report (needs `~/.ecl_token`) |
 | `figma` | Read the full Design Figma data and check the app against it during a table run or in a standalone pass. |
 | `at-conversion` | A finished table (Android, or iOS where the product has an iOS AT repo) → AT checklist in the team's sheet format and pytest code in that repo's shape |
+| `new_ai_content_testing` | Every new template / style / preset of an AI feature, or every sticker of a pack, tried one by one on an Android phone over adb, each result checked, `result.json` out; resumes after an account switch (macOS and Windows) |
 | `domain-knowledge` | Facts no spec states, filed at CyberLink, product or feature scope |
 | `whats-next` | Refreshes the Dashboard's 「To do」 summary after every test on a device (run, recheck, MUI, design check, verification), Save, filing or AT conversion, then the overview across products |
 | `crash-rate` | Crash rates from the connected iDelphiva account and open eBugs from eCL on Crashes & known bugs. CS issues shows the D+7 and D+30 readings by version and checks S1 CS eBugs and D+7 crash-free users. Hub sync can include these readings. |
+| `qa_log_check` | Event tracking (Mixpanel, UMA…) against the product's tracking sheet: parse every tab, list what each platform has to verify, journeys and account states, log capture, and the log scored event by event (wrong values, missing params, events missing from one sink) |
+| `push-notification` | Push campaign from its eCL MSR: read the localized content, get the phone's push token, send each language from 「QA Test Push」, check title, message, Action Name, image and deep link on the phone, then the TR's QA Report |
 | `cs-report` | CS summary opens ticket groups by default. Browse store reviews, linked issues, CS eBugs, unassigned issues and cumulative feature requests. Hub sync can include these readings. |
 | `gai-engines` | Microsoft 365 MCP supplies the original SharePoint workbook. The script extracts engine names, status, schedules and report links without opening a browser or registering a Graph app. Hub sync can include the reading. |
 | [`test-effort`](.claude/skills/test-effort/SKILL.md) | Estimates Claude test usage and active phone hours from a mobile spec before cases are written, forecasts from a draft or approved table, and checks a completed run. |
@@ -1175,6 +1191,7 @@ files by default. The internal helpers below are called by their owners.
 | `roadmap.ts <product\|all> fetch \| links`, `roadmap.ts <product> show` | Reads the Kanban roadmap (every tab `product.json` › `roadmap` names) into `releases.json` and each `release.json`; `links` lists tables the roadmap would misplace; `show` prints the coming releases |
 | `gai.ts [due] \| show \| xlsx [--dry-run] [--by <who>] \| file ["<path>" \| --off] \| import \| receive --by <who> [--seconds <n>] \| save <grid.json> --by <who>` | Show the last reading or its age. Pipe raw workbook bytes, a Work IQ fetch_blob result or an embedded MCP file to `xlsx`. Preview with `--dry-run`. `file` names (or shows, or with `--off` forgets) the saved copy of the workbook on this computer, which the pages server imports by itself when it is newer than the reading; `import` does that by hand. Manual receiver and complete grid imports remain available. Remote hub sync can copy the reading. |
 | `skip.ts [<product> <platform> "<item title>" [--note "<why>"] [--off]]` | Marks a roadmap item as skipped (no table, tested and filed by hand): listed apart on the Dashboard, left out of To do |
+| `log-check.ts parse <sheet.xlsx> --out <events.json> \| plan <events.json> --platform p \| check <events.json> <logs…> --platform p --product <product>` | Event tracking (`qa_log_check`): a tracking sheet → expectations and the sheet's own issues; what a platform has to verify; captured logs scored against the sheet, sink against sink, with coverage |
 | `crash.ts [due] \| <product> <platform> show \| template \| save <draft.json> --by <who>` | Check for missing or stale readings and save an iDelphiva snapshot. Remote hub sync can copy it. |
 | `cs.ts [due] \| <product> show <platform> \| keys <report> \| template <report> \| save <report> <draft.json> --by <who> \| sheet \| correct <report> <key> [--version …] [--category …] --by <who>` | Customer-support readings for the CS issues tab, including missing weekly reports, saved issue keys, draft format, saving a reading and reading the suggestion sheet. Remote hub sync can copy both. |
 | `known-bugs.ts <product> <platform> [--cached] [--json] \| import <weekly.json>` | The product's eBug report, counted as the team's weekly eBug report is (Current, Others and each one's postponed; bugs new in the current version apart): writes this week's point and its list snapshot, prints the figures; `import <weekly.json>` takes in the team's weekly history (reading only) |

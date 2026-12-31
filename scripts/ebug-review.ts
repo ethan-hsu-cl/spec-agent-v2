@@ -20,6 +20,7 @@
 //   { "run": false (no run tally / Blocked rows), "tr": "TR261118-0074", "build": "2611181", "trNote": "…", "lede": "extra sentence(s)",
 //     "allow_s4": ["ISS-…"] (S4 findings the user named to be filed), "why": { "ISS-…": "one line on the card" }, "related": { "ISS-…": "context line" } }
 // Without it, the TR and build come from the drafts (the **Recheck…** line, else the H1 and **Source:** line).
+import './lib/hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { execFileSync, spawnSync } from 'node:child_process';
 import { PYTHON } from './lib/python.ts';
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
@@ -62,6 +63,7 @@ if (!args.includes('--no-check') && pv) {
   const keep = new Set<string>([...(json('filed_bugcodes.json').bugs ?? []).map((x: any) => x.iss), ...(json('review.json').allow_s4 ?? [])]);
   const s4ok = Object.entries(bodies).filter(([, b]) => keep.has(b.iss)).map(([k]) => k);
   const ck = py(join(SKILLS, 'ebug-tr-filer/scripts/check_ebug_format.py'), ['--product', pv[1], '--version', pv[2], '--upload-dir', 'upload',
+    '--product-dir', join(ROOT, 'library', product),   // product.json › ebug: per-product tag rules (2026-12-17)
     ...(existsSync(mui) ? ['--mui', mui] : []), ...(s4ok.length ? ['--allow-s4', s4ok.join(',')] : []), 'upload/bodies.json']);
   const tail = (ck.stdout + ck.stderr).trim().split('\n').slice(-3).join('\n');
   writeFileSync(join(DIR, 'check.txt'), tail + '\n');
@@ -185,7 +187,7 @@ const fill: Record<string, string> = {
 };
 let html = readFileSync(join(ROOT, 'scripts/ebug-review-page.tpl'), 'utf8').replace(/^<!--[^\n]*-->\n/, '');
 for (const [k, v] of Object.entries(fill)) html = html.split(`{{${k}}}`).join(v);
-html = html.replace('/*DATA*/', JSON.stringify(data).replace(/</g, '\\u003c'));
+html = html.replace('/*DATA*/', () => JSON.stringify(data).replace(/</g, '\\u003c'));
 // the shared foundations and components, as on the spec agent v2 pages (user, 2026-12-03; page-checks.md › Foundations)
 html = html.replace('/*__SHARED_CSS__*/', () => sharedCss());
 // every dropdown opens on hover, as on the spec agent v2 pages (user, 2026-12-02)

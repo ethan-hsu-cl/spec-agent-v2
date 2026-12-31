@@ -8,6 +8,7 @@
 // one on the phone, never uninstalls, never signs), forwards a local port to it over USB (scripts/wda-forward.ts), and
 // hands Appium only `appium:webDriverAgentUrl`: Appium then never builds, signs, installs or uninstalls WDA, and a
 // failed launch leaves the phone as it was.
+import './hide-windows.ts'; // no console windows on Windows (lib/hide-windows.ts)
 import { spawn, execFileSync } from 'node:child_process';
 import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -62,10 +63,10 @@ export function failureIn(log: string): LaunchFailure | undefined {
 
 // Launches the prebuilt WDA on the phone and waits until it answers through the forward. Returns the URL for Appium,
 // or the failure read from xcodebuild's log; never uninstalls anything.
-export async function launchOwnedWda(udid: string, b: WdaBuild, timeoutMs = 180_000): Promise<{ url: string } | LaunchFailure> {
+export async function launchOwnedWda(udid: string, b: WdaBuild, port = WDA_LOCAL_PORT, timeoutMs = 180_000): Promise<{ url: string } | LaunchFailure> {
   const xctestrun = xctestrunOf(b);
   if (!xctestrun) return { kind: 'failed', detail: `${b.dir} holds no .xctestrun (build it with build-for-testing, run-ios.md)` };
-  ensureForward(udid);
+  ensureForward(udid, port); // its own local port per phone, so two phones never answer for each other
   stopOwnedWda(udid);
   mkdirSync(STATE, { recursive: true });
   const logFile = wdaLogFile(udid);
@@ -77,7 +78,7 @@ export async function launchOwnedWda(udid: string, b: WdaBuild, timeoutMs = 180_
   const t0 = Date.now();
   while (Date.now() - t0 < timeoutMs) {
     await new Promise(r => setTimeout(r, 2000));
-    if (await wdaAlive()) return { url: ownedWdaUrl() };
+    if (await wdaAlive(port)) return { url: ownedWdaUrl(port) };
     const log = existsSync(logFile) && statSync(logFile).size ? readFileSync(logFile, 'utf8') : '';
     const f = failureIn(log);
     if (f || exited) { stopOwnedWda(udid); return f ?? { kind: 'failed', detail: `xcodebuild exited; see ${logFile}` }; }

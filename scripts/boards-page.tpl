@@ -942,7 +942,7 @@ const itemLine = it => { const sk = it.skip, facts = [tx('Roadmap', '路線圖')
   return `<div class="feat road${sk ? ' skip' : ''}"><div class="name"><b>${cbEsc(it.title)}</b><div class="roadsub">${sub}${skipBtn(it, !sk)}</div></div>${line(Array(COLS().length).fill(dash))}</div>`; };
 const groupHtml = (g, s) => { const { key, title, list, gm, gauge, stage, folded } = g, suites = g.suites ?? [], skipped = g.items.filter(it => it.skip), items = g.items.filter(it => !it.skip);
   const stageTag = stage === 'next' ? `<span class="badge go">${tx('Next GM', '下一個 GM')}</span>` : stage === 'just' ? `<span class="badge go">${tx('Latest GM', '最近 GM')}</span>` : stage === 'past' ? `<span class="badge">${tx('GM passed', '已過 GM')}</span>` : '';
-  const held = [g.core ? tx('SFT results', 'SFT 結果') : '', g.core ? tx('in no version', '不屬任何版本') : '', list.length ? nFeat(list.length) : '', items.length ? tx(`${items.length} roadmap item${items.length === 1 ? '' : 's'} without a table`, `${items.length} 個路線圖項目尚無表格`) : '', skipped.length ? tx(`${skipped.length} skipped`, `${skipped.length} 個略過`) : ''].filter(Boolean);
+  const held = [g.core ? tx('SFT results', 'SFT 結果') : '', g.core || stage === 'standalone' ? tx('in no version', '不屬任何版本') : '', list.length ? nFeat(list.length) : '', items.length ? tx(`${items.length} roadmap item${items.length === 1 ? '' : 's'} without a table`, `${items.length} 個路線圖項目尚無表格`) : '', skipped.length ? tx(`${skipped.length} skipped`, `${skipped.length} 個略過`) : ''].filter(Boolean);
   const facts = [...held, gm];
   const head = `<div class="sec"><h2><button type="button" class="fold" data-fold="${cbEsc(key)}" aria-expanded="${!folded}" aria-controls="v-${cbEsc(key)}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l4 4-4 4"/></svg>${cbEsc(title)}</button></h2>${metaLine(stageTag, facts, 'span', 'meta')}${gauge}</div>`;
   const AT = VIEW.tab === 'at';
@@ -1194,7 +1194,7 @@ function renderNext(PRODS) {
   const nShow = offered.length ? (VIEW.ver === 'all' ? 0 : VIEW.ver ? +VIEW.ver.slice(4) : 1) : 0;
   // what each one lists: the cards of the versions shown, and the steps on them and on its AT side
   for (const x of views) { const sum = x.S.summary, shownVers = nShow && x.offered.length ? new Set(x.upcoming.slice(0, nShow)) : null;
-    x.vers = x.allVers.filter(v => !shownVers || shownVers.has(v.version));
+    x.vers = x.allVers.filter(v => !shownVers || shownVers.has(v.version) || v.version === 'standalone');   // a table kept apart from every version (release.json 「standalone」) has its card whatever version is chosen
     x.written = new Map((sum?.agentic.versions ?? []).map(v => [v.version, v]));
     x.steps = [...x.vers.flatMap(v => x.written.get(v.version)?.next ?? []), ...(sum?.at.next ?? [])]; }
   // Whose steps (user, 2026-12-29): a second menu beside Version. Every name the steps listed carry, with how many
@@ -1242,7 +1242,7 @@ function renderNext(PRODS) {
   const fkey = id => `next/${pair}/${id}`, shut = id => !!FOLD[fkey(id)], cardId = id => `c-${pid}-${id}`;
   const foldBtn = (id, label) => `<button type="button" class="fold" data-fold="${cbEsc(fkey(id))}" aria-expanded="${!shut(id)}" aria-controls="${cbEsc(cardId(id))}">${CHEV}${label}</button>`;
   const vCard = v => { const w = written.get(v.version), t = v.tables, sumOf = k => t.reduce((n, x) => n + x[k], 0), some = k => t.reduce((n, x) => n + (x[k] ?? 0), 0), cases = sumOf('cases'), ran = sumOf('ran');
-    const open = t.reduce((n, x) => n + x.bugs.open + x.design_bugs.open + x.mui_bugs.open, 0) + (v.existing_bugs?.open ?? 0), name = v.version === 'none' ? tx('Not tested yet', '尚未測試') : v.version;
+    const open = t.reduce((n, x) => n + x.bugs.open + x.design_bugs.open + x.mui_bugs.open, 0) + (v.existing_bugs?.open ?? 0), name = v.version === 'none' ? tx('Not tested yet', '尚未測試') : v.version === 'standalone' ? tx('Not tied to a version', '不歸屬任何版本') : v.version;
     // the countdown is counted here, from the reader's own date: a page left open overnight, or a summary written
     // days ago, never shows yesterday's number (2026-12-07)
     const left = v.gm ? daysUntil(v.gm) : null;
@@ -1253,7 +1253,7 @@ function renderNext(PRODS) {
       t.length ? fact(tx('Open eBugs', '未結 eBug'), num(open), 'x') : '', t.length ? fact(tx('PM questions', 'PM 待答問題'), num(sumOf('questions_open'))) : '',
       t.some(x => x.running) ? `<span class="cb-nodot"><span class="badge blue">${tx('Running', '執行中')}</span></span>` : '',
       v.uncovered_items.length ? `<span title="${cbEsc(v.uncovered_items.join('\n'))}">${tx('Roadmap items without a table', '尚無表格的路線圖項目')} <b class="am">${v.uncovered_items.length}</b></span>` : ''].filter(Boolean).join('');
-    const body = w ? `${statusHtml(pair, v.version, tx('Where this version stands', '此版本目前狀況'), tt(w.status))}${w.next.length ? stepsHtml(mine(w.next), plat, 'h4', !!TODO.who) : `<p class="none">${tx('Nothing to do for this version now.', '此版本目前沒有待辦事項。')}</p>`}`
+    const body = w ? `${statusHtml(pair, v.version, tx('Where this version stands', '此版本目前狀況'), tt(w.status))}${w.next.length ? stepsHtml(v.version === 'standalone' ? mine(w.next).map(({ gm, ...x }) => x) : mine(w.next), plat, 'h4', !!TODO.who) : `<p class="none">${tx('Nothing to do for this version now.', '此版本目前沒有待辦事項。')}</p>`}`
       : `<p class="none">${sum ? tx('Not in the summary yet: this version came under way after it was written.', '尚未列入摘要：此版本在摘要撰寫後才開始進行。') : tx('The summary is not written yet; the figures above are today\'s.', '摘要尚未撰寫；以上為今日數字。')}</p>`;
     const title = cbEsc(`${prodName} ${name}`);
     return `<article class="card vcard${shut(v.version) ? ' shut' : ''}" id="${cbEsc(cardId(v.version))}" aria-label="${title}"><div class="vhd"><h3>${foldBtn(v.version, title)}</h3><span class="meta cb-meta"><span class="cb-nodot">${stageTag(v)}</span>${gm}</span>${gauge}</div><div class="fx cb-meta">${facts}</div>${body}</article>`; };
@@ -2462,7 +2462,9 @@ function render() {
   LIVE_KEY = ''; QUAL_KEY = '';
   NEXT_KEY = '';
   // the version menu offers what this product, platform and tab hold; a choice that no longer exists falls back to All
-  const tabbed = platted.filter(inTab), vOf = x => x.p.app || 'none';
+  const tabbed = platted.filter(inTab), vOf = x => x.p.standalone ? 'standalone' : x.p.app || 'none';
+  // a table kept apart from every version (release.json 「standalone」, user 2026-12-29) is 'standalone': a section of
+  // its own above the versions, shown whatever version is chosen, never in the Version menu
   // Versions by their GM date on the roadmap (user, 2026-11-27): the next version still before its GM on top (shown on
   // Agentic runs even before it has a table, with its roadmap items), then later ones, then those whose GM has passed,
   // newest first and folded; a version the roadmap does not date is placed by its number; 「Not tested yet」 last.
@@ -2474,7 +2476,7 @@ function render() {
   const RANK = { next: 0, later: 0, past: 1, none: 2 }, byVer = (a, b) => RANK[stageOf(a)] - RANK[stageOf(b)] || verKey(b).localeCompare(verKey(a));
   // the product's own suite on this platform (AT tab only): a section of its own above the versions (user, 2026-12-03)
   const SUITES = VIEW.tab === 'at' ? (D.products.find(p => p.id === VIEW.prod)?.at_suites ?? []).filter(x => x.platform === VIEW.plat) : [];
-  const vers = [...new Set([...tabbed.map(vOf), ...(next && VIEW.tab === 'runs' ? [next] : [])])]
+  const vers = [...new Set([...tabbed.filter(x => vOf(x) !== 'standalone').map(vOf), ...(next && VIEW.tab === 'runs' ? [next] : [])])]
     .sort(byVer);
   // the next N GMs (user, 2026-12-02: 1 = only the next GM, 2 = the next two): the roadmap's versions still before their
   // GM, by date, then any later version with a table that the roadmap does not date
@@ -2517,7 +2519,7 @@ function render() {
   const s = seen();
   const q = $('q').value.trim().toLowerCase();
   const one = VIEW.ver && VIEW.ver !== 'all' && !pick ? VIEW.ver : '';
-  const shown = tabbed.filter(x => (!one || vOf(x) === one) && (!q || `${x.f.title} ${x.f.id}`.toLowerCase().includes(q))).sort((a, b) => order(a.f, b.f));
+  const shown = tabbed.filter(x => (!one || vOf(x) === one || vOf(x) === 'standalone') && (!q || `${x.f.title} ${x.f.id}`.toLowerCase().includes(q))).sort((a, b) => order(a.f, b.f));
   // per version: how many of its cases have been run on a device, of the cases created (user, 2026-11-26): the approved
   // tables' rows without MUI, and those of them with a Pass, Fail or Blocked result from any run (lib/boards.ts ranCases). Every table of the version counts, whatever the tab or the search shows.
   NEWEST = platted.map(x => x.p.ran).filter(Boolean).sort((a, b) => verKey(a).localeCompare(verKey(b))).at(-1) ?? '';
@@ -2557,11 +2559,13 @@ function render() {
   // the Core AT suite (SFT), above every version and whatever version is chosen; a search hides it unless it matches
   const coreSuites = SUITES.filter(x => !q || x.name.toLowerCase().includes(q)), coreKey = `${VIEW.prod}/${VIEW.plat}/core`;
   if (coreSuites.length) groups.unshift({ key: coreKey, core: true, title: coreSuites.map(x => x.name).join(', '), list: [], items: [], suites: coreSuites, gm: '', gauge: atGauge('', coreSuites), stage: 'core', folded: FOLD[coreKey] ?? false });
+  const apartKey = `${VIEW.prod}/${VIEW.plat}/standalone`, apartList = shown.filter(x => vOf(x) === 'standalone');
+  if (apartList.length) groups.unshift({ key: apartKey, title: tx('Not tied to a version', '不歸屬任何版本'), list: apartList, items: [], gm: '', gauge: '', stage: 'standalone', folded: FOLD[apartKey] ?? false });
   // the whole launch, a band across the page above the Core AT suite (user, 2026-12-08)
   $('list').innerHTML = (VIEW.tab === 'at' ? coreSuites.map(launchBand).join('') : '') + groups.map(g => groupHtml(g, s)).join('');
   tableRoles($('list'));
   // what the view now shows, said on the page and to screen readers when a search or filter changes it (role status)
-  const nShown = groups.reduce((n, g) => n + g.list.length + (g.suites?.length ?? 0), 0), nGroups = groups.filter(g => !g.core).length;
+  const nShown = groups.reduce((n, g) => n + g.list.length + (g.suites?.length ?? 0), 0), nGroups = groups.filter(g => !g.core && g.stage !== 'standalone').length;
   // (a platform with no table yet says so, with how many roadmap versions are listed; with none listed the box below says it)
   const where = `${prodName} ${platName(VIEW.plat)}`;
   $('cnt').textContent = !bare ? tx(`${nShown} ${nShown === 1 ? 'table' : 'tables'} in ${nGroups} ${nGroups === 1 ? 'version' : 'versions'}`, `${nGroups} 個版本、${nShown} 個表格`)
