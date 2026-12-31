@@ -1,0 +1,3811 @@
+{
+ "spec_folder": "specs/2026-12-30",
+ "platform": "android",
+ "inventory": "specs/2026-12-30/extracted/inventory.json",
+ "entries": [
+  {
+   "group": "K-2ca87b",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "btn",
+   "label": "Generate for",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Art (Image to Image)"
+   ],
+   "controls": [
+    "K-be176a"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-10cac4",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "IAP",
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "btn",
+   "label": "Continue",
+   "set": false,
+   "instances": 6,
+   "screens": [
+    "Talking Avatar",
+    "IAP_iOS_non US",
+    "IAP_iOS_US",
+    "Opening Intro_Android",
+    "Google Pixel 2 - 1",
+    "example"
+   ],
+   "controls": [
+    "K-df14cf",
+    "K-678884",
+    "K-06bbc1",
+    "K-86b8b9",
+    "K-29f30a"
+   ],
+   "app": [],
+   "press": "TC-074",
+   "how": "read"
+  },
+  {
+   "group": "K-16bae9",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "btn_back",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Talking Avatar"
+   ],
+   "controls": [
+    "K-559bd1"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-bb0247",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "AI Mini Drama",
+    "Template",
+    "T2V T2I"
+   ],
+   "name": "Button/Action",
+   "label": "Generate",
+   "set": false,
+   "instances": 7,
+   "screens": [
+    "I2V_Custom",
+    "I2V_Template",
+    "AI Mini Drama_template",
+    "Launcher_template",
+    "Text to Video"
+   ],
+   "controls": [
+    "K-7c5c5b",
+    "K-9c45ec",
+    "K-f9d2a5",
+    "K-1b8bb7"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-902ee0",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "Button/Pill",
+   "label": "My Prompt",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "I2V_Custom"
+   ],
+   "controls": [
+    "K-fe29f0"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-301d7d",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "Launcher",
+    "AI Mini Drama",
+    "AI Label Rules"
+   ],
+   "name": "Button/ViewMore",
+   "label": "View more",
+   "set": false,
+   "instances": 7,
+   "screens": [
+    "I2V_Template",
+    "cards",
+    "storyboard",
+    "example"
+   ],
+   "controls": [
+    "K-ef9d6d",
+    "K-b436ef",
+    "K-af36e7",
+    "K-487d67",
+    "K-64f6ec",
+    "K-da3832",
+    "K-d735ee"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-720d4c",
+   "kind": "item",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "chips",
+   "label": "choice of 2: 「Standard」 「Pro」",
+   "set": true,
+   "instances": 2,
+   "screens": [
+    "I2V_Custom"
+   ],
+   "controls": [
+    "K-59d875",
+    "K-af0f15"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-d19a3a",
+   "kind": "item",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "chips",
+   "label": "5s",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "I2V_Custom"
+   ],
+   "controls": [
+    "K-c30a9c",
+    "K-4e7983"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-a704ea",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "AI Mini Drama",
+    "Opening Demo GDPR",
+    "AI Label Rules",
+    "T2V T2I",
+    "Video Edit by Chat"
+   ],
+   "name": "ic_history_n",
+   "label": "",
+   "set": false,
+   "instances": 12,
+   "screens": [
+    "AI Art (Image to Image)",
+    "Talking Avatar",
+    "AI Mini Drama",
+    "AI Mini Drama_template",
+    "Template",
+    "Demo page_AI Anime Video"
+   ],
+   "controls": [
+    "K-6157a8",
+    "K-6057a7",
+    "K-9e3e72",
+    "K-db91cd",
+    "K-7b0b6a",
+    "K-9969d0",
+    "K-e6e48e"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-7de7fa",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Nav/Top/Feature",
+   "label": "182",
+   "set": false,
+   "instances": 8,
+   "screens": [
+    "I2V_Custom",
+    "I2V_Template",
+    "example",
+    "Reel Creator / iOS / Demo（第一次進入）/ Dark",
+    "Reel Creator / iOS / Home (theme shelf) ",
+    "Reel Creator / iOS / Template Preview / "
+   ],
+   "controls": [
+    "K-c5ea79",
+    "K-5734c4",
+    "K-722c59"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-d8f023",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "round/ic_ai people background",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Talking Avatar"
+   ],
+   "controls": [
+    "K-0345a8"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-6560e0",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "Credit",
+    "IAP",
+    "AI Mini Drama",
+    "Opening Demo GDPR",
+    "AI Label Rules",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_chevron_left",
+   "label": "",
+   "set": false,
+   "instances": 17,
+   "screens": [
+    "AI Art (Image to Image)",
+    "Credit page_free",
+    "Credit_IAP_Android",
+    "Credit purchase page",
+    "IAP_iOS_non US",
+    "IAP_iOS_US"
+   ],
+   "controls": [
+    "K-f2ba8f",
+    "K-9a1ad9",
+    "K-4e620c",
+    "K-c8a3d2",
+    "K-61a8d6",
+    "K-721394",
+    "K-b9b573"
+   ],
+   "app": [],
+   "press": "TC-075",
+   "how": "read"
+  },
+  {
+   "group": "K-fbf799",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "Launcher",
+    "AI Mini Drama",
+    "AI Label Rules",
+    "T2V T2I"
+   ],
+   "name": "round/ic_chevron_right",
+   "label": "",
+   "set": false,
+   "instances": 5,
+   "screens": [
+    "I2V_Custom",
+    "Feature",
+    "AI Mini Drama_storyboard",
+    "example",
+    "Text to Video"
+   ],
+   "controls": [
+    "K-929522",
+    "K-00c599",
+    "K-728485",
+    "K-1994b4",
+    "K-364a78"
+   ],
+   "app": [],
+   "press": "TC-053",
+   "how": "read"
+  },
+  {
+   "group": "K-d74de9",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "round/ic_circle_play_solid",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Talking Avatar"
+   ],
+   "controls": [
+    "K-33cbaa"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-bdf2e6",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "Credit",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_info",
+   "label": "",
+   "set": false,
+   "instances": 4,
+   "screens": [
+    "I2V_Custom",
+    "Talking Avatar",
+    "Credit page_free",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-44af0e",
+    "K-cc6df8",
+    "K-ca1b0a",
+    "K-79517e"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-c906d9",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "round/ic_refresh",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Art (Image to Image)"
+   ],
+   "controls": [
+    "K-c8356d"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-b87a14",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "round/ic_rotate_left_right",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "I2V_Custom"
+   ],
+   "controls": [
+    "K-8e0463"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-361178",
+   "kind": "button",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature",
+    "AI Label Rules",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_rotate_left_right",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "I2V_Template",
+    "example",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-e6cd4b",
+    "K-02c55d",
+    "K-8eeb9d"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-edb35b",
+   "kind": "toggle",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "Switch/Segment/Light",
+   "label": "Custom",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "I2V_Custom",
+    "I2V_Template"
+   ],
+   "controls": [
+    "K-652a47"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-096079",
+   "kind": "tab",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "tab",
+   "label": "Female",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Art (Image to Image)"
+   ],
+   "controls": [
+    "K-1e1962"
+   ],
+   "app": [],
+   "press": "TC-024",
+   "how": "read"
+  },
+  {
+   "group": "C-9a1cef",
+   "kind": "item",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "thumbnail",
+   "label": "choice of 2: 「NEW」 「Cute Dance」",
+   "set": true,
+   "instances": 3,
+   "screens": [
+    "I2V_Template"
+   ],
+   "controls": [
+    "K-21a074",
+    "K-072e7c",
+    "K-053211"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-24fdc8",
+   "kind": "item",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "thumbnail_ispiration",
+   "label": "choice of 4",
+   "set": true,
+   "instances": 4,
+   "screens": [
+    "I2V_Custom"
+   ],
+   "controls": [
+    "K-498141",
+    "K-34be12",
+    "K-be50d8",
+    "K-e94798"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-25618a",
+   "kind": "item",
+   "board": "AI Feature",
+   "boards": [
+    "AI Feature"
+   ],
+   "name": "Thumbnails_template",
+   "label": "choice of 5",
+   "set": true,
+   "instances": 5,
+   "screens": [
+    "Talking Avatar"
+   ],
+   "controls": [
+    "K-65af9c",
+    "K-8f1aaa",
+    "K-18880a",
+    "K-0cbe3a",
+    "K-dcf969"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-4e14c0",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Video Edit by Chat"
+   ],
+   "name": "Action Button_M",
+   "label": "Generate Video",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "example",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-68e8ef",
+    "K-567f17",
+    "K-557f16"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-6ae932",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Button/Pill",
+   "label": "Use",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "example",
+    "Reel Creator / iOS / Template Preview / "
+   ],
+   "controls": [
+    "K-86d056",
+    "K-13aa8c"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-b091b2",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Main Tab_Fixed_unselect_L",
+   "label": "My Artwork",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "example",
+    "Launcher_template",
+    "Launcher_AI Magic"
+   ],
+   "controls": [
+    "K-c3d4e4",
+    "K-d3305a"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-0df1a7",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Main Tab_Flexible_select_L",
+   "label": "For You",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "example",
+    "Launcher_template"
+   ],
+   "controls": [
+    "K-3f7a18",
+    "K-5df45e"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-55caab",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules"
+   ],
+   "name": "Nav/Top/Launcher",
+   "label": "Try Pro+ 7 days for free",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "example"
+   ],
+   "controls": [
+    "K-abd2a4"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-571cde",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_add_image",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "example",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-3103d5",
+    "K-ff677e"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-0c6bae",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "T2V T2I",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_chevron_down",
+   "label": "",
+   "set": false,
+   "instances": 4,
+   "screens": [
+    "example",
+    "Text to Image",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-14a487",
+    "K-85c0e4",
+    "K-65e371"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-bb3aae",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Template",
+    "T2V T2I"
+   ],
+   "name": "round/ic_clock",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "example",
+    "Reel Creator / iOS / Template Preview / ",
+    "Text to Video"
+   ],
+   "controls": [
+    "K-2f9128",
+    "K-39ee1e",
+    "K-bf7947"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-af8518",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "round/ic_image_library",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "example",
+    "Reel Creator / iOS / Template Preview / "
+   ],
+   "controls": [
+    "K-ae90cc",
+    "K-9e7734"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-c6352e",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_play",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "example",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-78ffdc",
+    "K-64cb57"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-97ea1d",
+   "kind": "button",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_volume_off",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "example",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-58272f",
+    "K-cf7327"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-3e1501",
+   "kind": "tab",
+   "board": "AI Label Rules",
+   "boards": [
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Tab/Secondary",
+   "label": "choice of 6: 「Hot」 「Fantasy」 「Mini World」 「Dance」 …",
+   "set": true,
+   "instances": 12,
+   "screens": [
+    "example",
+    "Launcher_template"
+   ],
+   "controls": [
+    "K-64e693",
+    "K-6f1673",
+    "K-622942",
+    "K-127c01",
+    "K-5294ac",
+    "K-95353a",
+    "K-f5c3f8",
+    "K-bf5894",
+    "K-6e9442",
+    "K-dcd558",
+    "K-b65337",
+    "K-bc506a"
+   ],
+   "app": [],
+   "press": "TC-032, TC-033",
+   "how": "label"
+  },
+  {
+   "group": "K-ec41ff",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "Action Button_M",
+   "label": "Create Your Drama",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama"
+   ],
+   "controls": [
+    "K-0221d0"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-6c4ffb",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "Action Button_M",
+   "label": "Make my version",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama"
+   ],
+   "controls": [
+    "K-55337b"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-d6668e",
+   "kind": "input",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "ai input",
+   "label": "Enter your idea to create drama",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_template"
+   ],
+   "controls": [
+    "K-974902"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control",
+   "dismiss": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-2ba8d5",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "AI option",
+   "label": "More ideas",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_template"
+   ],
+   "controls": [
+    "K-5190c8"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-68cf1c",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "AI Label Rules",
+    "Template",
+    "T2V T2I",
+    "Video Edit by Chat"
+   ],
+   "name": "Button/Credit/Balance",
+   "label": "400",
+   "set": false,
+   "instances": 13,
+   "screens": [
+    "AI Mini Drama",
+    "Template",
+    "AI Mini Drama_template",
+    "example",
+    "Launcher_template",
+    "Launcher_AI Magic"
+   ],
+   "controls": [
+    "K-68bb67",
+    "K-99a762",
+    "K-86181d",
+    "K-98be37",
+    "K-cfa345",
+    "K-07e6c7",
+    "K-622ab6",
+    "K-e637c4",
+    "K-717e00"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-798daf",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "ic_briefcase",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Template"
+   ],
+   "controls": [
+    "K-4d5c49"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-81b579",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "ic_credit",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_template"
+   ],
+   "controls": [
+    "K-b7b79a"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-c295a6",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "ic_family",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Template"
+   ],
+   "controls": [
+    "K-addf62"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-53e395",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "ic_magic_wand",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Template"
+   ],
+   "controls": [
+    "K-d4d1eb"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-7b7ea1",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "ic_urban",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Template"
+   ],
+   "controls": [
+    "K-945602"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-19e10b",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "imput_character",
+   "label": "choice of 6",
+   "set": true,
+   "instances": 6,
+   "screens": [
+    "storyboard"
+   ],
+   "controls": [
+    "K-433ff0",
+    "K-3f3fea",
+    "K-5ca31a",
+    "K-57a312",
+    "K-65a567",
+    "K-66a569"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-226d43",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "Launcher_Thumbnail",
+   "label": "choice of 6: 「Forbidden Office Romance」 「The Idol's Secret Girlfriend」 「The Dragon King's Sacrificial Bride」 「Encounter After Closing」 …",
+   "set": true,
+   "instances": 6,
+   "screens": [
+    "AI Mini Drama"
+   ],
+   "controls": [
+    "K-3b0401",
+    "K-07f15d",
+    "K-3674cc",
+    "K-cf132a",
+    "K-c13144",
+    "K-b06e92"
+   ],
+   "app": [],
+   "press": "TC-045",
+   "how": "label"
+  },
+  {
+   "group": "C-3e46ad",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "AI Label Rules"
+   ],
+   "name": "library_select",
+   "label": "choice of 8",
+   "set": true,
+   "instances": 12,
+   "screens": [
+    "Character Library",
+    "example"
+   ],
+   "controls": [
+    "K-e7fa10",
+    "K-44da1b",
+    "K-217b39",
+    "K-6a2419",
+    "K-11564c",
+    "K-248a79",
+    "K-192fa2",
+    "K-7b1866"
+   ],
+   "app": [],
+   "press": "TC-048",
+   "how": "read"
+  },
+  {
+   "group": "C-4dc0a3",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "AI Label Rules"
+   ],
+   "name": "library_thumbnail",
+   "label": "choice of 2: 「Create my character」 「Mine」",
+   "set": true,
+   "instances": 30,
+   "screens": [
+    "Character Library",
+    "example"
+   ],
+   "controls": [
+    "K-df7621",
+    "K-2c2788",
+    "K-105e92",
+    "K-e2b2b5",
+    "K-2f278c",
+    "K-0f5c52",
+    "K-efb508",
+    "K-b42a9c",
+    "K-125c56",
+    "K-f0b509",
+    "K-ad2a91",
+    "K-0b5a0d",
+    "K-73b816",
+    "K-982caf",
+    "K-c43893",
+    "K-427b8f"
+   ],
+   "app": [],
+   "press": "TC-049",
+   "how": "read"
+  },
+  {
+   "group": "K-e5ac36",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "AI Label Rules"
+   ],
+   "name": "library_thumbnail",
+   "label": "",
+   "set": false,
+   "instances": 15,
+   "screens": [
+    "Character Library",
+    "example"
+   ],
+   "controls": [
+    "K-e7b2bd",
+    "K-a2f3ae",
+    "K-00ab21",
+    "K-ca2e95",
+    "K-a7f3b6",
+    "K-f9ab16",
+    "K-3b26f8",
+    "K-12fb1a",
+    "K-f8a8d5",
+    "K-3826f3",
+    "K-19fb25",
+    "K-fba8da",
+    "K-bf2a07",
+    "K-2ef907",
+    "K-f4a690"
+   ],
+   "app": [],
+   "press": "TC-049",
+   "how": "read"
+  },
+  {
+   "group": "K-a0d9ac",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "paycard",
+   "label": "The characters look great! Ready to crea",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_template"
+   ],
+   "controls": [
+    "K-1dd67c"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-0e047a",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "round/ic_add_chat",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_template"
+   ],
+   "controls": [
+    "K-f06ab5"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-247e18",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "AI Label Rules",
+    "AI Style"
+   ],
+   "name": "round/ic_check",
+   "label": "",
+   "set": false,
+   "instances": 4,
+   "screens": [
+    "Character Library",
+    "example",
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-913a35",
+    "K-686cd8",
+    "K-95b802"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-8a4855",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "round/ic_chevron_left",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_storyboard"
+   ],
+   "controls": [
+    "K-cea3dc"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-74cd81",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "Opening Demo GDPR"
+   ],
+   "name": "round/ic_circle_xmark_filled",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Character Library",
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-0ee22d",
+    "K-1cd5ec"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-10050f",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_filter",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Character Library",
+    "example"
+   ],
+   "controls": [
+    "K-b9ab12",
+    "K-90f724"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-f3b3b0",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "round/ic_more_filled",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Character Library"
+   ],
+   "controls": [
+    "K-5b7e34"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-d4923b",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "round/ic_more_filled",
+   "label": "choice of 2",
+   "set": true,
+   "instances": 2,
+   "screens": [
+    "AI Mini Drama_storyboard"
+   ],
+   "controls": [
+    "K-d79db3",
+    "K-ef8677"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-e99040",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "round/ic_pause",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "preview"
+   ],
+   "controls": [
+    "K-2e811b"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-db823a",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "round/ic_volume",
+   "label": "",
+   "set": false,
+   "instances": 6,
+   "screens": [
+    "AI Mini Drama",
+    "example",
+    "Launcher_template",
+    "Reel Creator / iOS / Template Preview / "
+   ],
+   "controls": [
+    "K-ea2b91",
+    "K-addc80",
+    "K-80be22",
+    "K-7cbe1b",
+    "K-7bbe1a",
+    "K-e6952c"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-41cb72",
+   "kind": "button",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama",
+    "Opening Demo GDPR",
+    "AI Label Rules",
+    "Template",
+    "Video Edit by Chat",
+    "AI Style"
+   ],
+   "name": "round/ic_xmark",
+   "label": "",
+   "set": false,
+   "instances": 10,
+   "screens": [
+    "Character Library",
+    "preview",
+    "AI Mini Drama_storyboard",
+    "Opening Intro_Android",
+    "Google Pixel 2 - 1",
+    "example"
+   ],
+   "controls": [
+    "K-08f872",
+    "K-fb480e",
+    "K-2fc052",
+    "K-9ee287",
+    "K-53c7de",
+    "K-e03fd0"
+   ],
+   "app": [],
+   "press": "TC-020, TC-083, TC-164",
+   "how": "read"
+  },
+  {
+   "group": "C-6dcbbf",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "scene",
+   "label": "choice of 6: 「Scene 1 — The Ban Is Announced」 「Scene 2 — Elevator Sparks」 「Scene 3 — Secret Dates」 「Scene 4 — Almost Caught」 …",
+   "set": true,
+   "instances": 6,
+   "screens": [
+    "storyboard"
+   ],
+   "controls": [
+    "K-6178b8",
+    "K-7432f6",
+    "K-836ce1",
+    "K-37215d",
+    "K-92b5d6",
+    "K-8fa526"
+   ],
+   "app": [],
+   "press": "TC-052",
+   "how": "read"
+  },
+  {
+   "group": "K-ece8a3",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "scene",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_storyboard"
+   ],
+   "controls": [
+    "K-5ab9ba"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-466a47",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "scene_media",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Mini Drama_storyboard"
+   ],
+   "controls": [
+    "K-5e63b5"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-36a88c",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "Template_Thumbnail",
+   "label": "choice of 11: 「The New Guy's Secret」 「Forbidden Office Romanc」 「The Heir of the Merging Company」 「The Villainess Rewrite」 …",
+   "set": true,
+   "instances": 11,
+   "screens": [
+    "Template"
+   ],
+   "controls": [
+    "K-5b31e3",
+    "K-019f56",
+    "K-b571f3",
+    "K-cd4cc5",
+    "K-440a64",
+    "K-c4828d",
+    "K-3e0f94",
+    "K-81c143",
+    "K-373266",
+    "K-dcba70",
+    "K-169196"
+   ],
+   "app": [],
+   "press": "TC-045",
+   "how": "read"
+  },
+  {
+   "group": "C-3453c7",
+   "kind": "item",
+   "board": "AI Mini Drama",
+   "boards": [
+    "AI Mini Drama"
+   ],
+   "name": "thumb_character",
+   "label": "choice of 3: 「Sophie」 「The Manager」 「HR」",
+   "set": true,
+   "instances": 3,
+   "screens": [
+    "AI Mini Drama_template"
+   ],
+   "controls": [
+    "K-e329c5",
+    "K-1c3641",
+    "K-85fab6"
+   ],
+   "app": [],
+   "press": "TC-047",
+   "how": "read"
+  },
+  {
+   "group": "C-40cf70",
+   "kind": "button",
+   "board": "AI Style",
+   "boards": [
+    "AI Style"
+   ],
+   "name": "Button/Preview",
+   "label": "choice of 2",
+   "set": true,
+   "instances": 2,
+   "screens": [
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-0f4f7c",
+    "K-0d4f78"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-9688ab",
+   "kind": "button",
+   "board": "AI Style",
+   "boards": [
+    "AI Style"
+   ],
+   "name": "round/ic_drag_preview",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-e3d2f1"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-eb82a9",
+   "kind": "button",
+   "board": "AI Style",
+   "boards": [
+    "AI Style"
+   ],
+   "name": "round/ic_full screen",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-cbbea4"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-808f32",
+   "kind": "button",
+   "board": "AI Style",
+   "boards": [
+    "AI Style"
+   ],
+   "name": "round/ic_none",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-de6c6c"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-d9ec73",
+   "kind": "button",
+   "board": "AI Style",
+   "boards": [
+    "AI Style"
+   ],
+   "name": "round/ic_play",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-253252"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-d1aaed",
+   "kind": "tab",
+   "board": "AI Style",
+   "boards": [
+    "AI Style"
+   ],
+   "name": "Tab/Main/Flexible",
+   "label": "choice of 4: 「Trending」 「AI Anime」 「AI Cartoon」 「AI Sketch」",
+   "set": true,
+   "instances": 4,
+   "screens": [
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-33dcf0",
+    "K-cbc361",
+    "K-c8cb2e",
+    "K-26c4eb"
+   ],
+   "app": [],
+   "press": "TC-022",
+   "how": "read"
+  },
+  {
+   "group": "K-c860f8",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit"
+   ],
+   "name": "btn",
+   "label": "Details",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Credit page_free"
+   ],
+   "controls": [
+    "K-c78715"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-22afa7",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit"
+   ],
+   "name": "btn_main_pro+_m",
+   "label": "Subscribe Now",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Credit page_free"
+   ],
+   "controls": [
+    "K-2f320d"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-89442d",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit"
+   ],
+   "name": "btn_sec_credit_m",
+   "label": "Continue with the best deal",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Credit purchase page"
+   ],
+   "controls": [
+    "K-7e6f99"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-30689f",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit"
+   ],
+   "name": "Button/Credit/Action",
+   "label": "Buy More",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Credit page_free"
+   ],
+   "controls": [
+    "K-8502ef"
+   ],
+   "app": [],
+   "press": "TC-061",
+   "how": "label"
+  },
+  {
+   "group": "K-082c12",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit"
+   ],
+   "name": "Button/Credit/Action",
+   "label": "Claim",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Credit page_free"
+   ],
+   "controls": [
+    "K-d4de42"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-995b8a",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit",
+    "IAP",
+    "AI Label Rules"
+   ],
+   "name": "IAP_Btn",
+   "label": "Get 7-Day Free Trial",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Credit_IAP_Android",
+    "IAP_Android",
+    "example"
+   ],
+   "controls": [
+    "K-6f1630",
+    "K-dff094",
+    "K-886282"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-dcbc37",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit",
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "ic_credit",
+   "label": "",
+   "set": false,
+   "instances": 4,
+   "screens": [
+    "Credit page_free",
+    "Credit purchase page",
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-a82cdd",
+    "K-9b2cc9",
+    "K-4ecdab",
+    "K-5a0cd6"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-5f24d3",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit",
+    "Mine"
+   ],
+   "name": "ic_credit",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Credit purchase page",
+    "mine_vip_non US"
+   ],
+   "controls": [
+    "K-7e091f",
+    "K-1379c5"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-5c6d6d",
+   "kind": "button",
+   "board": "Credit",
+   "boards": [
+    "Credit"
+   ],
+   "name": "ic_credit",
+   "label": "choice of 6",
+   "set": true,
+   "instances": 6,
+   "screens": [
+    "Credit purchase page"
+   ],
+   "controls": [
+    "K-790917",
+    "K-1ad318",
+    "K-62ac40",
+    "K-86092b",
+    "K-cb97cb",
+    "K-57ac2f"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-dc8c11",
+   "kind": "tab",
+   "board": "IAP",
+   "boards": [
+    "IAP"
+   ],
+   "name": "Feature tab",
+   "label": "choice of 2: 「AI Storytelling」 「300 Credit/mo」",
+   "set": true,
+   "instances": 2,
+   "screens": [
+    "IAP_iOS_non US"
+   ],
+   "controls": [
+    "K-e446a8",
+    "K-5d5beb"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-a29084",
+   "kind": "tab",
+   "board": "IAP",
+   "boards": [
+    "IAP"
+   ],
+   "name": "IAP plan tab",
+   "label": "choice of 2: 「Pro」 「Pro+」",
+   "set": true,
+   "instances": 2,
+   "screens": [
+    "IAP_iOS_non US"
+   ],
+   "controls": [
+    "K-d954e2",
+    "K-e1740d"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-9e6067",
+   "kind": "button",
+   "board": "IAP",
+   "boards": [
+    "IAP",
+    "Mine",
+    "AI Mini Drama",
+    "AI Label Rules",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_chevron_right",
+   "label": "",
+   "set": false,
+   "instances": 5,
+   "screens": [
+    "IAP_iOS_non US",
+    "mine_vip_non US",
+    "AI Mini Drama",
+    "example",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-f91254",
+    "K-ca461f",
+    "K-7187dc",
+    "K-9797b9",
+    "K-895a0b"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-d60526",
+   "kind": "button",
+   "board": "IAP",
+   "boards": [
+    "IAP",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_chevron_up",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "IAP_iOS_US",
+    "example"
+   ],
+   "controls": [
+    "K-b2ac9b",
+    "K-676467"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-61827b",
+   "kind": "button",
+   "board": "IAP",
+   "boards": [
+    "IAP",
+    "Mine",
+    "Opening Demo GDPR"
+   ],
+   "name": "round/ic_crown",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "IAP_iOS_non US",
+    "mine_vip_non US",
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-5dd5d1",
+    "K-43c8e6",
+    "K-5ce87c"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-5a9a28",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "AI Label Rules"
+   ],
+   "name": "btn",
+   "label": "New Project",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Feature",
+    "example"
+   ],
+   "controls": [
+    "K-945821",
+    "K-689231"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-591023",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "Mine",
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_ai_enhancement",
+   "label": "",
+   "set": false,
+   "instances": 5,
+   "screens": [
+    "Feature",
+    "mine_vip_US",
+    "Opening Intro_iOS",
+    "examples",
+    "example"
+   ],
+   "controls": [
+    "K-3c30a2",
+    "K-b87929",
+    "K-a168b7",
+    "K-937019",
+    "K-5d400b"
+   ],
+   "app": [],
+   "press": "TC-089",
+   "how": "read"
+  },
+  {
+   "group": "K-6c860e",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_ai_mini_drama",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Feature",
+    "example"
+   ],
+   "controls": [
+    "K-ad6e30",
+    "K-36d4e7"
+   ],
+   "app": [],
+   "press": "TC-151",
+   "how": "read"
+  },
+  {
+   "group": "K-f27862",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_auto_edit",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Feature",
+    "Opening Intro_iOS",
+    "example"
+   ],
+   "controls": [
+    "K-10ee56",
+    "K-1d59b6",
+    "K-9dee2c"
+   ],
+   "app": [],
+   "press": "TC-104",
+   "how": "read"
+  },
+  {
+   "group": "K-5ade59",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_cinematic_reel_creator",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Feature",
+    "example"
+   ],
+   "controls": [
+    "K-0ca0cd",
+    "K-e9d02f"
+   ],
+   "app": [],
+   "press": "TC-157, TC-164",
+   "how": "read"
+  },
+  {
+   "group": "K-407c06",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "Mine",
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_image2video",
+   "label": "",
+   "set": false,
+   "instances": 5,
+   "screens": [
+    "Feature",
+    "mine_vip_US",
+    "Opening Intro_iOS",
+    "examples",
+    "example"
+   ],
+   "controls": [
+    "K-aabcb5",
+    "K-188c88",
+    "K-06aa61",
+    "K-a00a19",
+    "K-0f0279"
+   ],
+   "app": [],
+   "press": "TC-149",
+   "how": "read"
+  },
+  {
+   "group": "K-90ca5f",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_motion_swap",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Feature",
+    "example"
+   ],
+   "controls": [
+    "K-ea181a",
+    "K-e5b2ad"
+   ],
+   "app": [],
+   "press": "TC-150",
+   "how": "read"
+  },
+  {
+   "group": "K-f0c5ef",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_speech_2_text",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Feature",
+    "Opening Intro_iOS",
+    "example"
+   ],
+   "controls": [
+    "K-8b9825",
+    "K-237afb",
+    "K-011657"
+   ],
+   "app": [],
+   "press": "TC-153",
+   "how": "read"
+  },
+  {
+   "group": "K-cbf5c8",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_text2video",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Feature",
+    "example"
+   ],
+   "controls": [
+    "K-9cec39",
+    "K-560ab5"
+   ],
+   "app": [],
+   "press": "TC-152",
+   "how": "read"
+  },
+  {
+   "group": "K-f09e26",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_video enhancer",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Feature",
+    "Opening Intro_iOS",
+    "example"
+   ],
+   "controls": [
+    "K-6b3edd",
+    "K-dbd9dc",
+    "K-fc32d6"
+   ],
+   "app": [],
+   "press": "TC-148",
+   "how": "read"
+  },
+  {
+   "group": "K-a97ca9",
+   "kind": "button",
+   "board": "Launcher",
+   "boards": [
+    "Launcher",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_video_edit_by_chat",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Feature",
+    "example"
+   ],
+   "controls": [
+    "K-f6f108",
+    "K-64a8b5"
+   ],
+   "app": [],
+   "press": "TC-147",
+   "how": "read"
+  },
+  {
+   "group": "K-4c5365",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "Button/Credit/Action",
+   "label": "Get More",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-fb8262",
+    "K-571505"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-74d973",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine"
+   ],
+   "name": "Button/Overlay",
+   "label": "Try Now",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_non US"
+   ],
+   "controls": [
+    "K-3c0fae",
+    "K-3e11f0"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-6e28e0",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine"
+   ],
+   "name": "menu_list",
+   "label": "choice of 4: 「My Artwork」 「My Cloud」 「Demo Videos」 「User Sign in」",
+   "set": true,
+   "instances": 4,
+   "screens": [
+    "mine_vip_non US"
+   ],
+   "controls": [
+    "K-b1180a",
+    "K-d4d494",
+    "K-0f50dc",
+    "K-927d14"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-680d61",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Nav/Bottom",
+   "label": "Home",
+   "set": false,
+   "instances": 7,
+   "screens": [
+    "mine_vip_US",
+    "mine_vip_non US",
+    "example",
+    "examples",
+    "Launcher_template",
+    "Launcher_AI Magic"
+   ],
+   "controls": [
+    "K-d89a52",
+    "K-d79a50",
+    "K-3fe52a",
+    "K-d7e59b"
+   ],
+   "app": [],
+   "press": "TC-147, TC-148, TC-149, TC-150, TC-151, TC-108",
+   "how": "label"
+  },
+  {
+   "group": "C-5eb92f",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Nav/Bottom/Item",
+   "label": "choice of 4: 「Home」 「Mine」 「Template」 「AI Magic」",
+   "set": true,
+   "instances": 12,
+   "screens": [
+    "mine_vip_US",
+    "mine_vip_non US",
+    "example",
+    "examples",
+    "Launcher_template",
+    "Launcher_AI Magic"
+   ],
+   "controls": [
+    "K-e6537d",
+    "K-fbd5c8",
+    "K-e95381",
+    "K-fcd5ca",
+    "K-573980",
+    "K-f0f9b5",
+    "K-0a2cc4",
+    "K-dc5cf9",
+    "K-12ab7f",
+    "K-8ae795"
+   ],
+   "app": [],
+   "press": "TC-147, TC-148, TC-149, TC-150, TC-151, TC-108",
+   "how": "label"
+  },
+  {
+   "group": "C-cb690a",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules",
+    "Template"
+   ],
+   "name": "Nav/Part/LauncherIcon",
+   "label": "choice of 5: 「AI Magic」 「Template」 「Project」 「Mine」 …",
+   "set": true,
+   "instances": 23,
+   "screens": [
+    "mine_vip_US",
+    "mine_vip_non US",
+    "example",
+    "examples",
+    "Launcher_template",
+    "Launcher_AI Magic"
+   ],
+   "controls": [
+    "K-5d9c0f",
+    "K-1a4d27",
+    "K-caa398",
+    "K-5a9c0a",
+    "K-174d22",
+    "K-cba39a",
+    "K-592d47",
+    "K-c35bb7",
+    "K-502932",
+    "K-f40cd6",
+    "K-76d73c",
+    "K-05a824",
+    "K-02acd5",
+    "K-a029f3",
+    "K-f909f3"
+   ],
+   "app": [],
+   "press": "TC-075, TC-087, TC-081, TC-079, TC-076, TC-078",
+   "how": "label"
+  },
+  {
+   "group": "K-71716c",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_4k",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-74dcb8",
+    "K-ef7b74"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-5a4e7e",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_background",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-904b1e",
+    "K-df36ef"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-bf6d66",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_body effect",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-1cf786",
+    "K-6ca67b"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-2480d6",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_cloud",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-2b6d76",
+    "K-0b47e2"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-f222ea",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_curve_xy",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-b08bbb",
+    "K-466ce9"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-096899",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_face_anime",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-537cfe",
+    "K-03fe34"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-1eb5ce",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_filter",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-1491e9",
+    "K-09f406"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-f002fb",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_motion tracking",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-3ea23b",
+    "K-869de8"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-dc5dac",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_music",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-522803",
+    "K-2f0619"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-a9dd76",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_notification_unread",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "mine_vip_US",
+    "mine_vip_non US",
+    "examples"
+   ],
+   "controls": [
+    "K-cc22f7",
+    "K-09dcd4"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-1793df",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_sticker",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-3db916",
+    "K-51f182"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-1e72da",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_text_template",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-7f72ab",
+    "K-76a100"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-b0c06b",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_transition",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-47fdf4",
+    "K-a8a222"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-278de3",
+   "kind": "button",
+   "board": "Mine",
+   "boards": [
+    "Mine",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_video effect",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "mine_vip_US",
+    "examples"
+   ],
+   "controls": [
+    "K-8a6d52",
+    "K-74b804"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-e61231",
+   "kind": "item",
+   "board": "Mine",
+   "boards": [
+    "Mine"
+   ],
+   "name": "usercard",
+   "label": "VIP",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "mine_vip_non US"
+   ],
+   "controls": [
+    "K-b22eb8"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-ffabe9",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "btn",
+   "label": "AAA Style selected",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Demo page_AI Anime Video"
+   ],
+   "controls": [
+    "K-087fe5"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-3c4ce7",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "button",
+   "label": "Don’t show again",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Demo page_AI Anime Video"
+   ],
+   "controls": [
+    "K-6b4454"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-50fa88",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "Button/Action",
+   "label": "Try it now",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Opening Intro_iOS",
+    "Demo page_Straight video",
+    "example"
+   ],
+   "controls": [
+    "K-c33132",
+    "K-6151d4",
+    "K-3a91a4"
+   ],
+   "app": [],
+   "press": "TC-005, TC-091, TC-156",
+   "how": "label"
+  },
+  {
+   "group": "K-b72add",
+   "kind": "item",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "Card/Poster/SmartTools",
+   "label": "Lorem ipsum",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-8336af",
+    "K-e20dae",
+    "K-0d3c16"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-76a70c",
+   "kind": "toggle",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "checkbox_square_unselect",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Demo page_Straight video",
+    "example"
+   ],
+   "controls": [
+    "K-52636b",
+    "K-103d3c"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-c828eb",
+   "kind": "item",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "launcher_add",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-f555be"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-21802b",
+   "kind": "item",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "Launcher_icon",
+   "label": "choice of 4: 「Home」 「AI Magic」 「Project」 「Pro+」",
+   "set": true,
+   "instances": 4,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-7aee3c",
+    "K-1a49f3",
+    "K-6dcf6b",
+    "K-2466b2"
+   ],
+   "app": [],
+   "press": "TC-147, TC-148, TC-149, TC-150, TC-151, TC-108",
+   "how": "label"
+  },
+  {
+   "group": "K-23de35",
+   "kind": "item",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "launcher_paid",
+   "label": "Try Pro+ 7 days for free",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-d030d1"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-a0b6f1",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "Nav/Part/Icon",
+   "label": "choice of 3",
+   "set": true,
+   "instances": 3,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-5b1475",
+    "K-664ae2",
+    "K-9d9c30"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-2f0b89",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "Nav/Top/Feature",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Demo page_Straight video",
+    "example"
+   ],
+   "controls": [
+    "K-4e4933",
+    "K-f26702"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-6a3ecd",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "round/ic_ai people background",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-35226b"
+   ],
+   "app": [],
+   "press": "TC-154",
+   "how": "read"
+  },
+  {
+   "group": "K-592dae",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "round/ic_ai_video_anime",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-9f0780"
+   ],
+   "app": [],
+   "press": "TC-156",
+   "how": "read"
+  },
+  {
+   "group": "K-851ad1",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR",
+    "AI Label Rules"
+   ],
+   "name": "round/ic_arrow_forward",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "GDPR",
+    "example"
+   ],
+   "controls": [
+    "K-797666",
+    "K-256a98"
+   ],
+   "app": [],
+   "press": "TC-002",
+   "how": "read"
+  },
+  {
+   "group": "K-22ed8f",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "round/ic_artistic_avatar",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-8892be"
+   ],
+   "app": [],
+   "press": "TC-078",
+   "how": "read"
+  },
+  {
+   "group": "K-f38ccf",
+   "kind": "button",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR"
+   ],
+   "name": "round/ic_video_speed​",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Opening Intro_iOS"
+   ],
+   "controls": [
+    "K-570874"
+   ],
+   "app": [],
+   "press": "TC-105",
+   "how": "read"
+  },
+  {
+   "group": "K-63994a",
+   "kind": "item",
+   "board": "Opening Demo GDPR",
+   "boards": [
+    "Opening Demo GDPR",
+    "AI Style"
+   ],
+   "name": "Trending card",
+   "label": "Style Name",
+   "set": false,
+   "instances": 8,
+   "screens": [
+    "Opening Intro_iOS",
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-aa53c7",
+    "K-d6ba15",
+    "K-03b93d",
+    "K-6dafea",
+    "K-7386a2",
+    "K-e2c596",
+    "K-9d36f7",
+    "K-68afe2"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-7ce778",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "Action Button_M",
+   "label": "Generate Image",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Image"
+   ],
+   "controls": [
+    "K-c9590e"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-376721",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "imput_status",
+   "label": "Describe your video story and actions. A",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Video"
+   ],
+   "controls": [
+    "K-809b05"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-d5233c",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "round/ic_1k",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Image"
+   ],
+   "controls": [
+    "K-c600cd"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-ef0bed",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "round/ic_1v1",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Image"
+   ],
+   "controls": [
+    "K-6cebed"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-a09e36",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "round/ic_9v16",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Video"
+   ],
+   "controls": [
+    "K-ffe15f"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-5f6dda",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "round/ic_add",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Video"
+   ],
+   "controls": [
+    "K-5623da"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-9c3b0a",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "round/ic_hd",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Video"
+   ],
+   "controls": [
+    "K-d306e2"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-c8a667",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "round/ic_music",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Video"
+   ],
+   "controls": [
+    "K-a12fea"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-317afe",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "round/ic_ondemand_video",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Video"
+   ],
+   "controls": [
+    "K-fa387a"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-88f91c",
+   "kind": "button",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "Text Input/Prompt",
+   "label": "Describe the image you want to create, i",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Text to Image"
+   ],
+   "controls": [
+    "K-4a4ada"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-0332cc",
+   "kind": "item",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "thumbnail",
+   "label": "choice of 2: 「J-Drama Romance / Angst. A rainy night i」 「Cinematic anime battle, high-budget TV a」",
+   "set": true,
+   "instances": 2,
+   "screens": [
+    "Text to Video"
+   ],
+   "controls": [
+    "K-e107c4",
+    "K-bd0fd1"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-6dc16f",
+   "kind": "item",
+   "board": "T2V T2I",
+   "boards": [
+    "T2V T2I"
+   ],
+   "name": "thumbnail",
+   "label": "choice of 4: 「Create a High-Quality Travel Magazine Co」 「Please create a high-quality Personal Co」 「Please create an Instagram-style compos.」 「Role and Goals: * Play the role of a 'ha」",
+   "set": true,
+   "instances": 4,
+   "screens": [
+    "Text to Image"
+   ],
+   "controls": [
+    "K-e3ca72",
+    "K-bcad3e",
+    "K-8eac1c",
+    "K-bf19d0"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-ec7be2",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template"
+   ],
+   "name": "Main Tab_Flexible_select_L",
+   "label": "AI Magic",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Launcher_AI Magic"
+   ],
+   "controls": [
+    "K-935ad7"
+   ],
+   "app": [],
+   "press": "TC-075, TC-087, TC-081, TC-079, TC-076, TC-078",
+   "how": "label"
+  },
+  {
+   "group": "K-5e7623",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template",
+    "T2V T2I"
+   ],
+   "name": "Nav/Part/Icon",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Launcher_template",
+    "Text to Video",
+    "Text to Image"
+   ],
+   "controls": [
+    "K-e57971",
+    "K-babeb8"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-7a9661",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template"
+   ],
+   "name": "Nav/Part/More",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Launcher_template"
+   ],
+   "controls": [
+    "K-851cd0"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-4878c6",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template"
+   ],
+   "name": "Nav/Top/Template",
+   "label": "LanternLoom",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Launcher_template"
+   ],
+   "controls": [
+    "K-71ce52"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-c37766",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_add_image",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Launcher_template",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-e6d709",
+    "K-713423"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-ae36a7",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template",
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_add_video",
+   "label": "",
+   "set": false,
+   "instances": 2,
+   "screens": [
+    "Launcher_template",
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-dde5f9",
+    "K-c0b6fc"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-d8959b",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template",
+    "T2V T2I"
+   ],
+   "name": "round/ic_chevron_up",
+   "label": "",
+   "set": false,
+   "instances": 3,
+   "screens": [
+    "Launcher_template",
+    "Text to Video",
+    "Text to Image"
+   ],
+   "controls": [
+    "K-2bf876",
+    "K-c09533",
+    "K-b792e6"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-ff565a",
+   "kind": "button",
+   "board": "Template",
+   "boards": [
+    "Template",
+    "AI Style"
+   ],
+   "name": "round/ic_heart_stroke",
+   "label": "choice of 9",
+   "set": true,
+   "instances": 9,
+   "screens": [
+    "I2V_Template",
+    "AI Style Transfer"
+   ],
+   "controls": [
+    "K-7f3b4e",
+    "K-803c8e",
+    "K-7138f9",
+    "K-8a3edc",
+    "K-6f36b8",
+    "K-904124",
+    "K-9ab1ab",
+    "K-fa9881",
+    "K-970e78"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-35d939",
+   "kind": "tab",
+   "board": "Template",
+   "boards": [
+    "Template"
+   ],
+   "name": "Tab/Main/Fixed",
+   "label": "choice of 3: 「All」 「Female」 「Male」",
+   "set": true,
+   "instances": 3,
+   "screens": [
+    "I2V_Template"
+   ],
+   "controls": [
+    "K-6bd077",
+    "K-fe7713",
+    "K-e5bd70"
+   ],
+   "app": [],
+   "press": "TC-165",
+   "how": "read"
+  },
+  {
+   "group": "C-cd59a7",
+   "kind": "tab",
+   "board": "Template",
+   "boards": [
+    "Template"
+   ],
+   "name": "Tab/Secondary",
+   "label": "choice of 5: 「Favorites」 「Hot」 「Love」 「Fifurines」 …",
+   "set": true,
+   "instances": 5,
+   "screens": [
+    "I2V_Template"
+   ],
+   "controls": [
+    "K-777be5",
+    "K-22fc34",
+    "K-5fddcf",
+    "K-0eed02",
+    "K-dfb1c4"
+   ],
+   "app": [],
+   "press": "TC-032, TC-033",
+   "how": "label"
+  },
+  {
+   "group": "K-896809",
+   "kind": "button",
+   "board": "Video Edit by Chat",
+   "boards": [
+    "Video Edit by Chat"
+   ],
+   "name": "btn_outline_text_s",
+   "label": "Try with example",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-294187"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-2e6b46",
+   "kind": "button",
+   "board": "Video Edit by Chat",
+   "boards": [
+    "Video Edit by Chat"
+   ],
+   "name": "Chips/Action",
+   "label": "choice of 5: 「Remove Passersby」 「Change Outfit」 「Promote a Product」 「Make Background Sunny」 …",
+   "set": true,
+   "instances": 5,
+   "screens": [
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-88aa50",
+    "K-93f0a8",
+    "K-110b6c",
+    "K-d4853b",
+    "K-4b3753"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "K-1021f9",
+   "kind": "button",
+   "board": "Video Edit by Chat",
+   "boards": [
+    "Video Edit by Chat"
+   ],
+   "name": "round/ic_lightbulb_brightness",
+   "label": "",
+   "set": false,
+   "instances": 1,
+   "screens": [
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-f1a69b"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  },
+  {
+   "group": "C-855b33",
+   "kind": "item",
+   "board": "Video Edit by Chat",
+   "boards": [
+    "Video Edit by Chat"
+   ],
+   "name": "Thumbnail",
+   "label": "choice of 4: 「Remove Passersby」 「Make Background Sunny」 「Change to Gala Outfit」 「Change to Beach View」",
+   "set": true,
+   "instances": 4,
+   "screens": [
+    "Video Edit by Chat"
+   ],
+   "controls": [
+    "K-f80485",
+    "K-d47a5f",
+    "K-d01014",
+    "K-42a951"
+   ],
+   "app": [],
+   "press": "n/a: other feature: the label rules only need this screen displayed, not this control"
+  }
+ ]
+}

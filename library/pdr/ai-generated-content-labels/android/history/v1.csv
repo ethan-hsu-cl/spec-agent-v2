@@ -1,0 +1,506 @@
+﻿ID,Section,Precondition,Action,Expected Result,Priority,Spec Ref,Notes
+TC-001,GDPR welcome,Android is eligible for the full-width GDPR welcome image.,"1. Launch PowerDirector.
+2. Inspect 「Welcome to PowerDirector」 before tapping 「Get Started」.","One 24 × 16 「AI」 tag sits 12 units from the image’s top and left edges.
+The same visual has no second tag or 「AI-generated content」 line.",P1,"R-001, R-004, R-006, R-008, R-018",GDPR welcome screen. Check the separate Opening Intro in TC-002. · Figma 46:12662
+TC-002,Opening Intro,The Android launch campaign uses the edge-to-edge Super Slow Motion layout with a clear upper-left corner.,"1. Launch PowerDirector from the app icon.
+2. Complete the welcome screen if shown.
+3. Inspect the edge-to-edge before/after visual on Opening Intro before continuing.","One 24 × 16 「AI」 tag sits 12 units from the image’s top and left edges.
+The same visual has no second tag or 「AI-generated content」 line.",P1,"R-001, R-004, R-006, R-008, R-018",Opening Intro_Android. · Figma 46:12662
+TC-003,Opening Intro,The Android launch campaign uses the inset Super Slow Motion layout with a clear upper-left corner.,"1. Launch PowerDirector from the app icon.
+2. Complete the welcome screen if shown.
+3. Inspect the inset before/after visual on Opening Intro before continuing.","One 24 × 16 「AI」 tag sits 8 units from the image’s top and left edges.
+The same visual has no second tag or 「AI-generated content」 line.",P1,"R-001, R-004, R-006, R-009, R-018",Google Pixel 2 inset example. · Figma 46:12662
+TC-072,Opening Intro,The Android launch campaign serves an AI visual for AI Mini Drama.,"1. Start PowerDirector with the app closed.
+2. Inspect the AI Mini Drama Opening Intro before leaving the campaign.","The AI visual has one 24 × 16 「AI」 tag from first display through playback.
+No separate 「AI-generated content」 line appears on the same visual.
+The tag clears captions and controls.
+With a clear upper left, the inset is 8 for side margins or 12 for full width.
+For an overlaid nav bar use 12 from the left and 4 below navigation.",P2,"R-001, R-004, R-006, R-007, R-008, R-009, R-012, R-018",Conditional campaign [KB: KP-157]. Do not require a particular launch count. · Figma 87:7364
+TC-073,Opening Intro,The Android launch campaign serves an AI visual for New AI Models for Image to Video.,"1. Start PowerDirector with the app closed.
+2. Inspect the New AI Models for Image to Video Opening Intro before leaving the campaign.","The AI visual has one 24 × 16 「AI」 tag from first display through playback.
+No separate 「AI-generated content」 line appears on the same visual.
+The tag clears captions and controls.
+With a clear upper left, the inset is 8 for side margins or 12 for full width.
+For an overlaid nav bar use 12 from the left and 4 below navigation.",P2,"R-001, R-004, R-006, R-007, R-008, R-009, R-012, R-018",Conditional campaign [KB: KP-157]. Do not require a particular launch count. · Figma 87:7364
+TC-074,Opening Intro,An Opening Intro with a tagged AI visual is on screen.,"1. Dismiss or finish Opening Intro.
+2. Inspect the area previously occupied by its tag on the next screen.","The dismissed visual’s tag disappears with it.
+Any AI tag on the destination belongs to its own artwork.",P2,"R-004, R-018",Transition check derived from the image-level rule. · Figma 46:12662
+TC-092,Demo coverage by entry,"Open the Home tab.
+Use a session with demo prompts enabled.","1. Inspect both shortcut pages, the top shortcuts, hero and AI-Powered Creation cards.
+2. Open each feature and watch every available Demo slide.
+3. Record automatic demos, direct destinations and manually opened tutorials separately.","Each large demo visual has one 24 × 16 「AI」 tag, including non-AI tools.
+Each grouped demo list has one 「AI-generated content」 line and no thumbnail tags.
+No demo overlay remains when the destination opens.",P1,"R-003, R-004, R-006, R-019, R-020, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · 15 of 18 shortcuts opened demos. Two additional AI-Powered Creation cards reused existing demos. REQ-010 · Figma 87:7364
+TC-093,Demo coverage by entry,"Open the AI Magic tab.
+Use a session with demo prompts enabled.","1. Inspect all categories in the AI Magic tab.
+2. Open each feature and watch every available Demo slide.
+3. Record automatic demos, direct destinations and manually opened tutorials separately.","Each large demo visual has one 24 × 16 「AI」 tag, including non-AI tools.
+Each grouped demo list has one 「AI-generated content」 line and no thumbnail tags.
+No demo overlay remains when the destination opens.",P1,"R-003, R-004, R-006, R-019, R-020, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · 18 of 21 cards opened demos. Use the tab on the bottom bar. REQ-010 · Figma 87:7364
+TC-075,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Image to Video.
+2. Watch the 「Image to Video」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Image to Video」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-i2v.png · Figma 87:7364
+TC-087,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Character Motion Swap.
+2. Watch the 「Character Motion Swap」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Character Motion Swap」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-swap.png · Figma 87:7364
+TC-081,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Mini Drama.
+2. Watch the 「AI Mini Drama」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Mini Drama」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-drama.png · Figma 87:7364
+TC-079,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Video Edit by Chat.
+2. Watch the 「Video Edit by Chat」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Video Edit by Chat」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-chat.png · Figma 87:7364
+TC-076,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Text to Video.
+2. Watch the 「Text to Video」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Text to Video」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-t2v.png · Figma 87:7364
+TC-078,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Art.
+2. Watch the 「AI Art」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Art」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-art.png · Figma 87:7364
+TC-090,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Music Generator.
+2. Watch the 「AI Music Generator」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Music Generator」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-music.png · Figma 87:7364
+TC-005,AI Magic demos,"The AI Magic shortcut is available.
+Use the style selector before importing media.","1. Open AI Magic › AI Anime Video.
+2. Switch from 「Vivid」 to 「Subtle」 and back before tapping 「Try It Now」.","The 「AI Anime Video」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag stays on the main preview when styles change.
+It does not cover the style controls.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-anime-video.png · Figma 46:12662
+TC-140,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Anime.
+2. Watch the 「AI Anime」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Anime」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-anime.png · Figma 87:7364
+TC-084,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Cartoon.
+2. Watch the 「AI Cartoon」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Cartoon」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-cartoon.png · Figma 87:7364
+TC-085,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Sketch.
+2. Watch the 「AI Sketch」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Sketch」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-sketch.png · Figma 87:7364
+TC-141,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › HQ Audio Denoise.
+2. Watch the 「HQ Audio Denoise」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「HQ Audio Denoise」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-hq.png · Figma 87:7364
+TC-142,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Voice Changer.
+2. Watch the 「AI Voice Changer」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Voice Changer」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-voice.png · Figma 87:7364
+TC-143,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Speech Enhancer.
+2. Watch the 「Speech Enhancer」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Speech Enhancer」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-speech.png · Figma 87:7364
+TC-144,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Super Slow Motion.
+2. Watch the 「Super Slow Motion」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Super Slow Motion」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-slow.png · Figma 87:7364
+TC-145,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › Replace Background.
+2. Watch the 「AI Smart Cutout」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Smart Cutout」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-bg.png · Figma 87:7364
+TC-004,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Video Enhance.
+2. Watch the 「AI Video Enhance」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Video Enhance」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-enhance.png · Figma 46:12662
+TC-006,AI Magic demos,AI Magic › AI Video Enhance Demo page shows 「Try It Now」 and a checkbox.,Watch the AI Video Enhance demo through one full playback.,"The AI tag stays on the demo image.
+「Try It Now」 and the checkbox remain unobstructed.",P2,"R-004, R-007, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-enhance.png · Figma 46:12662
+TC-091,AI Magic demos,AI Magic › AI Video Enhance Demo page offers 「Try It Now」.,"1. Tap 「Try It Now」.
+2. Inspect the destination before choosing media.","The demo tag leaves with the preview.
+No leftover tag covers the media picker or tool controls.",P2,"R-004, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-enhance.png · Figma 46:12662
+TC-146,AI Magic demos,"The AI Magic shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open AI Magic › AI Video Upscaler.
+2. Watch the 「AI Video Upscaler」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Video Upscaler」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-upscale.png · Figma 87:7364
+TC-147,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Video Edit by Chat.
+2. Watch the 「Video Edit by Chat」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Video Edit by Chat」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-chat.png · Figma 87:7364
+TC-148,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › AI Video Enhance.
+2. Watch the 「AI Video Enhance」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Video Enhance」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-enhance.png · Figma 46:12662
+TC-149,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Image to Video.
+2. Watch the 「Image to Video」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Image to Video」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-i2v.png · Figma 87:7364
+TC-150,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Character Motion Swap.
+2. Watch the 「Character Motion Swap」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Character Motion Swap」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-swap.png · Figma 87:7364
+TC-151,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › AI Mini Drama.
+2. Watch the 「AI Mini Drama」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Mini Drama」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-drama.png · Figma 87:7364
+TC-108,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › AI Video Upscaler.
+2. Watch the 「AI Video Upscaler」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Video Upscaler」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-upscale.png · Figma 87:7364
+TC-152,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Text To Video.
+2. Watch the 「Text to Video」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Text to Video」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-t2v.png · Figma 87:7364
+TC-153,Home shortcut demos,"The Home (page 1) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Auto Captions.
+2. Watch the 「Auto Captions」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Auto Captions」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-captions.png · Figma 87:7364
+TC-104,Home shortcut demos,"The Home (page 2) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Auto Edit.
+2. Watch the 「Auto Edit」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Auto Edit」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-auto.png · Figma 87:7364
+TC-154,Home shortcut demos,"The Home (page 2) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Replace BG.
+2. Watch the 「AI Smart Cutout」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Smart Cutout」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-bg.png · Figma 87:7364
+TC-155,Home shortcut demos,"The Home (page 2) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Fix Shake.
+2. Watch the 「Fix Shake」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Fix Shake」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-shake.png · Figma 87:7364
+TC-156,Home shortcut demos,"The Home (page 2) shortcut is available.
+Use the style selector before importing media.","1. Open Home › AI Anime Video.
+2. Switch from 「Vivid」 to 「Subtle」 and back before tapping 「Try It Now」.","The 「AI Anime Video」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag stays on the main preview when styles change.
+It does not cover the style controls.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-anime-video.png · Figma 46:12662
+TC-105,Home shortcut demos,"The Home (page 2) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Adjust Speed.
+2. Watch the 「Speed Change」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Speed Change」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-speed.png · Figma 87:7364
+TC-106,Home shortcut demos,"The Home (page 2) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Facial Mosaic.
+2. Watch the 「Facial Mosaic」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Facial Mosaic」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-mosaic.png · Figma 87:7364
+TC-107,Home shortcut demos,"The Home (page 2) shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › Voice Changer.
+2. Watch the 「AI Voice Changer」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「AI Voice Changer」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-voice.png · Figma 87:7364
+TC-159,Home shortcut demos,"The Home › AI-Powered Creation shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › AI-Powered Creation › Describe & Edit.
+2. Watch the 「Video Edit by Chat」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Video Edit by Chat」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · shelf-describe.png · Figma 87:7364
+TC-160,Home shortcut demos,"The Home › AI-Powered Creation shortcut is available.
+Leave 「Don't show again」 unchecked.","1. Open Home › AI-Powered Creation › Create with Veo3.1.
+2. Watch the 「Image to Video」 preview above 「Try It Now」.
+3. Go back without selecting media.","The 「Image to Video」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+The tag clears controls and disappears on return.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · shelf-veo.png · Figma 87:7364
+TC-083,Help videos,The Reel Creator shortcut is visible on AI Magic.,"1. Open AI Magic › Reel Creator.
+2. Tap the question mark at the top.
+3. Watch 「What is Reel Creator?」.
+4. Close the tutorial.","The 「What is Reel Creator?」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+Closing the tutorial removes its tag and restores the same template list.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-reel.png → m-reel-help.png · Figma 87:7364
+TC-088,Help videos,The AI Storytelling shortcut is visible on AI Magic.,"1. Open AI Magic › AI Storytelling.
+2. Tap the question mark at the top.
+3. Watch 「How to use AI Storytelling?」.
+4. Close the tutorial.","The 「How to use AI Storytelling?」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+Closing the tutorial removes its tag and restores the same theme carousel.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · m-story.png → m-story-help.png · Figma 87:7364
+TC-157,Help videos,The Reel Creator shortcut is visible on Home (page 1).,"1. Open Home › Reel Creator.
+2. Tap the question mark at the top.
+3. Watch 「What is Reel Creator?」.
+4. Close the tutorial.","The 「What is Reel Creator?」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+Closing the tutorial removes its tag and restores the same template list.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-reel.png → reel-help.png · Figma 87:7364
+TC-158,Help videos,The AI Storytelling shortcut is visible on Home (page 1).,"1. Open Home › AI Storytelling.
+2. Tap the question mark at the top.
+3. Watch 「How to use AI Storytelling?」.
+4. Close the tutorial.","The 「How to use AI Storytelling?」 preview shows one 24 × 16 「AI」 tag throughout playback.
+Inset it 8 units from both edges at the upper left.
+If blocked, use the lower left, then the upper right.
+No 「AI-generated content」 line appears on the same preview.
+Closing the tutorial removes its tag and restores the same theme carousel.",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",Capture identifies the route and screen only. Verify tag dimensions against the spec. S22 · 17.1.0 (2612281) · Stage · h-story.png → story-help.png · Figma 87:7364
+TC-077,Direct tool entry,Use the existing Android session with the shortcut visible.,"1. Open AI Magic › Text to Image.
+2. Inspect 「Model」 for a leftover preview tag.
+3. Return without generating or exporting.","No floating demo tag covers 「Model」.
+If a demo appears, its large preview shows one 24 × 16 「AI」 tag and no duplicate disclosure.
+The tag leaves with the preview.",P2,"R-004, R-006, R-019, R-021",No opening demo seen in this session. S22 · 17.1.0 (2612281) · Stage · m-t2i.png · Figma 87:7364
+TC-089,Direct tool entry,Use the existing Android session with the shortcut visible.,"1. Open Home (page 2) › Photo Enhance.
+2. Inspect 「Add Media」 for a leftover preview tag.
+3. Return without generating or exporting.","No floating demo tag covers 「Add Media」.
+If a demo appears, its large preview shows one 24 × 16 「AI」 tag and no duplicate disclosure.
+The tag leaves with the preview.",P2,"R-004, R-006, R-019, R-021",No opening demo seen in this session. S22 · 17.1.0 (2612281) · Stage · h-photo.png · Figma 87:7364
+TC-007,Launcher,Home shows the AI hero banner with a caption.,Inspect the banner above the Home shortcuts.,"The only 「AI」 tag is at the lower left, 12 units from the image’s left edge.
+Its bottom is 12 units above the top of the caption.",P1,"R-004, R-006, R-013, R-014",Figma 44:7372
+TC-008,Launcher,Home shows the AI hero banner with a caption.,Scroll to What’s Trending below the banner.,The list has neither an 「AI-generated content」 line nor individual AI tags.,P1,R-014,Figma 44:7372
+TC-009,Launcher,Home shows the AI hero banner with a caption.,Scroll to More Drama Creator below the banner.,The list has neither an 「AI-generated content」 line nor individual AI tags.,P1,R-014,Figma 44:7372
+TC-010,Launcher,Home shows the AI hero banner with a caption.,Scroll to the remaining Home lists below the banner.,The list has neither an 「AI-generated content」 line nor individual AI tags.,P1,R-014,Figma 44:7372
+TC-011,Launcher,Home shows the AI hero banner with a caption.,"1. Scroll past the banner.
+2. Return to the top of Home.","The banner has one lower-left tag.
+No copy appears over a reused list cell.",P2,"R-013, R-014",Figma 44:7372
+TC-012,Text to Video and Text to Image,Text to Video has AI examples under Inspirations.,Open Text to Video from AI Magic and locate 「Inspirations」.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-001, R-003, R-005",Figma 38:12609
+TC-013,Text to Video and Text to Image,Text to Video has AI examples under Inspirations.,Scroll the Text to Video examples to reveal more items.,"Newly visible examples share the original disclosure.
+No thumbnail gets a separate tag.",P2,R-003,Figma 38:12609
+TC-014,Text to Video and Text to Image,Text to Image has AI examples under Inspirations.,Open Text to Image from AI Magic and locate 「Inspirations」.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-001, R-003, R-005",Figma 38:12609
+TC-015,Text to Video and Text to Image,Text to Image has AI examples under Inspirations.,Scroll the Text to Image examples to reveal more items.,"Newly visible examples share the original disclosure.
+No thumbnail gets a separate tag.",P2,R-003,Figma 38:12609
+TC-016,Video Edit by Chat,Video Edit by Chat supports a personal clip alongside a titled collection of built-in Try with inspirations.,"1. Select a personal clip as the source in Video Edit by Chat.
+2. Compare the unmodified input preview with the built-in Try with inspirations below it.","The original clip has no 「AI」 tag or disclosure text.
+The built-in Try with inspirations section still shows 「AI-generated content」 once, 2 units below its title.
+Individual thumbnails have no additional AI tags.",P1,"R-002, R-003, R-005",REQ-006 · Figma 87:7364 · Figma 38:13693
+TC-017,Video Edit by Chat,Video Edit by Chat is open with a personal video available.,Inspect 「Try with inspirations」 below the prompt.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 38:13693
+TC-018,Video Edit by Chat,Video Edit by Chat is open with a personal video available.,Compare 「More」 with the section title and the disclosure.,「More」 aligns with the title row above the disclosure.,P2,R-015,Figma 38:13693
+TC-019,Video Edit by Chat,Video Edit by Chat is open with a personal video available.,Tap 「More」 beside 「Try with inspirations」.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Inspect the expanded inspiration sheet. · Figma 38:13693
+TC-020,Video Edit by Chat,The expanded inspiration sheet is open over the imported video.,Close the sheet using its X.,"The inspiration row has a single disclosure.
+The imported video remains untagged.",P2,"R-002, R-003",Figma 38:13693
+TC-021,AI Style,An original clip is selected in the editor.,Open 「AI Style」 for the selected clip.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 44:7090
+TC-022,AI Style,An original clip is selected in the editor.,"1. Open AI Style.
+2. Switch from Trending to AI Anime.","The disclosure remains under 「AI Style」 above the tabs.
+No second line is inserted below the active tab.",P2,"R-003, R-005",Figma 44:7090
+TC-023,AI Style,AI Style supports a personal clip alongside a titled collection of built-in style presets.,"1. Select a personal clip as the source in AI Style.
+2. Compare the unmodified input preview with the built-in style presets below it.","The original clip has no 「AI」 tag or disclosure text.
+The built-in style presets section still shows 「AI-generated content」 once, 2 units below its title.
+Individual thumbnails have no additional AI tags.",P1,"R-002, R-003, R-005",REQ-006 · Figma 87:7364 · Figma 44:7090
+TC-024,AI creation tools,AI Art shows a titled style collection.,Inspect the title and all visible style thumbnails in AI Art.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-001, R-003, R-005",Figma 49:19759
+TC-025,AI creation tools,Image to Video › Custom shows a titled inspiration collection.,Inspect the title and all visible inspiration thumbnails in Image to Video › Custom.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-001, R-003, R-005",Figma 49:19759
+TC-026,AI creation tools,Image to Video › Template shows a titled template collection.,Inspect the title and all visible template thumbnails in Image to Video › Template.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-001, R-003, R-005",Figma 49:19759
+TC-027,AI creation tools,Talking Avatar shows a titled avatar collection.,Inspect the title and all visible avatar thumbnails in Talking Avatar.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-001, R-003, R-005",Figma 49:19759
+TC-028,AI creation tools,AI Art supports a personal photo alongside a titled collection of built-in style templates.,"1. Select a personal photo as the source in AI Art.
+2. Compare the unmodified input preview with the built-in style templates below it.","The original photo has no 「AI」 tag or disclosure text.
+The built-in style templates section still shows 「AI-generated content」 once, 2 units below its title.
+Individual thumbnails have no additional AI tags.",P2,"R-002, R-003, R-005",REQ-006 · Figma 87:7364 · Figma 49:19759
+TC-029,AI creation tools,Image to Video › Custom supports a personal photo alongside a titled collection of built-in inspirations.,"1. Select a personal photo as the source in Image to Video › Custom.
+2. Compare the unmodified input preview with the built-in inspirations below it.","The original photo has no 「AI」 tag or disclosure text.
+The built-in inspirations section still shows 「AI-generated content」 once, 2 units below its title.
+Individual thumbnails have no additional AI tags.",P2,"R-002, R-003, R-005",REQ-006 · Figma 87:7364 · Figma 49:19759
+TC-030,AI creation tools,Image to Video › Template supports a personal photo alongside a titled collection of built-in video templates.,"1. Select a personal photo as the source in Image to Video › Template.
+2. Compare the unmodified input preview with the built-in video templates below it.","The original photo has no 「AI」 tag or disclosure text.
+The built-in video templates section still shows 「AI-generated content」 once, 2 units below its title.
+Individual thumbnails have no additional AI tags.",P2,"R-002, R-003, R-005",REQ-006 · Figma 87:7364 · Figma 49:19759
+TC-031,AI creation tools,Talking Avatar supports a personal photo alongside a titled collection of built-in avatar templates.,"1. Select a personal photo as the source in Talking Avatar.
+2. Compare the unmodified input preview with the built-in avatar templates below it.","The original photo has no 「AI」 tag or disclosure text.
+The built-in avatar templates section still shows 「AI-generated content」 once, 2 units below its title.
+Individual thumbnails have no additional AI tags.",P2,"R-002, R-003, R-005",REQ-006 · Figma 87:7364 · Figma 49:19759
+TC-032,Templates and previews,Template › For You has category chips and no section title.,Open the Hot category and inspect the first grid row.,"「AI-generated content」 appears once below the category row, 8 units above the content.
+Thumbnails have no AI tags.",P1,"R-003, R-016",Figma 38:12998
+TC-033,Templates and previews,Template › For You has category chips and no section title.,Switch from Hot to Fantasy.,"「AI-generated content」 appears once below the category row, 8 units above the content.
+Thumbnails have no AI tags.",P2,"R-003, R-016",Figma 38:12998
+TC-034,Templates and previews,Template › For You has category chips and no section title.,Scroll down the grid and return to its first item.,"「AI-generated content」 appears once below the category row, 8 units above the content.
+Thumbnails have no AI tags.",P2,"R-003, R-016",Figma 38:12998
+TC-035,Templates and previews,Template › For You has category chips and no section title.,Open an AI template with a large preview and a clear upper-left corner.,"The single 「AI」 tag measures 24 × 16.
+The same block has no disclosure text.",P1,"R-004, R-006",Figma 38:12998
+TC-036,Templates and previews,The Template preview is open from For You.,Use Android Back to dismiss the preview.,"「AI-generated content」 appears once below the category row, 8 units above the content.
+Thumbnails have no AI tags.",P2,"R-003, R-016",Figma 38:12998
+TC-037,Templates and previews,AI Magic shows several titled groups of generated examples.,Inspect the first two titled groups on AI Magic.,"Each group has its own 「AI-generated content」 line 2 units below the heading.
+No card thumbnail repeats the label.",P1,"R-003, R-005",Figma 38:12998
+TC-038,Templates and previews,An Image to Video template is available in the Template feed.,Open the selected Image to Video template preview.,"The single 「AI」 tag measures 24 × 16.
+The same block has no disclosure text.",P1,"R-004, R-006",Template preview only. See the separate Image to Video Demo page case. · Figma 38:12998
+TC-039,AI Mini Drama,AI Mini Drama is on the assistant landing page.,Inspect 「Start from a template」.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 76:12097
+TC-040,AI Mini Drama,AI Mini Drama is on the assistant landing page.,Compare the More action with the heading.,"More shares the heading row, above the disclosure.",P2,R-015,Figma 76:12097
+TC-041,AI Mini Drama,AI Mini Drama › Start from a template › More is open.,Locate the 「Office Romance」 row.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P2,"R-003, R-005",Figma 76:12097
+TC-042,AI Mini Drama,AI Mini Drama › Start from a template › More is open.,Locate the 「Fantasy World」 row.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P2,"R-003, R-005",Figma 76:12097
+TC-043,AI Mini Drama,AI Mini Drama › Start from a template › More is open.,Locate the 「Urban Romance」 row.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P2,"R-003, R-005",Figma 76:12097
+TC-044,AI Mini Drama,AI Mini Drama › Start from a template › More is open.,Locate the 「Family & Life」 row.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P2,"R-003, R-005",Figma 76:12097
+TC-045,AI Mini Drama,Office Romance is visible in the template list.,Open 「Forbidden Office Romance」.,"One 24 × 16 「AI」 tag sits 8 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P1,"R-004, R-006, R-009",Figma 76:12097
+TC-046,AI Mini Drama,An existing drama chat has a Characters Result strip.,Inspect the portraits under 「Characters Result」.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 76:12097
+TC-047,AI Mini Drama,An existing drama has editable characters.,Open 「Choose Character」 from a character card.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 76:12097
+TC-048,AI Mini Drama,Choose Character is open with an AI character grid.,Switch to another cast member.,"Only the page title has a disclosure below it.
+No tag covers the selection indicator or filter.",P2,"R-003, R-005",Figma 76:12097
+TC-049,AI Mini Drama,An AI character has an enlarged preview in the library.,Open the enlarged character image.,"One 24 × 16 「AI」 tag sits 8 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P1,"R-004, R-006, R-009",Figma 76:12097
+TC-050,AI Mini Drama,An existing conversation contains a multi-scene Storyboard Result.,Inspect the scene list under 「Storyboard Result」.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 76:12097
+TC-051,AI Mini Drama,An existing conversation contains a multi-scene Storyboard Result.,Compare 「View more」 with 「Storyboard Result」.,"「View more」 aligns with the heading, above the disclosure.",P2,R-015,Figma 76:12097
+TC-052,AI Mini Drama,An existing conversation contains a multi-scene Storyboard Result.,Open Scene 1 with two storyboard images.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 76:12097
+TC-053,AI Mini Drama,Scene 1 is open with a next-scene arrow.,Tap the right arrow to display Scene 2.,"The disclosure appears once under Scene 2.
+Neither storyboard image carries a tag.",P2,"R-003, R-005",Figma 76:12097
+TC-054,AI Mini Drama,A completed drama video is available in an existing chat.,Play its full-width video preview below the navigation bar.,"One 24 × 16 「AI」 tag sits 12 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P1,"R-004, R-006, R-008",Figma 76:12097
+TC-055,Mine and VIP,A non-US VIP account has the Your VIP Features list.,Open Mine and locate 「Your VIP Features」.,"One 「AI-generated content」 line sits 2 units below the title.
+No thumbnail carries an AI tag.",P1,"R-003, R-005",Figma 46:17519
+TC-056,Mine and VIP,A US VIP account has the illustrated VIP card.,Open Mine and inspect the VIP image with copy on its left.,"One 24 × 16 AI tag appears at the upper right, clear of the VIP title and credit balance.
+The benefits icons have no duplicate tags.",P1,"R-004, R-006, R-007",Figma 46:17519
+TC-057,Subscription offers,The Android PowerDirector Pro hero extends behind the system bar.,Open the subscription offer and inspect the top image.,"The 24 × 16 「AI」 tag sits 12 units from the image’s left edge and 4 below the navigation area.
+It clears the overlaid controls.",P1,"R-004, R-006, R-012",Stop before purchase or trial confirmation. · Figma 46:11735
+TC-058,Subscription offers,The Android benefit carousel contains three or more AI artwork cards per row.,Swipe the benefit carousel to the next illustrated card.,"One 24 × 16 「AI」 tag sits 4 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P1,"R-004, R-006, R-011",Stop before purchase or trial confirmation. · Figma 46:11735
+TC-059,Credit offers,Free account with the inset Join the Pro+ promotion,Open My Credits and inspect the promotional image.,"One 24 × 16 「AI」 tag sits 8 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P1,"R-004, R-006, R-009",Stop before purchase or trial confirmation. · Figma 46:15960
+TC-060,Credit offers,The free credit page offers Subscribe Now.,Open the Android credit subscription page without starting the trial.,"One AI tag is visible over the generated collage.
+The close control and offer details remain readable.",P1,"R-004, R-006",Stop before purchase or trial confirmation. · Figma 46:15960
+TC-061,Credit offers,My Credits has a Buy More entry.,Open the credit pack selector from Buy More.,"The generated header artwork has one AI tag.
+No AI tag is attached to the balance, pack prices or purchase button.",P1,"R-004, R-006",Stop before purchase or trial confirmation. · Figma 46:15960
+TC-062,Layout boundaries,A QA offer has two adjacent independent AI promotional cards per row with clear upper-left corners.,Measure an AI tag against the edges of its own card image.,"One 24 × 16 「AI」 tag sits 6 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P2,"R-004, R-006, R-010",Measure in Figma layout units after normalizing the screenshot to the reference frame width. · Figma 87:7364
+TC-063,Layout boundaries,A QA offer has exactly three independent AI promotional cards per row with clear upper-left corners.,Measure an AI tag against the edges of its own card image.,"One 24 × 16 「AI」 tag sits 4 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P2,"R-004, R-006, R-011",Measure in Figma layout units after normalizing the screenshot to the reference frame width. · Figma 87:7364
+TC-064,Layout boundaries,A QA offer has four horizontally scrolling independent AI promotional cards per row with clear upper-left corners.,Measure an AI tag against the edges of its own card image.,"One 24 × 16 「AI」 tag sits 4 units from the top and left edges of the image.
+No text disclosure is repeated in this block.",P2,"R-004, R-006, R-011",Measure in Figma layout units after normalizing the screenshot to the reference frame width. · Figma 87:7364
+TC-065,Layout boundaries,A single AI preview is available where all three corners are clear.,Open the preview and compare all three candidate corners.,"A single 24 × 16 AI tag occupies the upper left corner.
+It obscures neither text nor controls.",P2,"R-004, R-006, R-007",Figma 87:7364
+TC-066,Layout boundaries,A single AI preview is available where artwork text blocks only the upper left.,Open the preview and compare all three candidate corners.,"A single 24 × 16 AI tag occupies the lower left corner.
+It obscures neither text nor controls.",P2,"R-004, R-006, R-007",Figma 87:7364
+TC-067,Layout boundaries,A single AI preview is available where a UI overlay blocks only the upper left.,Open the preview and compare all three candidate corners.,"A single 24 × 16 AI tag occupies the lower left corner.
+It obscures neither text nor controls.",P2,"R-004, R-006, R-007",Figma 87:7364
+TC-068,Layout boundaries,A single AI preview is available where the upper left contains text and the lower left contains UI.,Open the preview and compare all three candidate corners.,"A single 24 × 16 AI tag occupies the upper right corner.
+It obscures neither text nor controls.",P2,"R-004, R-006, R-007",Figma 87:7364
+TC-069,Layout boundaries,A single AI preview is available where the upper left contains UI and the lower left contains text.,Open the preview and compare all three candidate corners.,"A single 24 × 16 AI tag occupies the upper right corner.
+It obscures neither text nor controls.",P2,"R-004, R-006, R-007",Figma 87:7364
+TC-070,Layout boundaries,Video Edit by Chat › Try with inspirations is populated.,Compare the disclosure in Video Edit by Chat › Try with inspirations with the Figma text and color styles.,"The exact string is 「AI-generated content」.
+The text style is Label/Large_01_R.
+The color is Text/Secondary_2.",P2,R-017,Measure in Figma layout units after normalizing the screenshot to the reference frame width. · Figma 87:7364
+TC-071,Layout boundaries,Template › For You › Hot is populated.,Compare the disclosure in Template › For You › Hot with the Figma text and color styles.,"The exact string is 「AI-generated content」.
+The text style is Label/Large_01_R.
+The color is Text/Secondary_2.",P2,R-017,Measure in Figma layout units after normalizing the screenshot to the reference frame width. · Figma 87:7364

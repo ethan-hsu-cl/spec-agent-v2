@@ -1,0 +1,17 @@
+{
+  "files": {
+    "pm": {
+      "fileKey": "7UkHNI0vefNhNLuwyGhy0G",
+      "page": "0:1",
+      "pages_read": [
+        "0:1"
+      ],
+      "url": "https://www.figma.com/design/7UkHNI0vefNhNLuwyGhy0G/AI-Generated-Content-Labels?node-id=87-7364",
+      "account": "the QA account (figma-design, Dev seat, CyberLink DC): user-approved exception for this file only, 2026-12-30; qa1 has a View seat in CyberLink DC and hit its call limit",
+      "pdf": null
+    }
+  },
+  "checked_at": "2026-12-30",
+  "how": "PM file lives in the CyberLink DC team. Page 0:1 holds the rules section 87:7364 and 11 example sections. Page 2:239 is the cover, 81:12156 is named draft.",
+  "frames": []
+}

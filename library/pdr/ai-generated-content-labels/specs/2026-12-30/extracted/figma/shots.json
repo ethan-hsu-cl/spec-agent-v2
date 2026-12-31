@@ -1,0 +1,86 @@
+{
+  "rules.png": {
+    "board": "87:7364",
+    "group": "rules",
+    "hash": "94fc3819",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:01.113Z"
+  },
+  "opening.png": {
+    "board": "46:12662",
+    "group": "opening",
+    "hash": "7bc283c4",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:01.563Z"
+  },
+  "iap.png": {
+    "board": "46:11735",
+    "group": "iap",
+    "hash": "061ebe7d",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:01.930Z"
+  },
+  "template.png": {
+    "board": "38:12998",
+    "group": "template",
+    "hash": "8ee145e8",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:02.481Z"
+  },
+  "aifeature.png": {
+    "board": "49:19759",
+    "group": "ai-feature",
+    "hash": "1747d2d2",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:02.885Z"
+  },
+  "drama.png": {
+    "board": "76:12097",
+    "group": "mini-drama",
+    "hash": "87f9ba2c",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:03.483Z"
+  },
+  "credit.png": {
+    "board": "46:15960",
+    "group": "credit",
+    "hash": "80d8f0e1",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:03.818Z"
+  },
+  "mine.png": {
+    "board": "46:17519",
+    "group": "mine",
+    "hash": "552122be",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:04.121Z"
+  },
+  "launcher.png": {
+    "board": "44:7372",
+    "group": "launcher",
+    "hash": "137bf601",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:04.423Z"
+  },
+  "t2v.png": {
+    "board": "38:12609",
+    "group": "tools",
+    "hash": "9631c8dc",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:04.719Z"
+  },
+  "chat.png": {
+    "board": "38:13693",
+    "group": "tools",
+    "hash": "698ba381",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:05.021Z"
+  },
+  "aistyle.png": {
+    "board": "44:7090",
+    "group": "tools",
+    "hash": "e094d47e",
+    "overlay": "",
+    "captured_at": "2026-12-30T07:43:05.293Z"
+  }
+}

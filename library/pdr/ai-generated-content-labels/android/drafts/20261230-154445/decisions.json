@@ -1,0 +1,13 @@
+{
+  "saved_at": "2026-12-30T08:06:14.317Z",
+  "version": 2,
+  "decisions": [
+    {
+      "type": "delete",
+      "id": "TC-073",
+      "was_change": "removed"
+    }
+  ],
+  "summary": "Review: pdr/ai-generated-content-labels / android · draft 20261230-154445\nFinal table: 120 cases · kept 120 · edited 0 · added 0 · deleted 1\n\nDELETE TC-073",
+  "notes": []
+}

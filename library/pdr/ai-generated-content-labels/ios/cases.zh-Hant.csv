@@ -1,0 +1,576 @@
+﻿﻿編號,區塊,前置條件,操作步驟,預期結果,優先度,規格對應,備註,變更,變更原因
+TC-001,GDPR 歡迎頁,iOS 會顯示含滿版圖片的 GDPR 歡迎頁。,"1. 啟動威力導演。
+2. 在點選「Get Started」前，查看「Welcome to PowerDirector」歡迎頁。","圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣、左緣各 12。
+同張圖不重複加標籤，也不顯示「AI-generated content」。",P1,"R-001, R-004, R-006, R-008, R-018",此列檢查 GDPR 歡迎頁，另見 TC-002 啟動介紹。 · Figma 46:12662,未變更,
+TC-002,啟動介紹（Opening Intro）,iOS 啟動介紹採用滿版的 Super Slow Motion 版面，左上角無遮擋。,"1. 從應用程式圖示啟動威力導演。
+2. 若出現歡迎頁，先完成該頁。
+3. 在繼續前，檢查 Opening Intro 的滿版前後比較畫面。","左上角只有一個 24 × 16 的「AI」標籤，距圖片左緣 12、距導覽列底部 4。
+同張圖不重複加標籤，也不顯示「AI-generated content」。",P1,"R-001, R-004, R-006, R-012, R-018",此為條件式範例，請先確認 iOS 版本是否提供此版面或活動。 · Figma 46:12662 · Figma 11:6967,未變更,
+TC-003,啟動介紹（Opening Intro）,iOS 啟動介紹採用左右留邊的 Super Slow Motion 版面，左上角無遮擋。,"1. 從應用程式圖示啟動威力導演。
+2. 若出現歡迎頁，先完成該頁。
+3. 在繼續前，檢查 Opening Intro 的左右留邊前後比較畫面。","圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣、左緣各 8。
+同張圖不重複加標籤，也不顯示「AI-generated content」。",P1,"R-001, R-004, R-006, R-009, R-018",此為條件式範例，請先確認 iOS 版本是否提供此版面或活動。 · Figma 46:12662,未變更,
+TC-166,啟動介紹（Opening Intro）,iOS 啟動活動顯示「New VIP Benefits」圖卡輪播。,"1. 從應用程式圖示啟動威力導演。
+2. 查看「New VIP Benefits」的第一張圖卡。
+3. 滑到下一張圖卡。","每張 AI 圖卡各有一個 24 × 16 的「AI」標籤，距圖卡上緣和左緣各 8。
+圖卡上不顯示「AI-generated content」。",P1,"R-001, R-004, R-006, R-009, R-018",有提供此活動時才適用。 · Figma 46:13327,未變更,
+TC-072,啟動介紹（Opening Intro）,"iOS 版本提供的 Opening Intro 會隨時更換。
+每個 Intro 都不勾選「Don't show again」。","1. 在 App 已關閉的狀態下啟動威力導演。
+2. 看完每個出現的 Opening Intro，包含每一頁、每張圖卡和每段影片。
+3. 記下每個 Intro 的名稱。
+4. 關閉 App。
+5. 重複步驟 1 到 4，直到 Intro 開始重複、不再出現新的為止。","每個 Opening Intro 的 AI 素材，從顯示到播放期間都只有一個 24 × 16 的「AI」標籤。
+同一張素材不另加「AI-generated content」文字。
+標籤不遮住文案或操作按鈕。
+左上無遮擋時，兩側留白的素材間距為 8，滿版為 12。
+導覽列疊在滿版圖上時，距圖片左緣 12、距導覽區底部 4。",P1,"R-001, R-004, R-006, R-007, R-008, R-009, R-012, R-018",請在結果中寫下所有看到的 Intro 名稱。已知範例：AI Mini Drama、New AI Models for Image to Video。 · Figma 87:7364,未變更,
+TC-074,啟動介紹（Opening Intro）,啟動介紹已顯示帶有 AI 標籤的素材。,"1. 關閉或完成啟動介紹。
+2. 查看下一頁原本顯示標籤的位置。","啟動介紹的標籤隨該素材一起消失。
+下一頁若有 AI 標籤，只能附在該頁自己的素材上。",P2,"R-004, R-018",依標籤附著於圖片的原則補充轉場檢查。 · Figma 46:12662,未變更,
+TC-092,依入口盤點示範頁,"開啟 Home 分頁。
+使用未隱藏示範頁的環境。","1. 盤點兩頁捷徑、頂部捷徑、主橫幅及 AI-Powered Creation 推薦卡。
+2. 逐一開啟功能，觀看每張示範頁。
+3. 分別記錄自動示範頁、直接開啟的工具和手動開啟的教學。","所有大型示範素材各顯示一個 24 × 16 的「AI」標籤，非 AI 工具亦同。
+每組示範清單只顯示一行「AI-generated content」，縮圖不加標籤。
+進入功能畫面後不殘留示範頁標籤。",P1,"R-003, R-004, R-006, R-019, R-020, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-093,依入口盤點示範頁,"開啟 AI Magic 分頁。
+使用未隱藏示範頁的環境。","1. 盤點AI Magic 分頁的所有分類。
+2. 逐一開啟功能，觀看每張示範頁。
+3. 分別記錄自動示範頁、直接開啟的工具和手動開啟的教學。","所有大型示範素材各顯示一個 24 × 16 的「AI」標籤，非 AI 工具亦同。
+每組示範清單只顯示一行「AI-generated content」，縮圖不加標籤。
+進入功能畫面後不殘留示範頁標籤。",P1,"R-003, R-004, R-006, R-019, R-020, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-075,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Image to Video。
+2. 觀看「Try It Now」上方的「Image to Video」示範。
+3. 不選取媒體，直接返回。","「Image to Video」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-087,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Character Motion Swap。
+2. 觀看「Try It Now」上方的「Character Motion Swap」示範。
+3. 不選取媒體，直接返回。","「Character Motion Swap」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-081,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Mini Drama。
+2. 觀看「Try It Now」上方的「AI Mini Drama」示範。
+3. 不選取媒體，直接返回。","「AI Mini Drama」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · 暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-079,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Video Edit by Chat。
+2. 觀看「Try It Now」上方的「Video Edit by Chat」示範。
+3. 不選取媒體，直接返回。","「Video Edit by Chat」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-076,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Text to Video。
+2. 觀看「Try It Now」上方的「Text to Video」示範。
+3. 不選取媒體，直接返回。","「Text to Video」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-078,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Art。
+2. 觀看「Try It Now」上方的「AI Art」示範。
+3. 不選取媒體，直接返回。","「AI Art」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-090,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Music Generator。
+2. 觀看「Try It Now」上方的「AI Music Generator」示範。
+3. 不選取媒體，直接返回。","「AI Music Generator」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-005,AI Magic 示範頁,"AI Magic 有此捷徑。
+匯入媒體前可切換示範風格。","1. 開啟 AI Magic › AI Anime Video。
+2. 在點選「Try It Now」前，從「Vivid」切換至「Subtle」，再切回原風格。","「AI Anime Video」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+切換風格時，標籤留在主預覽上。
+標籤不遮住風格選項。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 46:12662,未變更,
+TC-140,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Anime。
+2. 觀看「Try It Now」上方的「AI Anime」示範。
+3. 不選取媒體，直接返回。","「AI Anime」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-084,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Cartoon。
+2. 觀看「Try It Now」上方的「AI Cartoon」示範。
+3. 不選取媒體，直接返回。","「AI Cartoon」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-085,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Sketch。
+2. 觀看「Try It Now」上方的「AI Sketch」示範。
+3. 不選取媒體，直接返回。","「AI Sketch」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-141,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › HQ Audio Denoise。
+2. 觀看「Try It Now」上方的「HQ Audio Denoise」示範。
+3. 不選取媒體，直接返回。","「HQ Audio Denoise」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-142,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Voice Changer。
+2. 觀看「Try It Now」上方的「AI Voice Changer」示範。
+3. 不選取媒體，直接返回。","「AI Voice Changer」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-143,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Speech Enhancer。
+2. 觀看「Try It Now」上方的「Speech Enhancer」示範。
+3. 不選取媒體，直接返回。","「Speech Enhancer」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-144,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Super Slow Motion。
+2. 觀看「Try It Now」上方的「Super Slow Motion」示範。
+3. 不選取媒體，直接返回。","「Super Slow Motion」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-145,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Replace Background。
+2. 觀看「Try It Now」上方的「AI Smart Cutout」示範。
+3. 不選取媒體，直接返回。","「AI Smart Cutout」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-004,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Video Enhance。
+2. 觀看「Try It Now」上方的「AI Video Enhance」示範。
+3. 不選取媒體，直接返回。","「AI Video Enhance」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 46:12662,未變更,
+TC-006,AI Magic 示範頁,AI Magic › AI Video Enhance 示範頁已顯示「Try It Now」和勾選框。,完整觀看一次 AI Video Enhance 示範影片。,"AI 標籤始終位於示範圖片內。
+「Try It Now」和勾選框均未被遮住。",P2,"R-004, R-007, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 46:12662,未變更,
+TC-091,AI Magic 示範頁,AI Magic › AI Video Enhance 示範頁上有「Try It Now」。,"1. 點選「Try It Now」。
+2. 在選取素材前，檢查接續畫面。","示範頁的標籤隨預覽一起消失。
+選取素材或工具操作區沒有殘留標籤。",P2,"R-004, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 46:12662,未變更,
+TC-146,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › AI Video Upscaler。
+2. 觀看「Try It Now」上方的「AI Video Upscaler」示範。
+3. 不選取媒體，直接返回。","「AI Video Upscaler」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-167,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Video Quick Actions。
+2. 觀看「Try it now」上方的「Video Quick Actions」示範。
+3. 不選取媒體，直接返回。","「Video Quick Actions」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認會出現此示範頁。 · Figma 87:7364,未變更,
+TC-168,AI Magic 示範頁,"AI Magic 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 AI Magic › Video Object Removal。
+2. 觀看「Try it now」上方的「Video Object Removal」示範。
+3. 不選取媒體，直接返回。","「Video Object Removal」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認會出現此示範頁。 · Figma 87:7364,未變更,
+TC-147,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Video Edit by Chat。
+2. 觀看「Try It Now」上方的「Video Edit by Chat」示範。
+3. 不選取媒體，直接返回。","「Video Edit by Chat」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-148,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › AI Video Enhance。
+2. 觀看「Try It Now」上方的「AI Video Enhance」示範。
+3. 不選取媒體，直接返回。","「AI Video Enhance」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 46:12662,未變更,
+TC-149,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Image to Video。
+2. 觀看「Try It Now」上方的「Image to Video」示範。
+3. 不選取媒體，直接返回。","「Image to Video」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-150,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Character Motion Swap。
+2. 觀看「Try It Now」上方的「Character Motion Swap」示範。
+3. 不選取媒體，直接返回。","「Character Motion Swap」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-151,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › AI Mini Drama。
+2. 觀看「Try It Now」上方的「AI Mini Drama」示範。
+3. 不選取媒體，直接返回。","「AI Mini Drama」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · 暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-108,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › AI Video Upscaler。
+2. 觀看「Try It Now」上方的「AI Video Upscaler」示範。
+3. 不選取媒體，直接返回。","「AI Video Upscaler」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-152,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Text To Video。
+2. 觀看「Try It Now」上方的「Text to Video」示範。
+3. 不選取媒體，直接返回。","「Text to Video」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-153,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Auto Captions。
+2. 觀看「Try It Now」上方的「Auto Captions」示範。
+3. 不選取媒體，直接返回。","「Auto Captions」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-104,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Auto Edit。
+2. 觀看「Try It Now」上方的「Auto Edit」示範。
+3. 不選取媒體，直接返回。","「Auto Edit」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-154,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Replace BG。
+2. 觀看「Try It Now」上方的「AI Smart Cutout」示範。
+3. 不選取媒體，直接返回。","「AI Smart Cutout」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-155,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Fix Shake。
+2. 觀看「Try It Now」上方的「Fix Shake」示範。
+3. 不選取媒體，直接返回。","「Fix Shake」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-156,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+匯入媒體前可切換示範風格。","1. 開啟 Home › AI Anime Video。
+2. 在點選「Try It Now」前，從「Vivid」切換至「Subtle」，再切回原風格。","「AI Anime Video」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+切換風格時，標籤留在主預覽上。
+標籤不遮住風格選項。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 46:12662,未變更,
+TC-105,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Adjust Speed。
+2. 觀看「Try It Now」上方的「Speed Change」示範。
+3. 不選取媒體，直接返回。","「Speed Change」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-106,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Facial Mosaic。
+2. 觀看「Try It Now」上方的「Facial Mosaic」示範。
+3. 不選取媒體，直接返回。","「Facial Mosaic」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-107,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Voice Changer。
+2. 觀看「Try It Now」上方的「AI Voice Changer」示範。
+3. 不選取媒體，直接返回。","「AI Voice Changer」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-159,首頁捷徑示範頁,"Home › AI-Powered Creation 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › AI-Powered Creation › Describe & Edit。
+2. 觀看「Try It Now」上方的「Video Edit by Chat」示範。
+3. 不選取媒體，直接返回。","「Video Edit by Chat」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-169,首頁捷徑示範頁,"Home 第一頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Video Object Removal。
+2. 觀看「Try it now」上方的「Video Object Removal」示範。
+3. 不選取媒體，直接返回。","「Video Object Removal」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認會出現此示範頁。 · Figma 87:7364,未變更,
+TC-170,首頁捷徑示範頁,"Home 第二頁 有此捷徑。
+「Don't show again」維持未勾選。","1. 開啟 Home › Video Quick Actions。
+2. 觀看「Try it now」上方的「Video Quick Actions」示範。
+3. 不選取媒體，直接返回。","「Video Quick Actions」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認會出現此示範頁。 · Figma 87:7364,未變更,
+TC-164,問號教學影片,先清除 App 資料，讓 Reel Creator 回到從未開啟過的狀態。,"1. 第一次開啟 Home › Reel Creator。
+2. 關閉前，查看「What is Reel Creator?」。","不必點問號，就會自動出現「What is Reel Creator?」。
+預覽左上角只有一個 24 × 16 的「AI」標籤，距預覽上緣和左緣各 8。
+同張圖不重複加標籤，也不顯示「AI-generated content」。",P1,"R-001, R-004, R-006, R-009, R-019",從問號開啟的情況見 TC-083 和 TC-157。 · Figma 44:5109,未變更,
+TC-083,問號教學影片,AI Magic 可見 Reel Creator 捷徑。,"1. 開啟 AI Magic › Reel Creator。
+2. 點選上方的問號。
+3. 觀看「What is Reel Creator?」。
+4. 關閉教學。","「What is Reel Creator?」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+關閉教學後，示範標籤隨之消失並回到原本的範本清單。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-088,問號教學影片,AI Magic 可見 AI Storytelling 捷徑。,"1. 開啟 AI Magic › AI Storytelling。
+2. 點選上方的問號。
+3. 觀看「How to use AI Storytelling?」。
+4. 關閉教學。","「How to use AI Storytelling?」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+關閉教學後，示範標籤隨之消失並回到原本的情境輪播頁。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-157,問號教學影片,Home 第一頁 可見 Reel Creator 捷徑。,"1. 開啟 Home › Reel Creator。
+2. 點選上方的問號。
+3. 觀看「What is Reel Creator?」。
+4. 關閉教學。","「What is Reel Creator?」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+關閉教學後，示範標籤隨之消失並回到原本的範本清單。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-158,問號教學影片,Home 第一頁 可見 AI Storytelling 捷徑。,"1. 開啟 Home › AI Storytelling。
+2. 點選上方的問號。
+3. 觀看「How to use AI Storytelling?」。
+4. 關閉教學。","「How to use AI Storytelling?」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+關閉教學後，示範標籤隨之消失並回到原本的情境輪播頁。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-171,Timeline 示範頁,"已在編輯器開啟專案，時間軸上未選取任何項目。
+「Don't show again」維持未勾選。","1. 從編輯器工具列開啟 AI Magic › Talking Avatar。
+2. 觀看「Try it now」上方的「Talking Avatar」示範。
+3. 不選取媒體，直接返回編輯器。","「Talking Avatar」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認會出現此示範頁。 · Figma 87:7364,未變更,
+TC-172,Timeline 示範頁,"已在編輯器開啟專案，時間軸上未選取任何項目。
+「Don't show again」維持未勾選。","1. 從編輯器工具列開啟 AI Magic › Image to Video。
+2. 觀看「Try it now」上方的「Image to Video」示範。
+3. 不選取媒體，直接返回編輯器。","「Image to Video」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認會出現此示範頁。 · Figma 87:7364,未變更,
+TC-173,Timeline 示範頁,"已在編輯器開啟專案，時間軸上未選取任何項目。
+「Don't show again」維持未勾選。","1. 從編輯器工具列開啟 AI Magic › AI Art。
+2. 觀看「Try it now」上方的「AI Art」示範。
+3. 不選取媒體，直接返回編輯器。","「AI Art」主預覽在播放期間持續顯示一個 24 × 16 的「AI」標籤。
+標籤距左上角兩邊各 8。
+受遮擋時依序改用左下角、右上角。
+同一預覽不另加「AI-generated content」文字。
+標籤不遮擋控制項，返回後不殘留。",P1,"R-001, R-004, R-006, R-007, R-009, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認會出現此示範頁。 · Figma 87:7364,未變更,
+TC-077,直接進入工具,"先登入 App。
+未登入時，Text to Image 會要求登入。","1. 進入 AI Magic › Text to Image。
+2. 檢查「Model」上是否殘留示範標籤。
+3. 不生成或匯出，直接返回。","進入工具前沒有示範頁。
+「Model」上不殘留示範標籤。",P2,"R-004, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-089,直接進入工具,沿用 iOS 目前的使用狀態，確認捷徑可見。,"1. 進入 Home 第二頁 › Photo Enhance。
+2. 檢查「Add Media」上是否殘留示範標籤。
+3. 不生成或匯出，直接返回。","「Add Media」上不殘留示範標籤。
+若先出現示範頁，大型預覽應有一個 24 × 16 的「AI」標籤，不重複標示。
+離頁後標籤隨之消失。",P2,"R-004, R-006, R-019, R-021",暫用路徑。請先在 iPhone 核對入口名稱及實際畫面，再檢查標籤。 · Figma 87:7364,未變更,
+TC-160,直接進入工具,"Home › AI-Powered Creation 顯示「Create with Veo3.1」圖卡。
+將圖卡往左滑即可找到。","1. 開啟 Home › AI-Powered Creation › Create with Veo3.1。
+2. 檢查「Add Media」上是否殘留示範標籤。
+3. 不選取媒體，直接返回。","直接開啟「Add Media」，之前沒有示範頁。
+「Add Media」上不殘留示範標籤。",P2,"R-004, R-019, R-021",已在 iPhone 16.9.0 (190090) 確認。從 Image to Video 捷徑進入則有示範頁，見 TC-149。 · Figma 87:7364,未變更,
+TC-007,首頁,首頁主視覺是下方帶文案的 AI 橫幅。,查看首頁捷徑上方的橫幅。,"「AI」標籤只出現在左下角，距圖片左緣 12。
+標籤底部距下方文案上緣 12。",P1,"R-004, R-006, R-013, R-014",Figma 44:7372,未變更,
+TC-008,首頁,首頁主視覺是下方帶文案的 AI 橫幅。,往下捲動至「What’s Trending」。,列表不顯示「AI-generated content」，縮圖也不加 AI 標籤。,P1,R-014,Figma 44:7372,未變更,
+TC-009,首頁,首頁主視覺是下方帶文案的 AI 橫幅。,往下捲動至「More Drama Creator」。,列表不顯示「AI-generated content」，縮圖也不加 AI 標籤。,P1,R-014,Figma 44:7372,未變更,
+TC-010,首頁,首頁主視覺是下方帶文案的 AI 橫幅。,往下捲動至首頁其餘列表。,列表不顯示「AI-generated content」，縮圖也不加 AI 標籤。,P1,R-014,Figma 44:7372,未變更,
+TC-011,首頁,首頁主視覺是下方帶文案的 AI 橫幅。,"1. 往下捲動至橫幅離開畫面。
+2. 回到首頁頂端。","主視覺左下角只顯示一個標籤。
+重新載入的列表項目上沒有多餘標籤。",P2,"R-013, R-014",Figma 44:7372,未變更,
+TC-012,文字轉影片與文字轉圖片,Text to Video 的 Inspirations 區有 AI 範例。,從 AI Magic 開啟 Text to Video，查看「Inspirations」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-005",Figma 38:12609,未變更,
+TC-013,文字轉影片與文字轉圖片,Text to Video 的 Inspirations 區有 AI 範例。,捲動 Text to Video 的範例，查看後續項目。,"後續項目沿用同一區的標註文字。
+每張縮圖都不另加標籤。",P2,R-003,Figma 38:12609,未變更,
+TC-014,文字轉影片與文字轉圖片,Text to Image 的 Inspirations 區有 AI 範例。,從 AI Magic 開啟 Text to Image，查看「Inspirations」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-005",Figma 38:12609,未變更,
+TC-015,文字轉影片與文字轉圖片,Text to Image 的 Inspirations 區有 AI 範例。,捲動 Text to Image 的範例，查看後續項目。,"後續項目沿用同一區的標註文字。
+每張縮圖都不另加標籤。",P2,R-003,Figma 38:12609,未變更,
+TC-016,聊天編輯影片,Video Edit by Chat 支援選取自有影片，同畫面有附標題的Try with inspirations區。,"1. 在 Video Edit by Chat 選取自己的影片作為來源。
+2. 比對未套用效果的原始預覽和下方的Try with inspirations區。","使用者的原始影片不顯示「AI」標籤或標註文字。
+產品提供的Try with inspirations區仍在標題正下方間隔 2 的位置顯示一次「AI-generated content」。
+各縮圖不重複加上 AI 標籤。",P1,"R-002, R-003, R-005",使用者釐清的標註原則 REQ-006 · Figma 87:7364 · Figma 38:13693,未變更,
+TC-017,聊天編輯影片,已開啟 Video Edit by Chat，備有使用者自有影片。,查看提示詞下方的「Try with inspirations」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",Figma 38:13693,未變更,
+TC-018,聊天編輯影片,已開啟 Video Edit by Chat，備有使用者自有影片。,比對「More」、區塊標題和標註文字的位置。,「More」與「AI-generated content」標註文字同一行，位於標題列下方。,P2,R-015,PM 裁定 KC #aae05d9bdb0a。 · Figma 38:13693,修改,REQ-027 · PM 已回覆 Q-3：所有區塊的按鈕都放在標註文字那一行。
+TC-019,聊天編輯影片,已開啟 Video Edit by Chat，備有使用者自有影片。,點選「Try with inspirations」右側的「More」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",檢查展開的靈感面板。 · Figma 38:13693,未變更,
+TC-020,聊天編輯影片,已在匯入影片的畫面上開啟靈感面板。,點選 X 關閉面板。,"靈感橫列只有一行標註。
+匯入的影片仍沒有標籤。",P2,"R-002, R-003",Figma 38:13693,未變更,
+TC-021,AI 風格,編輯器已選取一段使用者原始影片。,開啟所選片段的「AI Style」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",Figma 44:7090,未變更,
+TC-022,AI 風格,編輯器已選取一段使用者原始影片。,"1. 開啟 AI Style。
+2. 從 Trending 切換至 AI Anime。","標註文字留在「AI Style」下方、分頁上方。
+切換分頁後，下方沒有多出第二行標註。",P2,"R-003, R-005",Figma 44:7090,未變更,
+TC-023,AI 風格,AI Style 支援選取自有影片，同畫面有附標題的內建風格區。,"1. 在 AI Style 選取自己的影片作為來源。
+2. 比對未套用效果的原始預覽和下方的內建風格區。","使用者的原始影片不顯示「AI」標籤或標註文字。
+產品提供的內建風格區仍在標題正下方間隔 2 的位置顯示一次「AI-generated content」。
+各縮圖不重複加上 AI 標籤。",P1,"R-002, R-003, R-005",使用者釐清的標註原則 REQ-006 · Figma 87:7364 · Figma 44:7090,未變更,
+TC-024,AI 創作工具,AI Art 的風格範例區上方是 Female 和 Male 分頁，沒有區塊標題。,"1. 查看 AI Art 的分頁、標註文字和所有可見的風格縮圖。
+2. 從 Female 切換到 Male。","兩個分頁都只在分頁列下方顯示一行「AI-generated content」，與縮圖間隔 8。
+縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-016",Figma 49:19759 · Figma 49:19389,未變更,
+TC-025,AI 創作工具,Image to Video › Custom 顯示有標題的範例區。,查看 Image to Video › Custom 的區塊標題及所有可見縮圖。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-005",Figma 49:19759,未變更,
+TC-026,AI 創作工具,Image to Video › Template 顯示有標題的範例區。,查看 Image to Video › Template 的區塊標題及所有可見縮圖。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-005",Figma 49:19759,未變更,
+TC-175,AI 創作工具,Image to Video › Template 顯示有標題的範例區。,比對「View more」、「Select a Template」標題和標註文字的位置。,「View more」與「AI-generated content」標註文字同一行，位於標題列下方。,P2,R-015,PM 裁定 KC #aae05d9bdb0a。 · Figma 49:19759,新增,REQ-028 · PM 的答案也適用此區塊，原本沒有測項檢查按鈕位置。
+TC-165,AI 創作工具,已開啟 Image to Video 範本清單，上方有 All、Female、Male 分頁和分類選項。,"1. 查看分類選項和第一列範本之間的區域。
+2. 從 All 切換到 Female。","兩個分頁都只在分類選項下方顯示一行「AI-generated content」，與內容間隔 8。
+縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-016",請在裝置上確認這個清單的入口。有標題的橫列見 TC-026。 · Figma 49:21230,未變更,
+TC-027,AI 創作工具,Talking Avatar 顯示有標題的範例區。,查看 Talking Avatar 的區塊標題及所有可見縮圖。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-005",Figma 49:19759,未變更,
+TC-028,AI 創作工具,AI Art 支援選取自有照片，Female 和 Male 分頁下方有內建的風格範本。,"1. 在 AI Art 選取自己的照片作為來源。
+2. 比對未套用效果的原始預覽和下方的風格範本區。","使用者的原始照片不顯示「AI」標籤或標註文字。
+內建風格範本區仍在分頁列下方顯示一次「AI-generated content」，與縮圖間隔 8。
+各縮圖不重複加上 AI 標籤。",P2,"R-002, R-003, R-016",使用者釐清的標註原則 REQ-006 · Figma 87:7364 · Figma 49:19759 · Figma 49:19389,未變更,
+TC-029,AI 創作工具,Image to Video › Custom 支援選取自有照片，同畫面有附標題的靈感範例區。,"1. 在 Image to Video › Custom 選取自己的照片作為來源。
+2. 比對未套用效果的原始預覽和下方的靈感範例區。","使用者的原始照片不顯示「AI」標籤或標註文字。
+產品提供的靈感範例區仍在標題正下方間隔 2 的位置顯示一次「AI-generated content」。
+各縮圖不重複加上 AI 標籤。",P2,"R-002, R-003, R-005",使用者釐清的標註原則 REQ-006 · Figma 87:7364 · Figma 49:19759,未變更,
+TC-030,AI 創作工具,Image to Video › Template 支援選取自有照片，同畫面有附標題的影片範本區。,"1. 在 Image to Video › Template 選取自己的照片作為來源。
+2. 比對未套用效果的原始預覽和下方的影片範本區。","使用者的原始照片不顯示「AI」標籤或標註文字。
+產品提供的影片範本區仍在標題正下方間隔 2 的位置顯示一次「AI-generated content」。
+各縮圖不重複加上 AI 標籤。",P2,"R-002, R-003, R-005",使用者釐清的標註原則 REQ-006 · Figma 87:7364 · Figma 49:19759,未變更,
+TC-031,AI 創作工具,Talking Avatar 支援選取自有照片，同畫面有附標題的虛擬人像範本區。,"1. 在 Talking Avatar 選取自己的照片作為來源。
+2. 比對未套用效果的原始預覽和下方的虛擬人像範本區。","使用者的原始照片不顯示「AI」標籤或標註文字。
+產品提供的虛擬人像範本區仍在標題正下方間隔 2 的位置顯示一次「AI-generated content」。
+各縮圖不重複加上 AI 標籤。",P2,"R-002, R-003, R-005",使用者釐清的標註原則 REQ-006 · Figma 87:7364 · Figma 49:19759,未變更,
+TC-032,範本與預覽,Template › For You 上方有分類選項，沒有區塊標題。,開啟 Hot 分類，查看第一列縮圖。,"分類列下方只顯示一次「AI-generated content」，與下方內容間隔 8。
+縮圖沒有 AI 標籤。",P1,"R-003, R-016",Figma 38:12998,未變更,
+TC-033,範本與預覽,Template › For You 上方有分類選項，沒有區塊標題。,從 Hot 切換至 Fantasy。,"分類列下方只顯示一次「AI-generated content」，與下方內容間隔 8。
+縮圖沒有 AI 標籤。",P2,"R-003, R-016",Figma 38:12998,未變更,
+TC-034,範本與預覽,Template › For You 上方有分類選項，沒有區塊標題。,在格狀清單往下捲動後回到第一項。,"分類列下方只顯示一次「AI-generated content」，與下方內容間隔 8。
+縮圖沒有 AI 標籤。",P2,"R-003, R-016",Figma 38:12998,未變更,
+TC-035,範本與預覽,Template › For You 有預覽為正方形、位於導覽列下方的 AI 範本。,開啟該範本，查看正方形預覽。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 12。
+同區不重複顯示標註文字。",P1,"R-004, R-006, R-008",Figma 38:12998 · Figma 2:2070,未變更,
+TC-161,範本與預覽,Template › For You 有預覽為 9:16 滿版的 AI 範本。,開啟該範本，查看延伸到導覽列後方的預覽。,"左上角只有一個 24 × 16 的「AI」標籤，距圖片左緣 12、距導覽列底部 4。
+同區不重複顯示標註文字。",P1,"R-004, R-006, R-012",正方形預覽見 TC-035。 · Figma 31:11451 · Figma 31:11543,未變更,
+TC-036,範本與預覽,已從 For You 開啟範本預覽。,點選 App 內的返回或關閉按鈕，離開預覽。,"分類列下方只顯示一次「AI-generated content」，與下方內容間隔 8。
+縮圖沒有 AI 標籤。",P2,"R-003, R-016",Figma 38:12998,未變更,
+TC-037,範本與預覽,AI Magic 顯示有標題的「AI Creation」區塊。,查看「AI Creation」，以及 AI Magic 其他有標題的 AI 範例區。,"每個區塊的標題下方間隔 2，各顯示一行「AI-generated content」。
+卡片縮圖不重複標註。",P1,"R-003, R-005",Figma 38:12998 · Figma 9:2760,未變更,
+TC-162,範本與預覽,已開啟 Reel Creator 的範本清單。,查看「Cinematic Styles」、「Year-End Recap」和「Cool Transition」三列。,"每列標題下方間隔 2，各顯示一行「AI-generated content」。
+縮圖都沒有 AI 標籤。",P1,"R-001, R-003, R-005",Figma 19:4614,未變更,
+TC-163,範本與預覽,已開啟 Reel Creator 的範本清單。,開啟任一範本，查看導覽列下方的預覽。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 12。
+同區不重複顯示標註文字。",P1,"R-001, R-004, R-006, R-008",圖中的範例是「Doodle-Vibes」。 · Figma 19:4651,未變更,
+TC-038,範本與預覽,範本動態中有 Image to Video 範本。,開啟所選 Image to Video 範本的預覽。,"只顯示一個 24 × 16 的「AI」標籤。
+同一區塊不再顯示標註文字。",P1,"R-004, R-006",此列只檢查範本預覽。首次使用示範另見 Image to Video 的 Demo page 測項。· Figma 38:12998,未變更,
+TC-039,AI 迷你劇,AI Mini Drama 已顯示助理首頁。,查看「Start from a template」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-040,AI 迷你劇,AI Mini Drama 已顯示助理首頁。,比對「More」、區塊標題和標註文字的位置。,「More」與「AI-generated content」標註文字同一行，位於標題列下方。,P2,R-015,PM 裁定 KC #aae05d9bdb0a。 · iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,修改,REQ-027 · PM 已回覆 Q-3：所有區塊的按鈕都放在標註文字那一行。
+TC-041,AI 迷你劇,已從 AI Mini Drama 的 Start from a template 點選 More，並展開範本分類清單。,找到「Office Romance」橫列。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P2,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-042,AI 迷你劇,已從 AI Mini Drama 的 Start from a template 點選 More，並展開範本分類清單。,找到「Fantasy World」橫列。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P2,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-043,AI 迷你劇,已從 AI Mini Drama 的 Start from a template 點選 More，並展開範本分類清單。,找到「Urban Romance」橫列。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P2,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-044,AI 迷你劇,已從 AI Mini Drama 的 Start from a template 點選 More，並展開範本分類清單。,找到「Family & Life」橫列。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P2,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-045,AI 迷你劇,範本清單已顯示 Office Romance。,開啟「Forbidden Office Romance」。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 8。
+同區不重複顯示標註文字。",P1,"R-004, R-006, R-009",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-046,AI 迷你劇,既有對話已顯示 Characters Result 橫列。,查看「Characters Result」下方的人物縮圖。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-047,AI 迷你劇,既有迷你劇有可編輯的角色。,從角色卡開啟「Choose Character」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-048,AI 迷你劇,Choose Character 已開啟 AI 角色格狀清單。,切換至另一位角色。,"只有頁面標題下方顯示一行標註。
+勾選圖示和篩選按鈕都沒有被標籤遮住。",P2,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-049,AI 迷你劇,角色庫中有可放大預覽的 AI 角色。,開啟角色大圖。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 8。
+同區不重複顯示標註文字。",P1,"R-004, R-006, R-009",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-050,AI 迷你劇,既有對話含多個場景的 Storyboard Result。,查看「Storyboard Result」下方的場景清單。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-051,AI 迷你劇,既有對話含多個場景的 Storyboard Result。,比對「View more」、「Storyboard Result」標題和標註文字的位置。,「View more」與「AI-generated content」標註文字同一行，位於標題列下方。,P2,R-015,PM 裁定 KC #aae05d9bdb0a：Figma 畫在標題和標註文字之間，之後會修正。 · iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,修改,REQ-027 · PM 已回覆 Q-3：所有區塊的按鈕都放在標註文字那一行。
+TC-052,AI 迷你劇,既有對話含多個場景的 Storyboard Result。,開啟含兩張分鏡的 Scene 1。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-053,AI 迷你劇,Scene 1 可使用下一幕箭頭。,點右箭頭查看 Scene 2。,"Scene 2 下方只顯示一次標註。
+兩張分鏡都不另加標籤。",P2,"R-003, R-005",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-054,AI 迷你劇,既有對話中有已完成的迷你劇影片。,播放導覽列下方左右貼齊螢幕的影片預覽。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 12。
+同區不重複顯示標註文字。",P1,"R-004, R-006, R-008",iOS 16.9.5 尚不支援 AI Mini Drama，該版本不適用。 · Figma 76:12097,未變更,
+TC-055,我的頁面與 VIP,非美區 VIP 帳號有 Your VIP Features 清單。,開啟 Mine，找到「Your VIP Features」。,"標題正下方間隔 2，只顯示一行「AI-generated content」。
+各縮圖都沒有 AI 標籤。",P1,"R-003, R-005",Figma 46:17519,未變更,
+TC-056,我的頁面與 VIP,美區 VIP 帳號有含 AI 圖片的 VIP 卡。,開啟 Mine，查看左側有文案的 VIP 圖片。,"右上角只顯示一個 24 × 16 的「AI」標籤，距圖卡上緣和右緣各 8，避開 VIP 標題與點數餘額。
+下方權益圖示沒有重複標籤。",P1,"R-004, R-006, R-007, R-009",Figma 46:17519 · Figma 11:3936,未變更,
+TC-057,訂閱方案,iOS 的 PowerDirector Pro 主圖延伸至狀態列後方。,開啟訂閱方案頁，查看頂端圖片。,"24 × 16 的「AI」標籤距圖片左緣 12、距導覽區底部 4。
+標籤不遮住上方控制項。",P1,"R-004, R-006, R-012",檢查完畫面即停止，不購買或啟用試用。 · Figma 46:11735,未變更,
+TC-058,訂閱方案,iOS 權益輪播每列至少有三張 AI 圖卡。,將權益輪播滑到下一張圖卡。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 4。
+同區不重複顯示標註文字。",P1,"R-004, R-006, R-011",此為條件式範例，請先確認 iOS 版本是否提供此版面或活動。 · Figma 46:11735,未變更,
+TC-059,點數方案,免費帳號可看到左右留白的 Join the Pro+ 推廣卡,開啟 My Credits，查看推廣圖片。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 8。
+同區不重複顯示標註文字。",P1,"R-004, R-006, R-009",檢查完畫面即停止，不購買或啟用試用。 · Figma 46:15960,未變更,
+TC-060,點數方案,免費點數頁顯示 Subscribe Now。,開啟 iOS 點數訂閱方案頁，不啟用試用。,"拼貼圖左上角只有一個 24 × 16 的「AI」標籤，距拼貼圖左緣 12、距導覽列底部 4。
+關閉按鈕和方案內容清楚可見。",P1,"R-004, R-006, R-012",此為條件式範例，請先確認 iOS 版本是否提供此版面或活動。 · Figma 46:15960 · Figma 11:4928,未變更,
+TC-061,點數方案,My Credits 顯示 Buy More 入口。,從 Buy More 開啟點數包選單。,"頁首圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片左緣 12、距導覽列底部 4。
+餘額、點數包價格和購買按鈕都沒有 AI 標籤。",P1,"R-004, R-006, R-012",此為條件式範例，請先確認 iOS 版本是否提供此版面或活動。 · Figma 46:15960 · Figma 11:5129,未變更,
+TC-062,版面邊界與避讓,測試方案頁每列有兩張並排的獨立 AI 宣傳卡，各卡左上角無遮擋。,從該卡片的圖片邊緣量測 AI 標籤。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 6。
+同區不重複顯示標註文字。",P2,"R-004, R-006, R-010",先將截圖等比例換算至設計框寬度，再用 Figma 版面單位量測。 · Figma 87:7364,未變更,
+TC-063,版面邊界與避讓,測試方案頁每列有剛好三張獨立 AI 宣傳卡，各卡左上角無遮擋。,從該卡片的圖片邊緣量測 AI 標籤。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 4。
+同區不重複顯示標註文字。",P2,"R-004, R-006, R-011",先將截圖等比例換算至設計框寬度，再用 Figma 版面單位量測。 · Figma 87:7364,未變更,
+TC-064,版面邊界與避讓,測試方案頁每列有四張可橫滑的獨立 AI 宣傳卡，各卡左上角無遮擋。,從該卡片的圖片邊緣量測 AI 標籤。,"圖片左上角只有一個 24 × 16 的「AI」標籤，距圖片上緣和左緣各 4。
+同區不重複顯示標註文字。",P2,"R-004, R-006, R-011",先將截圖等比例換算至設計框寬度，再用 Figma 版面單位量測。 · Figma 87:7364,未變更,
+TC-065,版面邊界與避讓,AI 單張預覽的三個候選角落都沒有遮擋。,開啟預覽，比對三個候選角落。,"只在左上角顯示一個 24 × 16 的 AI 標籤。
+標籤未遮住文字或控制項。",P2,"R-004, R-006, R-007",Figma 87:7364,未變更,
+TC-066,版面邊界與避讓,AI 單張預覽的素材文字只擋住左上角。,開啟預覽，比對三個候選角落。,"只在左下角顯示一個 24 × 16 的 AI 標籤。
+標籤未遮住文字或控制項。",P2,"R-004, R-006, R-007",Figma 87:7364,未變更,
+TC-067,版面邊界與避讓,AI 單張預覽的控制項只擋住左上角。,開啟預覽，比對三個候選角落。,"只在左下角顯示一個 24 × 16 的 AI 標籤。
+標籤未遮住文字或控制項。",P2,"R-004, R-006, R-007",Figma 87:7364,未變更,
+TC-068,版面邊界與避讓,AI 單張預覽的左上角有文字且左下角有控制項。,開啟預覽，比對三個候選角落。,"只在右上角顯示一個 24 × 16 的 AI 標籤。
+標籤未遮住文字或控制項。",P2,"R-004, R-006, R-007",Figma 87:7364,未變更,
+TC-069,版面邊界與避讓,AI 單張預覽的左上角有控制項且左下角有文字。,開啟預覽，比對三個候選角落。,"只在右上角顯示一個 24 × 16 的 AI 標籤。
+標籤未遮住文字或控制項。",P2,"R-004, R-006, R-007",Figma 87:7364,未變更,
+TC-070,版面邊界與避讓,Video Edit by Chat 的 Try with inspirations 已載入多個靈感範例。,將 Video Edit by Chat › Try with inspirations 的標註文字與 Figma 字體及顏色樣式比對。,"文案完整顯示「AI-generated content」。
+文字樣式為 Label/Large_01_R。
+顏色為 Text/Secondary_2。",P2,R-017,先將截圖等比例換算至設計框寬度，再用 Figma 版面單位量測。 · Figma 87:7364,未變更,
+TC-071,版面邊界與避讓,Template › For You › Hot 已載入內容。,將 Template › For You › Hot 的標註文字與 Figma 字體及顏色樣式比對。,"文案完整顯示「AI-generated content」。
+文字樣式為 Label/Large_01_R。
+顏色為 Text/Secondary_2。",P2,R-017,先將截圖等比例換算至設計框寬度，再用 Figma 版面單位量測。 · Figma 87:7364,未變更,

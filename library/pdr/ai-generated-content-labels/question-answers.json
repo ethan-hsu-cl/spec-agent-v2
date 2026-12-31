@@ -1,0 +1,20 @@
+{
+  "ios:Q-3": {
+    "question": "(iOS and Android) The text rule puts 「More / View more」 on the same row as the section title, but Figma draws it beside the 「AI-generated content」 line in Video Edit by Chat (「Try with inspirations」, also the example on the rules page), Image to Video (「Select a Template」) and AI Mini Drama (「Start from a template」), and between the title and that line in AI Mini Drama (「Storyboard Result」). Which position is correct, and does it apply to every section or is 「Storyboard Result」 an exception? Figma: https://www.figma.com/design/7UkHNI0vefNhNLuwyGhy0G/AI-Generated-Content-Labels?node-id=0-1",
+    "answer": "On the same row as 「AI-generated content」, in every section. The written rule is corrected to match Figma. AI Mini Drama 「Storyboard Result」 is not an exception and is to be made consistent. iOS and Android are both accepted against this rule. (Translated from the Chinese answer.)",
+    "by": "PM (KC #aae05d9bdb0a)",
+    "at": "2026-12-31T03:52:50.205Z",
+    "platform": "ios",
+    "status": "done",
+    "resolution": "REQ-027 and REQ-028, draft 20261231-122113, approved as v4 on 2026-12-31: R-015 changed, Q-3 answered; TC-018, TC-040 and TC-051 modified, TC-175 new."
+  },
+  "android:Q-3": {
+    "question": "(iOS and Android) The text rule puts 「More / View more」 on the same row as the section title, but Figma draws it beside the 「AI-generated content」 line in Video Edit by Chat (「Try with inspirations」, also the example on the rules page), Image to Video (「Select a Template」) and AI Mini Drama (「Start from a template」), and between the title and that line in AI Mini Drama (「Storyboard Result」). Which position is correct, and does it apply to every section or is 「Storyboard Result」 an exception? Figma: https://www.figma.com/design/7UkHNI0vefNhNLuwyGhy0G/AI-Generated-Content-Labels?node-id=0-1",
+    "answer": "On the same row as 「AI-generated content」, in every section. The written rule is corrected to match Figma. AI Mini Drama 「Storyboard Result」 is not an exception and is to be made consistent. iOS and Android are both accepted against this rule. (Translated from the Chinese answer.)",
+    "by": "PM (KC #aae05d9bdb0a)",
+    "at": "2026-12-31T03:52:50.205Z",
+    "platform": "android",
+    "status": "done",
+    "resolution": "REQ-027 and REQ-028, draft 20261231-122113, approved as v4 on 2026-12-31: R-015 changed, Q-3 answered; TC-018, TC-040 and TC-051 modified, TC-175 new."
+  }
+}
