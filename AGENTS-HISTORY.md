@@ -1037,3 +1037,19 @@ belongs to no skill.
   name it and the P1 additions the notes asked for listed in it. No script, table column or Dashboard figure
   applies the score, and the standing priority rule (`spec-agent-v2/references/formats.md` › Priority) is unchanged
   until the user decides.
+- **A coming release with no version yet is 「TBD」 (user, 2026-12-31).** The user gave the PDR Mac Kanban tab and
+  wrote: 「pdr mac 有一個沒有版號的 但是gm date : 01/08/27 在dashboard 會沒有顯示. title用"TBD" 之後PM 版號確定 可以刷新」 (one
+  release has no version number but a GM date of 01/08/27 and does not show on the Dashboard; use 「TBD」 as its
+  title, and refresh once the PM has settled the version). The row: FCS 01/11/27, GM 01/08/27, OS Mac, an empty
+  version cell, one item under it. It was left out by the rule of 2026-12-29 (a dated row with no version number
+  is left out, the agent's own call then). Built as asked: the reader keeps it as `TBD` with its items, and the
+  next read lists it under its number once the sheet has one. The agent's own choices, for the user to correct:
+  **only a coming release** (its day today or later), since the sheets hold many past dated rows with no version
+  (29 on the PowerDirector desktop tabs, over 50 on MyEdit Web) that would each become a 「TBD」; so a TBD release
+  whose day passes with no version leaves the pages again; **only an empty cell (or one saying 「TBD」)**: 「Dec.」,
+  「-」 and 「v3.9.x」 are content and server-side updates that never get a number and stay left out; **only a row
+  that names its OS**: in a tab with no OS column (MyEdit Web, MyEdit Biz, Promeo) a dated row with no version is
+  a drop between two monthly versions; **a second TBD release of one platform** is `TBD (yyyy-mm-dd)`; **Crashes &
+  known bugs and CS issues pass it over**, because their figures are read from eCL by version number (PowerDirector
+  Mac's 「current version」 there stays 25.1); **the To do facts count it** as the next GM like any release
+  (`scripts/PAGES.md` › *The other products' Kanbans*).

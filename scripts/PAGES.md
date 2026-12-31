@@ -709,7 +709,17 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   server-side model and content updates, which name no OS either; 「Aug.」, 「Dec.」 on PDR Mac; MyEdit's drops
   between two monthly versions and 「v5.5.x」); nothing is guessed for them, and they never join the release above.
   No page shows them: `roadmap.ts … fetch` names the ones dated today or later (「left out, no version number on
-  the sheet」). A version listed twice is one release with the later day (Promeo
+  the sheet」). **A coming release with no version yet is 「TBD」 (user, 2026-12-31:** PowerDirector Mac's release of
+  2027-01-08 was on no page**).** A release row that names its OS, is dated today or later and has an empty version
+  cell (or one that says 「TBD」) is kept under the name `TBD`, with the items under it; a second one on the same
+  platform is `TBD (yyyy-mm-dd)` by its day. It is listed like any release: it can be the next GM on Agentic runs
+  and in the To do facts, placed by its date, and a table may be linked to it (`release.json` › `version: "TBD"`).
+  Once the PM writes the version, the next read lists the release under that number, drops the TBD entry and moves
+  the tables linked to it. Left out as before: one whose day has passed, one whose cell holds other words (「Dec.」,
+  「-」, 「v3.9.x」: an update that never gets a number), and every such row of a tab with no OS column (MyEdit's
+  drops). Crashes & known bugs and CS issues pass a TBD release over (`nextRelease`, `roadmapOf`): no eBug, crash
+  reading or report can name a release with no number, so their 「current」 and 「Next GM」 stay the next numbered
+  one. A version listed twice is one release with the later day (Promeo
   「8.29」 on two days). **FCS where there is no GM date:** a release whose sheet gives no GM day takes its FCS day,
   `releases.json` marks it `gm_from: "fcs"`, and the page labels that date 「FCS」 instead of 「GM」 (every Promeo
   release: its tab has FCS dates only; a desktop patch whose GM cell is 「-」). The To do cards still say 「GM」: no

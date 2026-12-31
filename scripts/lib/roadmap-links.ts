@@ -15,7 +15,7 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { LIBRARY, PLATFORMS, draftsDir, listFeatures, tableDir } from './library.ts';
-import { findItem, likeness, roadmapConfig, sourceLabel, sourceOf, wordsOf, type Release } from './roadmap.ts';
+import { findItem, isTbd, likeness, roadmapConfig, sourceLabel, sourceOf, wordsOf, type Release } from './roadmap.ts';
 import { planned, testedVersion } from './boards.ts';
 
 export type LinkProblem = {
@@ -142,8 +142,9 @@ export function linkProblems(product: string, only?: { feature: string; platform
       if (versions.length > 1) out.push({ ...at, kind: 'split', level: 'warning', text: `its items sit in ${versions.join(' and ')}; the Dashboard lists it under ${versions.at(-1)}, so ${versions.slice(0, -1).join(', ')} shows its item without this table` });
       else if (versions.length === 1 && versions[0] !== link.version) out.push({ ...at, kind: 'version-moved', level: 'warning', text: `listed under ${link.version} but the roadmap now has its items in ${versions[0]} (the next roadmap read moves it)` });
       // a build for an earlier version than the link: the table is tested for that version, and the Dashboard should say so
+      // (a release with no version yet, TBD, cannot be told from a build's number: nothing is said)
       const tested = testedVersion(feature, platform);
-      if (tested && verKey(tested) < verKey(link.version) && mine.some(r => r.version === tested && r.gm >= new Date().toISOString().slice(0, 10)))
+      if (tested && !isTbd(link.version) && verKey(tested) < verKey(link.version) && mine.some(r => r.version === tested && r.gm >= new Date().toISOString().slice(0, 10)))
         out.push({ ...at, kind: 'tested-earlier', level: 'error', text: `tested on ${tested}, which is still before its GM, but listed under ${link.version}: link the ${tested} roadmap item that this build carries` });
     }
   }

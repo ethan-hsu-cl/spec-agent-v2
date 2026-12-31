@@ -349,3 +349,71 @@ test('the dated rows left out for want of a version number are named', async () 
   const r = await readSources([{ ...tab('desk'), platforms: ['pc'] }], async () => desktop.replace('12/11/26,12/11/26,,PC,-', '12/11/36,12/11/36,,PC,Dec.'));
   assert.deepEqual(r.left, [{ platform: 'pc', day: '2036-12-11', text: 'Dec.', tab: 'desk' }]);
 });
+
+// A coming release with no version yet is 「TBD」 (user, 2026-12-31: PowerDirector Mac's release of 2027-01-08, a row
+// with a GM date, its OS and an empty version cell, was on no page).
+import { isTbd, releaseName } from '../lib/roadmap.ts';
+import { nextRelease } from '../lib/known-bugs.ts';
+import { roadmapOf } from '../lib/quality.ts';
+import { planned } from '../lib/boards.ts';
+const tbd = [
+  'FCS Date,GM Date,Alpha Date,OS,Version,Pri.,Category,Description',
+  '11/20/35,11/18/35,,Mac,,,,',                    // no version and its day has passed: left out
+  ',,,,,2,Feature,Past item',
+  '12/30/35,12/29/35,,Mac,Dec.,,,',                // words in the cell: a content update, left out
+  ',,,,,2,Content,Sticker pack',
+  '01/11/36,01/08/36,01/04/36,Mac,,,,',            // no version yet: TBD
+  ',,,,,2,Feature,Store review item',
+  '01/27/36,01/25/36,12/28/35,Mac,Jan. (30.1),,,',
+  ',,,,,0,UI,Numbered item',
+  '03/01/36,02/26/36,,Mac,TBD,,,',                 // the cell says TBD: a second one, told apart by its day
+  ',,,,,2,Feature,Later item',
+].join('\n');
+
+test('a coming release that names its OS and has no version yet is TBD, with its items', () => {
+  const line = (r: { platform: string; version: string; gm: string }) => `${r.platform} ${r.version} ${r.gm}`;
+  // without a day to count from, nothing changes: every such row is left out
+  assert.deepEqual(parseRoadmap(tbd).map(line), ['mac 30.1.0 2036-01-25']);
+  const left: any[] = [], rels = parseRoadmap(tbd, [], { left, tbdFrom: '2035-12-31' });
+  assert.deepEqual(rels.map(line), ['mac TBD 2036-01-08', 'mac 30.1.0 2036-01-25', 'mac TBD (2036-02-26) 2036-02-26']);
+  assert.deepEqual(titles(of(rels, 'mac', 'TBD')), ['Store review item']);
+  assert.deepEqual(titles(of(rels, 'mac', 'TBD (2036-02-26)')), ['Later item']);
+  assert.deepEqual(titles(of(rels, 'mac', '30.1.0')), ['Numbered item']);
+  assert.deepEqual(left, [{ platform: 'mac', day: '2035-11-18', text: '' }, { platform: 'mac', day: '2035-12-29', text: 'Dec.' }]);
+  // the day itself still counts; the day after, the release is left out like any other with no version
+  assert.equal(parseRoadmap(tbd, [], { tbdFrom: '2036-01-08' }).filter(r => isTbd(r.version)).length, 2);
+  assert.deepEqual(parseRoadmap(tbd, [], { tbdFrom: '2036-01-09' }).map(line), ['mac 30.1.0 2036-01-25', 'mac TBD 2036-02-26']);
+  // a tab with no OS column: a dated row with no version is a drop between two versions there, never a TBD release
+  const noOs = tbd.split('\n').map(l => { const c = l.split(','); c.splice(3, 1); return c.join(','); }).join('\n');
+  assert.deepEqual(parseRoadmap(noOs, [], { platforms: ['pc', 'mac'], tbdFrom: '2035-12-31' }).map(line), ['mac 30.1.0 2036-01-25', 'pc 30.1.0 2036-01-25']);
+  assert.deepEqual(['TBD', 'TBD (2036-02-26)', ' tbd', 'TBD 2', '17.2'].map(releaseName), ['TBD', 'TBD (2036-02-26)', '', '', '17.2.0']);
+});
+
+test('a TBD release is stored, holds a table, and gives way to its version once the sheet has one', async () => {
+  rmSync(ZZ, { recursive: true, force: true }); mkdirSync(join(ZZ, 'zzfeature'), { recursive: true });
+  writeFileSync(join(ZZ, 'product.json'), JSON.stringify({ name: 'Roadmap test', roadmap: tab('desk', ['mac']) }));
+  const link = join(ZZ, 'zzfeature', 'release.json'), linked = () => JSON.parse(readFileSync(link, 'utf8')).mac;
+  writeFileSync(link, JSON.stringify({ mac: { version: 'TBD', items: ['Store review item'] } }));
+  const stored = () => JSON.parse(readFileSync(join(ZZ, 'releases.json'), 'utf8')).releases as any[];
+  // read today: the first row's day is put in the past for real
+  const sheet = tbd.replace('11/20/35,11/18/35', '11/20/25,11/18/25');
+  const first = await updateRoadmap('zzroadmap', { read: async () => sheet });
+  assert.deepEqual(stored().map(r => `${r.version} ${r.gm}`), ['TBD 2036-01-08', '30.1.0 2036-01-25', 'TBD (2036-02-26) 2036-02-26']);
+  assert.deepEqual(stored()[0].items, [{ priority: '2', category: 'Feature', title: 'Store review item' }]);
+  // still left out and said so: the coming row whose cell holds words; the TBD rows are no longer in that list
+  assert.deepEqual(first.left, [{ platform: 'mac', day: '2035-12-29', text: 'Dec.', tab: 'desk' }]);
+  assert.deepEqual(first.features, []);   // the table already sits under TBD: nothing to move, nothing rewritten
+  assert.deepEqual(planned('zzroadmap/zzfeature', 'mac'), { version: 'TBD', items: ['Store review item'] });
+  // no eBug, crash reading or report can name a release with no number: those readers pass it over
+  assert.deepEqual(nextRelease('zzroadmap', 'mac', '2036-01-01'), { version: '30.1.0', gm: '2036-01-25' });
+  assert.deepEqual(roadmapOf('zzroadmap', 'mac').map(r => r.version), ['30.1.0']);
+  // the same sheet again changes nothing
+  assert.equal((await updateRoadmap('zzroadmap', { read: async () => sheet })).changed, false);
+  // the PM writes the version: the release is listed under its number, the TBD entry goes, the table follows its item
+  const second = await updateRoadmap('zzroadmap', { read: async () => sheet.replace('01/04/36,Mac,,,,', '01/04/36,Mac,30.0.12,,,') });
+  assert.deepEqual(stored().map(r => `${r.version} ${r.gm}`), ['30.0.12 2036-01-08', '30.1.0 2036-01-25', 'TBD 2036-02-26']);
+  assert.deepEqual(second.removed, ['mac TBD (2036-02-26)']);
+  assert.ok(second.added.some(x => x.startsWith('mac 30.0.12 ')));
+  assert.deepEqual(second.features.map(f => [f.feature, f.from, f.to]), [['zzfeature', 'TBD', '30.0.12']]);
+  assert.equal(linked().version, '30.0.12');
+});

@@ -1,5 +1,5 @@
 {
- "_note": "The GM date of each app version per platform and its roadmap items (priority, category, title as on the sheet), read from the Kanban roadmap by scripts/roadmap.ts (user, 2026-12-02; the pages server re-reads it every few hours). Items are kept for releases whose GM is at most 90 days past, releases up to a year past; a priority the sheet writes 「P1」 is kept as 1. A release marked gm_from \"fcs\" has no GM date on its sheet: gm is its FCS date. sources: the tab each platform is read from (user, 2026-12-29). Do not edit by hand: the next read replaces it.",
+ "_note": "The GM date of each app version per platform and its roadmap items (priority, category, title as on the sheet), read from the Kanban roadmap by scripts/roadmap.ts (user, 2026-12-02; the pages server re-reads it every few hours). Items are kept for releases whose GM is at most 90 days past, releases up to a year past; a priority the sheet writes 「P1」 is kept as 1. A release marked gm_from \"fcs\" has no GM date on its sheet: gm is its FCS date. A release named TBD has a date and no version number on its sheet yet (user, 2026-12-31): the next read lists it under its number once the sheet has one. sources: the tab each platform is read from (user, 2026-12-29). Do not edit by hand: the next read replaces it.",
  "source": "Kanban roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
  "tab": "PDRM Roadmap",
  "sources": [
@@ -378,6 +378,66 @@
     {
      "category": "Content",
      "title": "Video Effect: Highlight (8)"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Large projects save reliably with lower memory use"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Stable audio playback and export for speed-changed clips"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Lower memory use for projects with voice-changer clips"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Reliable import of many clips and smooth browsing of many templates"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Reliable waveform display for favorite Soundstripe music"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Animation opens reliably on very short clips"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Stable behavior when background tasks finish after leaving a screen"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Cutout handles missing or damaged images safely"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Reliable transition removal when AI Storytelling rearranges highlights"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Smooth switching from motion graphics titles to subtitle styles"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Motion Swap closes its progress window safely"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: About page links work safely on devices without a browser"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Favorites stay stable when device storage is unavailable"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Stable Trim Video, audio ducking and AI Storytelling clip reordering"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Broader unit test coverage for timeline, editor and title motion"
     }
    ]
   },
@@ -1510,6 +1570,18 @@
   },
   {
    "platform": "mac",
+   "version": "TBD",
+   "gm": "2027-01-08",
+   "items": [
+    {
+     "priority": "2",
+     "category": "Feature",
+     "title": "[Mac Store] Verify GenAI safety checks for Mac App Store review (prompt & image NSFW/celebrity check, video input, results, report entry)"
+    }
+   ]
+  },
+  {
+   "platform": "mac",
    "version": "25.1.0",
    "gm": "2027-01-25",
    "items": [
@@ -1918,6 +1990,11 @@
      "priority": "2",
      "category": "Cool AI",
      "title": "Subtitle: Custom Vocabulary"
+    },
+    {
+     "priority": "2",
+     "category": "Feature",
+     "title": "Add a [+] button on the preview thumbnail to quickly add items to the timeline"
     },
     {
      "priority": "3",
@@ -2919,6 +2996,11 @@
      "priority": "2",
      "category": "Engine",
      "title": "MGT: Support exporting thumbnails and WebP files with alpha transparency"
+    },
+    {
+     "priority": "2",
+     "category": "Engine",
+     "title": "Upgrade the Auto Cutout engine for images from \"perseg\" to \"SOD v2\""
     },
     {
      "priority": "2",

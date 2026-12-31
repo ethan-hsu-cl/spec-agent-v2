@@ -7,7 +7,15 @@
 // last release's items: PDRM 「Pool」, PhDM 「TBD」). Columns are found by the header row (GM date, OS, Version,
 // Pri./Priority, Category, Description). A release row has a GM date, an OS and a version; the rows under it with a
 // category and a description are its items, until the next release row or a stop label. A row with only a label
-// (「AI mini drama - internal 1」) is skipped. A release without a version yet (a GM date only) is left out.
+// (「AI mini drama - internal 1」) is skipped. A release without a version yet (a GM date only) is left out, but for
+// the one below.
+// A coming release with no version yet is 「TBD」 (user, 2026-12-31: PowerDirector Mac's release of 2027-01-08 was on no
+// page). A release row that names its OS, is dated today or later and has an empty version cell (or one that says
+// 「TBD」) is kept under the name TBD, with the items under it; once the PM writes the version, the next read lists it
+// under that number and the TBD entry goes. The earliest such release of a platform is 「TBD」, a later one
+// 「TBD (yyyy-mm-dd)」 by its day. Still left out: one whose day has passed, one whose cell holds other words
+// (「Dec.」, 「-」, 「v3.9.x」: a content or server-side update that never gets a number), and every such row of a tab
+// with no OS column (MyEdit's drops between two monthly versions).
 // iOS and Android apart (user, 2026-12-03): a row with only an OS (「iOS」, no GM date, no version) starts a block of that
 // OS that is not scheduled yet: its items are left out, never added to the release above it (PDRM put ~30 iOS items
 // under Android 17.2 that way). An item with its own OS (「iOS/Android」, 「Android」) goes only to a release of an OS it
@@ -94,6 +102,12 @@ export const versionOf = (v: string) => {
   const s = clean(v), m = (BY_MONTH.map(re => s.match(re)?.[1]).find(Boolean) ?? s).match(/^v?(\d+)\.(\d+)(?:\.(\d+))?(?:\.(\d+))?$/i);
   return m ? `${m[1]}.${m[2]}.${m[3] ?? '0'}${m[4] ? `.${m[4]}` : ''}` : '';
 };
+/** The name of a coming release whose version the sheet does not give yet (2026-12-31), and of a later one of the
+ *  same platform, told apart by its day. */
+export const TBD = 'TBD';
+export const isTbd = (v: string) => /^TBD(?: \(\d{4}-\d\d-\d\d\))?$/.test(v);
+/** A release's name as the library writes it: a version number as `versionOf` reads it, or a TBD name kept as it is. */
+export const releaseName = (v: string) => isTbd(clean(v)) ? clean(v) : versionOf(v);
 /** A day written m/d/yy, m/d/yyyy or yyyy/m/d, as yyyy-mm-dd; anything else (「-」, 「TBD」, 「2026 Jun (6/11)」) is no day. */
 const dateOf = (d: string) => {
   const s = d.trim(), us = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})$/), iso = us ? null : s.match(/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/);
@@ -107,8 +121,9 @@ const HEADS = { gm: ['gm date', 'gm'], fcs: ['fcs date', 'fcs'], os: ['os'], ver
 export type LeftOut = { platform: string; day: string; text: string };
 /** The releases of one roadmap tab, from its CSV export. `platforms`: the platforms of a tab with no OS column (every
  *  release goes to each of them); a tab with an OS column says the platform itself. `left`: filled with the dated
- *  rows left out for want of a version number. */
-export function parseRoadmap(csv: string, stop: string[] = [], { platforms = [], left }: { platforms?: string[]; left?: LeftOut[] } = {}): Release[] {
+ *  rows left out for want of a version number. `tbdFrom` (a day): a release row dated that day or later that names
+ *  its OS and has an empty version cell is kept as TBD; without it every such row is left out. */
+export function parseRoadmap(csv: string, stop: string[] = [], { platforms = [], left, tbdFrom }: { platforms?: string[]; left?: LeftOut[]; tbdFrom?: string } = {}): Release[] {
   const rows = parseCsv(csv), stops = stop.map(norm).filter(Boolean), starts = stops.filter(s => s.endsWith('*')).map(s => s.slice(0, -1).trim()).filter(Boolean);
   const head = rows.findIndex(r => { const h = r.map(norm); return h.some(c => HEADS.gm.includes(c) || HEADS.fcs.includes(c)) && h.some(c => HEADS.desc.includes(c)); });
   if (head < 0) throw new Error('no header row (GM date … Description) in the roadmap tab');
@@ -117,7 +132,7 @@ export function parseRoadmap(csv: string, stop: string[] = [], { platforms = [],
   const C = { gm: col(HEADS.gm), fcs: col(HEADS.fcs), os: col(HEADS.os), ver: col(HEADS.ver), pri: col(HEADS.pri), cat: col(HEADS.cat), desc: col(HEADS.desc) };
   const fixed = C.os < 0 ? platforms : [];   // no OS column: the tab's own platforms
   if ([C.ver, C.cat, C.desc].some(i => i < 0) || C.os < 0 && !fixed.length) throw new Error(`roadmap header lacks a column: ${JSON.stringify(C)}`);
-  const named = new Set(Object.values(C)), byKey = new Map<string, Release>();
+  const named = new Set(Object.values(C)), byKey = new Map<string, Release>(), pending: Release[] = [];
   // the releases the rows now belong to: one, or one per platform of a tab with no OS column
   let cur: Release[] = [], later: { gm: string; fcs: boolean } | null = null;
   // a stop label is the whole cell, as it always was; one written with a closing * (「這是分隔線*」) may go on after its words
@@ -132,11 +147,17 @@ export function parseRoadmap(csv: string, stop: string[] = [], { platforms = [],
     if (release) {   // a release row (the header row sits mid-sheet on PDRM, so rows above it count too)
       const version = versionOf(at(C.ver));
       later = null;
-      if (!version) { cur = []; for (const p of on) left?.push({ platform: p, day, text: at(C.ver) }); return; }
-      const was = on.map(p => byKey.get(`${p}|${version}`)).filter((x): x is Release => !!x);
-      // a version listed twice (PDRM 16.7.5 on 10/07 and 10/29): the later GM date once items sit under it, the items of both
-      if (was.length === on.length) { cur = was; later = day > was[0].gm ? { gm: day, fcs: !gm } : null; }
-      else cur = on.map(p => { const rel: Release = { platform: p, version, gm: day, ...(gm ? {} : { gm_from: 'fcs' as const }), items: [] }; byKey.set(`${p}|${version}`, rel); return rel; });
+      if (!version) {
+        // no version yet on a coming release that names its OS: kept as TBD, its items under it (named at the end)
+        const cell = at(C.ver);
+        if (!tbdFrom || C.os < 0 || day < tbdFrom || cell && norm(cell) !== 'tbd') { cur = []; for (const p of on) left?.push({ platform: p, day, text: cell }); return; }
+        cur = on.map(p => { const rel: Release = { platform: p, version: TBD, gm: day, ...(gm ? {} : { gm_from: 'fcs' as const }), items: [] }; pending.push(rel); return rel; });
+      } else {
+        const was = on.map(p => byKey.get(`${p}|${version}`)).filter((x): x is Release => !!x);
+        // a version listed twice (PDRM 16.7.5 on 10/07 and 10/29): the later GM date once items sit under it, the items of both
+        if (was.length === on.length) { cur = was; later = day > was[0].gm ? { gm: day, fcs: !gm } : null; }
+        else cur = on.map(p => { const rel: Release = { platform: p, version, gm: day, ...(gm ? {} : { gm_from: 'fcs' as const }), items: [] }; byKey.set(`${p}|${version}`, rel); return rel; });
+      }
       // its own category and description are its first item (the desktop Kanbans): read on below
     } else {
       // an OS with no date and no item (「iOS」): a block of that OS not scheduled yet, apart from the release above
@@ -166,6 +187,15 @@ export function parseRoadmap(csv: string, stop: string[] = [], { platforms = [],
     const item: Item = { ...(pri ? { priority: pri.replace(/^p(?=\d+$)/i, '') } : {}), category: cat, title };
     for (const c of into) if (!c.items.some(x => norm(x.title) === norm(title))) c.items.push({ ...item });
   });
+  // a platform's TBD releases: the earliest is 「TBD」, a later one is told apart by its day (two on one day are one)
+  for (const p of new Set(pending.map(r => r.platform))) {
+    const mine = pending.filter(r => r.platform === p).sort((a, b) => a.gm.localeCompare(b.gm));
+    mine.forEach((r, i) => {
+      const first = mine.find(x => x.gm === r.gm)!;
+      if (first !== r) { for (const it of r.items) if (!first.items.some(x => norm(x.title) === norm(it.title))) first.items.push(it); return; }
+      r.version = i ? `${TBD} (${r.gm})` : TBD; byKey.set(`${p}|${r.version}`, r);
+    });
+  }
   return [...byKey.values()].sort(byRelease);
 }
 
@@ -223,15 +253,16 @@ export type RoadmapResult = { product: string; changed: boolean; releases: numbe
 /** How a source is named in a file's `source` line. */
 export const sourceLabel = (s: Pick<RoadmapSource, 'sheet_id'>) => `Kanban roadmap (Google Sheets ${s.sheet_id})`;
 
-/** Each tab's releases, for its own platforms only: `rels` every release the tabs that could be read give, `got` the
+/** Each tab's releases, for its own platforms only (`day`: today, from which a release with no version yet is kept
+ *  as TBD): `rels` every release the tabs that could be read give, `got` the
  *  platforms they cover, `errors` the tabs that could not be read (their platforms keep what is stored). A tab that
  *  gives no release at all counts as not read, so a sheet that changed its layout never empties a platform. */
-export async function readSources(sources: RoadmapSource[], read: (s: RoadmapSource) => Promise<string> = fetchRoadmapCsv): Promise<{ rels: Release[]; got: Set<string>; errors: SourceError[]; left: (LeftOut & { tab: string })[] }> {
+export async function readSources(sources: RoadmapSource[], read: (s: RoadmapSource) => Promise<string> = fetchRoadmapCsv, day: string = today()): Promise<{ rels: Release[]; got: Set<string>; errors: SourceError[]; left: (LeftOut & { tab: string })[] }> {
   const rels: Release[] = [], got = new Set<string>(), errors: SourceError[] = [], left: (LeftOut & { tab: string })[] = [];
   for (const s of sources) {
     try {
       const out: LeftOut[] = [];
-      const mine = parseRoadmap(await read(s), s.stop ?? [], { platforms: s.platforms, left: out }).filter(r => s.platforms.includes(r.platform));
+      const mine = parseRoadmap(await read(s), s.stop ?? [], { platforms: s.platforms, left: out, tbdFrom: day }).filter(r => s.platforms.includes(r.platform));
       left.push(...out.filter(x => s.platforms.includes(x.platform)).map(x => ({ ...x, tab: s.tab })));
       if (!mine.length) throw new Error('no release with a date and a version in the tab');
       rels.push(...mine); s.platforms.forEach(p => got.add(p));
@@ -262,7 +293,7 @@ export async function updateRoadmap(product: string, { dry = false, read }: { dr
   const removed = oldRels.filter(o => !out.some(r => key(r) === key(o))).map(key);
   const changed = JSON.stringify(oldRels) !== JSON.stringify(out);
   if (changed && !dry) writeFileSync(file, JSON.stringify({
-    _note: 'The GM date of each app version per platform and its roadmap items (priority, category, title as on the sheet), read from the Kanban roadmap by scripts/roadmap.ts (user, 2026-12-02; the pages server re-reads it every few hours). Items are kept for releases whose GM is at most 90 days past, releases up to a year past; a priority the sheet writes 「P1」 is kept as 1. A release marked gm_from "fcs" has no GM date on its sheet: gm is its FCS date. sources: the tab each platform is read from (user, 2026-12-29). Do not edit by hand: the next read replaces it.',
+    _note: 'The GM date of each app version per platform and its roadmap items (priority, category, title as on the sheet), read from the Kanban roadmap by scripts/roadmap.ts (user, 2026-12-02; the pages server re-reads it every few hours). Items are kept for releases whose GM is at most 90 days past, releases up to a year past; a priority the sheet writes 「P1」 is kept as 1. A release marked gm_from "fcs" has no GM date on its sheet: gm is its FCS date. A release named TBD has a date and no version number on its sheet yet (user, 2026-12-31): the next read lists it under its number once the sheet has one. sources: the tab each platform is read from (user, 2026-12-29). Do not edit by hand: the next read replaces it.',
     source: sourceLabel(sources[0]), tab: sources[0].tab, sources: sources.map(s => ({ platforms: s.platforms, sheet_id: s.sheet_id, tab: s.tab })), read: today(), releases: out }, null, 1) + '\n');
 
   // each feature's release.json: its items' titles as on the sheet now, and the version the roadmap now lists them under
@@ -274,7 +305,7 @@ export async function updateRoadmap(product: string, { dry = false, read }: { dr
     for (const [platform, v] of Object.entries<any>(rj)) {
       if (!v || typeof v !== 'object' || !Array.isArray(v.items) || !v.items.length) continue;
       if (!got.has(platform)) continue;   // its tab was not read: nothing to compare with
-      const mine = rels.filter(r => r.platform === platform), cur = versionOf(String(v.version ?? ''));
+      const mine = rels.filter(r => r.platform === platform), cur = releaseName(String(v.version ?? ''));
       const hits = v.items.map((t: string) => ({ t, hit: findItem(t, mine, cur) }));
       const renamed: [string, string][] = hits.filter((h: any) => h.hit && h.hit.item.title !== h.t).map((h: any) => [h.t, h.hit.item.title]);
       const missing: string[] = hits.filter((h: any) => !h.hit).map((h: any) => h.t);

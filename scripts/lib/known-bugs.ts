@@ -35,6 +35,7 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { STATE_HOME } from './legacy-names.ts';
 import { LIBRARY, PLATFORMS } from './library.ts';
+import { isTbd } from './roadmap.ts';
 import { eclOldStatusLog, eclQuery, eclSearch, token } from './ebug-status.ts';
 
 // (SPEC_AGENT_V2_KNOWN_DIR: another folder, for tests and a look at the page with sample points)
@@ -128,14 +129,15 @@ export function eclProjects(product: string, platform: string): Record<string, P
 }
 /** The day after the last GM, before `today`, of a version outside the current project: the inferred start of its cycle. */
 export function inferredStart(product: string, platform: string, project: string, today: string): string {
-  const past = (readJson<any>(join(LIBRARY, product, 'releases.json'), {})?.releases ?? []).filter((r: any) => r?.platform === platform && typeof r.gm === 'string' && r.gm < today && r.version && !projectOf(project, String(r.version))).map((r: any) => r.gm).sort();
+  const past = (readJson<any>(join(LIBRARY, product, 'releases.json'), {})?.releases ?? []).filter((r: any) => r?.platform === platform && typeof r.gm === 'string' && r.gm < today && r.version && !isTbd(String(r.version)) && !projectOf(project, String(r.version))).map((r: any) => r.gm).sort();
   return past.length ? new Date(Date.parse(`${past.at(-1)}T00:00:00Z`) + 86_400_000).toISOString().slice(0, 10) : '';
 }
-/** The version a product ships next on a platform: the roadmap's first release whose GM is `today` or later. */
+/** The version a product ships next on a platform: the roadmap's first release whose GM is `today` or later. A release
+ *  the sheet gives no version yet (TBD, 2026-12-31) is passed over: eCL has no version to count its bugs under. */
 export function nextRelease(product: string, platform: string, today: string): { version: string; gm: string } | null {
   if (!idOk(product, platform)) return null;
   const all = readJson<any>(join(LIBRARY, product, 'releases.json'), {})?.releases ?? [];
-  const next = all.filter((r: any) => r?.platform === platform && typeof r.gm === 'string' && r.gm >= today && r.version)
+  const next = all.filter((r: any) => r?.platform === platform && typeof r.gm === 'string' && r.gm >= today && r.version && !isTbd(String(r.version)))
     .sort((a: any, b: any) => a.gm.localeCompare(b.gm) || String(a.version).localeCompare(String(b.version), 'en', { numeric: true }))[0];
   return next ? { version: String(next.version), gm: next.gm } : null;
 }

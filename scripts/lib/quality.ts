@@ -47,6 +47,7 @@ import { LIBRARY, PLATFORMS } from './library.ts';
 import { eclQuery, eclSearch, isOpenStatus, token } from './ebug-status.ts';
 import { crashFree, crashView } from './crash.ts';
 import { eclProduct, versionOf } from './known-bugs.ts';
+import { isTbd } from './roadmap.ts';
 
 // (SPEC_AGENT_V2_QUALITY_DIR: another folder, for tests and a look at the page with sample rows)
 const DIR = process.env.SPEC_AGENT_V2_QUALITY_DIR || join(STATE_HOME, 'quality');
@@ -185,9 +186,10 @@ export function saveSummaries(product: string, platform: string, given: Record<s
   }
   writeSaid(product, platform, readTags(product, platform), all); return Object.keys(given);
 }
-/** The roadmap's versions of a product on one platform, oldest GM first. */
+/** The roadmap's versions of a product on one platform, oldest GM first. A release the sheet gives no version yet
+ *  (TBD, 2026-12-31) is not one: no eBug, crash reading or report can name it. */
 export function roadmapOf(product: string, platform: string): { version: string; gm: string }[] {
-  return (readJson<any>(join(LIBRARY, product, 'releases.json'), {})?.releases ?? []).filter((r: any) => r?.platform === platform && r.version && typeof r.gm === 'string').map((r: any) => ({ version: String(r.version), gm: r.gm }))
+  return (readJson<any>(join(LIBRARY, product, 'releases.json'), {})?.releases ?? []).filter((r: any) => r?.platform === platform && r.version && !isTbd(String(r.version)) && typeof r.gm === 'string').map((r: any) => ({ version: String(r.version), gm: r.gm }))
     .sort((a: any, b: any) => a.gm.localeCompare(b.gm) || verKey(a.version).localeCompare(verKey(b.version)));
 }
 const isVersion = (v: string) => /^\d+\.\d+\.\d+$/.test(v);

@@ -12,7 +12,7 @@ import { linkedCases, settledBy } from './closed-bugs.ts';
 import { readRegression } from './regression.ts';
 import { atBugFigures, atLink, atReading, readSuites, suiteOf } from './at-results.ts';
 import { tableTr, trInfo } from './tr-info.ts';
-import { roadmapChecked, roadmapConfig, roadmapSources, versionOf } from './roadmap.ts';
+import { releaseName, roadmapChecked, roadmapConfig, roadmapSources } from './roadmap.ts';
 import { products as productFolders } from './profile.ts';
 import { designHomes, designSource as designSourceOf } from './design-home.ts';
 import { designEbugs } from './design-ebugs.ts';
@@ -143,8 +143,9 @@ export function testedVersion(feature: string, platform: string): string {
 export function planned(feature: string, platform: string): { version: string; items: string[] } | null {
   const file = join(LIBRARY, feature, 'release.json');
   const v = (byFile(file, () => JSON.parse(readFileSync(file, 'utf8')), 'release:') as Record<string, any> | undefined)?.[platform];
-  // the roadmap's own reading of a version (lib/roadmap.ts versionOf; user, 2026-12-29): 17.2 → 17.2.0, a fourth part kept (25.0.10.4)
-  const version = versionOf(String(typeof v === 'string' ? v : v?.version ?? ''));
+  // the roadmap's own reading of a version (lib/roadmap.ts versionOf; user, 2026-12-29): 17.2 → 17.2.0, a fourth part kept (25.0.10.4);
+  // a release the sheet gives no version yet keeps its TBD name (2026-12-31)
+  const version = releaseName(String(typeof v === 'string' ? v : v?.version ?? ''));
   return version ? { version, items: Array.isArray(v?.items) ? v.items.map(String) : [] } : null;
 }
 /** The GM date of each app version of a product, per platform (`library/<product>/releases.json`, from the Kanban

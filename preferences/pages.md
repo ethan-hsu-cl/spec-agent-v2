@@ -181,6 +181,11 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
   menus and shows its versions and items on Agentic runs, with no To do card; a release with no GM date on its
   sheet shows its FCS date, labelled FCS; one with no version number on its sheet is left out
   (`scripts/PAGES.md` › *The other products' Kanbans*, `lib/roadmap.ts`).
+- **A coming release with no version yet is 「TBD」 (user, 2026-12-31).** A release row that names its OS, is dated
+  today or later and has an empty version cell is shown as `TBD` with its items, and takes its number at the next
+  read once the PM writes it; a past one, one whose cell holds other words (「Dec.」, 「-」) and a tab with no OS
+  column stay as above; Crashes & known bugs and CS issues pass it over (`scripts/PAGES.md` › *The other products'
+  Kanbans*, `lib/roadmap.ts`).
 - **Skipped roadmap items (2026-12-08).** A roadmap item that gets no table and no cases (tested by hand, filed by
   hand) is marked skipped per product and platform, on Agentic runs (「Skip」, from any computer and on the hub since 2026-12-29) or with
   `node scripts/skip.ts`; it is listed apart under its version and left out of To do: no figure counts it and no

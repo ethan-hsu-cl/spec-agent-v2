@@ -685,6 +685,8 @@ const featHref = (root, s) => { const tab = lastTab(root, s); return `${root}/${
 // all answered or settled is 0.
 const md = d => d ? d.slice(5) : '', num = x => x.toLocaleString('en-US'), dash = '<span class="dim">–</span>';
 const verKey = v => v.split('.').map(n => n.padStart(6, '0')).join('.');
+// A coming release its sheet gives no version yet (lib/roadmap.ts: 「TBD」, a later one 「TBD (yyyy-mm-dd)」; user, 2026-12-31).
+const isTbd = v => /^TBD(?: \(\d{4}-\d\d-\d\d\))?$/.test(v);
 // a table is in Regression (AT) once it is marked converted (lib/regression.ts); until then it is an agentic run
 // Agentic runs: Cases (user, 2026-11-27: its own column, not under the name), the results and what waits on a person;
 // the last run and a draft sit on the feature's second line (subLine).
@@ -2468,10 +2470,17 @@ function render() {
   // newest first and folded; a version the roadmap does not date is placed by its number; 「Not tested yet」 last.
   const relOf = v => rels.find(r => r.platform === VIEW.plat && r.version === v);
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
-  const next = rels.filter(r => r.platform === VIEW.plat && r.gm >= today).sort((a, b) => a.gm.localeCompare(b.gm) || verKey(a.version).localeCompare(verKey(b.version)))[0]?.version ?? '';
-  const stageOf = v => v === 'none' ? 'none' : v === next ? 'next' : relOf(v)?.gm ? (relOf(v).gm < today ? 'past' : 'later') : next && verKey(v) > verKey(next) ? 'later' : 'past';
-  // newest first (user, 2026-12-02): upcoming versions, the furthest GM on top, then past ones; 「Not tested yet」 last
-  const RANK = { next: 0, later: 0, past: 1, none: 2 }, byVer = (a, b) => RANK[stageOf(a)] - RANK[stageOf(b)] || verKey(b).localeCompare(verKey(a));
+  const coming = rels.filter(r => r.platform === VIEW.plat && r.gm >= today).sort((a, b) => a.gm.localeCompare(b.gm) || verKey(a.version).localeCompare(verKey(b.version)));
+  const next = coming[0]?.version ?? '';
+  // a version the roadmap does not date is placed by its number against the next numbered release: the next GM may be
+  // one with no version yet (「TBD」, 2026-12-31), which has no number to compare with
+  const nextNum = coming.find(r => !isTbd(r.version))?.version ?? '';
+  const stageOf = v => v === 'none' ? 'none' : v === next ? 'next' : relOf(v)?.gm ? (relOf(v).gm < today ? 'past' : 'later') : nextNum && verKey(v) > verKey(nextNum) ? 'later' : 'past';
+  // newest first (user, 2026-12-02): upcoming versions, the furthest GM on top, then past ones; 「Not tested yet」 last;
+  // a TBD release has no number, so it is placed by its date among the dated ones
+  const gmDay = v => relOf(v)?.gm ?? '';
+  const RANK = { next: 0, later: 0, past: 1, none: 2 }, byVer = (a, b) => RANK[stageOf(a)] - RANK[stageOf(b)]
+    || ((isTbd(a) || isTbd(b)) && gmDay(a) && gmDay(b) ? gmDay(b).localeCompare(gmDay(a)) : 0) || verKey(b).localeCompare(verKey(a));
   // the product's own suite on this platform (AT tab only): a section of its own above the versions (user, 2026-12-03)
   const SUITES = VIEW.tab === 'at' ? (D.products.find(p => p.id === VIEW.prod)?.at_suites ?? []).filter(x => x.platform === VIEW.plat) : [];
   const vers = [...new Set([...tabbed.map(vOf), ...(next && VIEW.tab === 'runs' ? [next] : [])])]
