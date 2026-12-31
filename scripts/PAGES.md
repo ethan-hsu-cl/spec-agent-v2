@@ -462,8 +462,8 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   platforms the product has customer-support data for (`product.json` › `cs`; the Dashboard's data carries them as
   `cs`); with no eCL product name the card says no eBugs are read and shows the two blocks only. Until 2026-12-29
   this tab alone opened PowerDirector and PhotoDirector on PC and Mac and MyEdit; since then a platform whose
-  Kanban is read is offered on every tab (below), so only a platform with support data and no roadmap (MyEdit Web
-  on Android and iOS) is this tab's alone, and leaving the tab goes back to a platform with tables or a roadmap.
+  Kanban is read is offered on every tab (below). A platform with only support data is available here alone.
+  Leaving the tab returns to a platform with tables or a roadmap.
   **Corrections:** under each issue of the newest week, from any computer that has the page open and on the hub
   (user, 2026-12-29; `cs-corrections.json` keeps `by`), two menus: 「Version」 (as the report
   says / tied to no version / a version) and 「Category」; the first choice says what the report says and takes the
@@ -692,10 +692,10 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   OS column. All of them are written into the product's one `releases.json` (it lists the tabs under `sources`). A
   tab that cannot be read, or that gives no release at all, changes nothing for its platforms: their rows stay as
   stored, the note under the toolbar says 「not read」 on those platforms only, and the read is tried again after an
-  hour. **A web product** has no OS column: every release is listed under each platform its tab names (MyEdit Web
-  and MyEdit Biz: PC and Mac, where the web is used; a line of `product.json` to change). For a product read from
-  one tab, `platforms` on the `roadmap` object itself says so (without it a lone tab is every platform's). The two
-  lists are the same rows twice, and Skip is per platform: an item skipped on PC stays listed on Mac. **How the other layouts
+  hour. **Web products (user, 2026-12-31).** For a tab without an OS column, `roadmap.platforms` in `product.json`
+  lists the platforms that receive every release. MyEdit Web and MyEdit Biz each use their own Kanban tab for
+  browser tests on PC, Mac, Android and iOS. Each platform shows the same releases and items from that product's
+  tab. Results and Skip decisions remain separate for each platform. **How the other layouts
   are read** (`lib/roadmap.ts`): heads by their names (「GM」, 「FCS」, 「Ver. Effort」, 「Type」, 「Pr.」, 「Features/Tasks」
   beside the mobile ones); a day as m/d/yy or yyyy/m/d; a version beside its month (「Jul. (25.0.7)」), two parts
   padded to three as on mobile (Promeo 「8.26」 is 8.26.0, MyEdit 「v6.1」 is 6.1.0), a fourth part kept (25.0.10.4);

@@ -58,7 +58,7 @@ test('a renamed item is not guessed when two items fit, nor from two shared word
 import { after } from 'node:test';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { readSources, sourcesOf, updateRoadmap, versionOf, type RoadmapSource } from '../lib/roadmap.ts';
+import { readSources, roadmapSources, sourcesOf, updateRoadmap, versionOf, type RoadmapSource } from '../lib/roadmap.ts';
 const of = (rels: ReturnType<typeof parseRoadmap>, p: string, v: string) => rels.find(r => r.platform === p && r.version === v);
 const titles = (r?: { items: { title: string }[] }) => r?.items.map(i => i.title);
 
@@ -159,6 +159,19 @@ test('a web tab: year-first days, 「Ver. Effort」 and 「Features/Tasks」, a 
   assert.deepEqual(of(rels, 'pc', '5.12.0')!.items[1], { category: 'VOL', title: 'Web item two' });   // the first column's flag is not read
   assert.deepEqual(titles(of(rels, 'pc', '5.12.1')), ['Patch item on its own row']);
   assert.deepEqual(titles(of(rels, 'pc', '6.1.0')), ['Web item three']);
+});
+
+test('each MyEdit product uses its own web Kanban for all four browser platforms', async () => {
+  const platforms = ['android', 'ios', 'mac', 'pc'];
+  for (const [product, tabName] of [['myedit-web', 'MyEdit Web Kanban'], ['myedit-biz', 'MyEdit Biz Kanban']]) {
+    const sources = roadmapSources(product);
+    assert.deepEqual(sources.map(s => s.tab), [tabName]);
+    const { rels, errors } = await readSources(sources, async () => web);
+    assert.deepEqual(errors, []);
+    assert.deepEqual([...new Set(rels.map(r => r.platform))].sort(), platforms);
+    const rows = (p: string) => rels.filter(r => r.platform === p).map(({ version, gm, items }) => ({ version, gm, items }));
+    for (const p of platforms) assert.deepEqual(rows(p), rows('pc'), `${product} ${p}`);
+  }
 });
 
 const fcsOnly = [

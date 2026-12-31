@@ -1023,3 +1023,17 @@ belongs to no skill.
   the wish's own run: its files are on the hub, and its two Blocked rows name no ticket, so they show the eBug
   only once the batch's line (or `case-bugs.json`) names them (`scripts/PAGES.md` › *A Blocked case and the eBug it
   is blocked behind*).
+- **MyEdit Web and MyEdit Biz: browser tests on all four platforms; a 100-point release review kept as a draft
+  (user, 2026-12-31).** The user pasted meeting notes with no other words: a 「BMAD Qa roll example」 (the cases
+  total 100 points, each case its share; 「QA release confidence」 above 90 with no P1 or P2 failed), 「P1 criteria」
+  (credit system, all buttons clicked, Gen AI processes properly, 「ask ai if there's others to add」) and 「Myedit
+  web and biz should be all platform tested on browser using the same kanban」. Built by a Codex session and checked
+  by a Claude session the same day. **Platforms:** `roadmap.platforms` of both products went from PC and Mac (the
+  agent's own call of 2026-12-29, above) to PC, Mac, Android and iOS. Android and iOS here are the website in a
+  mobile browser; MyEdit App Kanban (the native apps) stays unread. Each product's rule is in its
+  `profile/preferences.md`. **The reading taken of 「the same kanban」, for the user to correct:** each product keeps
+  its own tab, and all four platforms are read from that one tab; Web and Biz were not put on one tab.
+  **Scoring and P1:** kept as a draft example (`templates/bmad-qa-role.example.md`), the score named as the notes
+  name it and the P1 additions the notes asked for listed in it. No script, table column or Dashboard figure
+  applies the score, and the standing priority rule (`spec-agent-v2/references/formats.md` › Priority) is unchanged
+  until the user decides.

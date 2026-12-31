@@ -768,7 +768,10 @@ second start just prints the running server's address.
   Only the next GM is open; the Version menu adds the next GMs. The roadmap is re-read every few hours, or now with
   `node scripts/roadmap.ts all fetch` (`--dry-run` to preview). A product can be read from several Kanban tabs, one per
   platform or pair (`product.json` › `roadmap.sources`); a product or platform with a roadmap and no table yet is
-  offered too and shows its versions and roadmap items.
+  offered too and shows its versions and roadmap items. MyEdit Web and MyEdit Biz each use their own Kanban tab
+  for browser testing on PC, Mac, Android and iOS. Each platform keeps its own test results and skipped items.
+  The [BMAD QA role example](templates/bmad-qa-role.example.md) illustrates a proposed 100-point browser review.
+  The Dashboard does not apply this scoring rule.
 - One line per feature: cases, last run date, pass / fail / blocked, open eBugs, open questions, MUI, design check and
   AT. Every figure opens what is behind it. MUI rows and [UI] eBugs are counted only in their own columns.
 - 「Refresh eBugs」 reads current eBug status from eCL; 「Mark as AT」 (from any computer with the page open, and on the hub) moves a table into
@@ -926,7 +929,7 @@ has no Figma screenshot from its spec PDF; `--runs <folders>` limits the page to
 │   ├── lib/                  # Shared helpers and the capabilities.ts readiness catalog
 │   ├── figma/                # Figma plugin scripts run through use_figma
 │   └── test/                 # npm test
-├── templates/                # Exported table template
+├── templates/                # Exported table template, comparison and QA review examples
 ├── at/<platform>/<product>/<feature>/  # AT conversion of a table: selection, flow, checklist, pytest code (at-conversion)
 └── library/
     ├── knowledge/            # Facts true of every CyberLink product (KC-…)
